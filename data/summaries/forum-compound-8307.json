@@ -1,0 +1,11 @@
+{
+  "id": "forum-compound-8307",
+  "space": "compound",
+  "title": "Reserves withdrawal from deprecated Comet markets",
+  "url": "https://www.comp.xyz/t/reserves-withdrawal-from-deprecated-comet-markets/8307",
+  "headline": "A forum report says a series of Compound v3 proposals pulled base-asset reserves out of deprecated L2 markets and sent about 895,500 USD in stablecoins plus about 171.39 ETH/WETH to the Mainnet Timelock.",
+  "summary": "The post reports on proposals run in October and November by the Woof team with Gauntlet, reviewed and monitored by ChainSecurity. They withdrew base-asset reserves from deprecated Compound v3 (Comet) markets on several L2s and moved them to the Compound Timelock on Ethereum Mainnet. Two reasons are given: it is one step of the market deprecation strategy (reserves are pulled in two steps: the main body now, leaving a buffer for existing suppliers, and leftovers later once outstanding debt is closed), and it keeps the reserves-to-supply ratio healthy, since Comet is said to operate stably at utilization no higher than around 200% (300% at most), a known historical instability to be addressed in the next service patch; the target ratio is about 2:1. Each proposal used the cheapest safe route out of its chain. Listed proposals: 610 Linea cUSDCv3 (100,000 USDC via Circle CCTP); 615 Ronin cWETHv3 (55.45 WETH via Chainlink CCIP, including 31.00 WETH left on the bridge receiver); 616 Scroll cUSDCv3 (8,500 USDC); 617 Mantle cUSDEv3 (205,000 USDe via LayerZero OFT); 621 Unichain (42,000 USDC and 90 WETH); 624 Polygon cUSDCv3 and cUSDTv3 (470,000 USDC.e and 65,000 USDT, a relaunch of 620); 625 Linea cWETHv3 (25.94 WETH). Totals returned: 625,500 USDC, 65,000 USDT, 205,000 USDe (about 895,500 USD) and about 171.39 ETH/WETH. A later step will withdraw leftovers once all debt positions close.",
+  "risk_flags": ["treasury reserves moved to Timelock", "multi-chain bridge routes", "further withdrawal step still to come"],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-11-28"
+}

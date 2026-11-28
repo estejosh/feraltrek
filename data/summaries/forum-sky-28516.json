@@ -1,0 +1,12 @@
+{
+  "id": "forum-sky-28516",
+  "space": "sky",
+  "title": "Technical scope for whitelisting new NFAT facets",
+  "url": "https://forum.sky.money/t/technical-scope-for-whitelisting-new-nfat-facets/28516",
+  "headline": "A technical scope proposes whitelisting the NFAT Halo and NFAT Prime facets on the core-owned DPAU Beacon so the new Test Halo and Osero can add them, planned for the 2026-12-03 spell.",
+  "summary": "The post proposes whitelisting NFAT_HALO_FACET and NFAT_PRIME_FACET on the core-owned DPAU Beacon so that the new Test Halo and Osero can add each facet to their DPAU Controller in the same spell. Context given: Test Halo was set up in the 2026-11-19 spell and plans to launch a test NFAT facility to build confidence in the infrastructure before actual business deals arrive. Timing: planned for the 2026-12-03 spell. Audits cited: the NFAT facets were audited by ChainSecurity and Cantina (v1.14 reports, commit cbf71b2), and the library that configures them (src/libraries/BeaconConfig.sol) in the v1.16 reports (commit b0b7efd). The post states no changes were made to the NFAT contracts between the two audits. It lists the Ethereum DPAU Beacon and a pre-deployed NFATPrimeFacet contract with code-verification details. No money amounts are involved; the effect is permission for these facets to be added by the named participants.",
+  "risk_flags": ["adds new contract facets to the beacon whitelist", "test facility ahead of business deals"],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-11-28"
+}
+

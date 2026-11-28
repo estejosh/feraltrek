@@ -1,0 +1,11 @@
+{
+  "id": "forum-aave-26530",
+  "space": "aave",
+  "title": "Risk Stewards: Cap and IRM Changes on Aave V4 / 2026.11.27",
+  "url": "https://governance.aave.com/t/risk-stewards-cap-and-irm-changes-on-aave-v4-2026-11-27/26530",
+  "headline": "LlamaRisk recommends raising many add and draw caps across Aave V4 hubs and spokes, plus small slope1 increases for frxUSD and USDT on the Ethereum Core Hub.",
+  "summary": "LlamaRisk recommends a long list of Aave V4 parameter changes. On the Ethereum Core Hub, slope1 rises for frxUSD from 4.25% to 4.50% and for USDT from 4.60% to 4.70%, continuing a stablecoin rate adjustment proposed earlier by TokenLogic; the post lists new borrow APRs of 4.24% for both (about +24 and +9 basis points) and about 51.0M of combined debt on those reserves. Cap increases include: USDC add cap 150M to 200M and draw cap 100M to 175M, and USDT add cap 75M to 150M and draw cap 40M to 80M (Core Hub Main Spoke); weETH add cap 65K to 90K and WETH draw cap 55K to 90K (EtherFi Spoke); wstETH add caps on the Main and Lido spokes; XAUt and PAXG gold-spoke caps; Plus Hub Ethena spoke caps for USDe, USDT and USDC; wstETH on the Prime Hub; plus increases on Aave V4 Arc (USDC add cap 200M to 320M, draw cap 69.7M to 100M) and Aave V4 Base (for example GOOGLc add cap 40K to 50K). The post cites concentration: on the EtherFi Spoke the top twenty weETH suppliers hold about 90%, all borrowing WETH at health factors between 1.00 and 1.20 (median 1.02). Proposed caps are said to land at roughly 48-49% utilization for the weETH and WETH reserves. The post is the stewards' recommendation; it is not financial advice.",
+  "risk_flags": ["many cap increases", "concentrated suppliers and borrowers", "low health factors on EtherFi spoke", "interest rate slope increases"],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-11-28"
+}

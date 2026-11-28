@@ -1,0 +1,11 @@
+{
+  "id": "forum-sky-28523",
+  "space": "sky",
+  "title": "Technical Scope: X-Layer spUSDG Savings Vault Deployment",
+  "url": "https://forum.sky.money/t/technical-scope-x-layer-spusdg-savings-vault-deployment/28523",
+  "headline": "A technical scope proposes deploying Spark Savings USDG (spUSDG) on X-Layer in its own segregated Diamond PAU, with no Sky capital involved and a 0% vault savings rate at launch.",
+  "summary": "The post describes deploying a USDG savings vault (spUSDG) on X-Layer, alongside the existing spUSDC and spUSDT, with custody segregated from every other Spark deployment. No Spark spell executes it: Phoenix Labs deploys and configures the contracts, then hands all admin roles to the X-Layer Spark Executor. An SPK poll in the sparkfi.eth Snapshot space, scheduled for November 30 to December 3, 2026, would first add spUSDG to the Spark Artifact; nothing is executed before it is approved. The new PAU has its own ALM Proxy, Controller, Access Controls, Rate Limits and Administered Agent and installs only the Spark Vault and transfer-asset facets. Its only rate-limit keys are the spUSDG take and the USDG transfer to spUSDG, so USDG cannot be bridged or sent to other addresses. The vault savings rate is 0% at launch and can be raised by the agent within 0% to 6% APY. The post says yield would come from Spark's revenue in the Global Dollar Network and that Spark Foundation reserves could top up backing if revenue falls short. Audits cited: ChainSecurity and Cantina reports for the PAU core, factory, assembler, agent and SparkVault v2.",
+  "risk_flags": ["new vault deployment", "yield depends on third-party revenue with reserve top-up possible", "pending governance poll"],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-11-28"
+}

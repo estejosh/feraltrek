@@ -1,0 +1,11 @@
+{
+  "id": "forum-sky-28517",
+  "space": "sky",
+  "title": "Technical scope to register SwapAssetFacet and Spark's SLL DPAU cBEAM activation",
+  "url": "https://forum.sky.money/t/technical-scope-to-register-swapassetfacet-and-spark-s-sll-dpau-cbeam-activation/28517",
+  "headline": "A technical scope proposes registering SwapAssetFacet on the Core Beacon and adding Spark's new Ethereum SLL DPAU to the PAS Configurator, planned for the 2026-12-03 spell.",
+  "summary": "The post proposes two things in the 2026-12-03 spell. First, register SwapAssetFacet on the Core Beacon so Spark, and other Primes, can add it to their DPAU Controllers. Second, add Spark's SLL DPAU contracts (Controller and RateLimits) to the PAS Configurator so rate limits can be ramped up gradually outside spells and the SwapAssetFacet integration can be removed in an emergency without a spell, by Spark's cBEAM operator multisig. Context: Spark plans to launch an SLL DPAU on Ethereum, with a new Controller, RateLimits and AccessControls connected to the existing Spark Liquidity Layer ALMProxy (a double-controller setup already live on Arbitrum and Base), initially using only SwapAssetFacet. Audits cited: ChainSecurity and Cantina reports on Diamond PAU v1.16 and on the PAS and its configurator unit. Pre-requirements listed: Spark deploys the facet and the DPAU contracts; SoterLabs confirms the cBEAM address; BA Labs provides and confirms risk parameters; for the module to become functional Spark's SubProxy must authorize the Configurator on its RateLimits and AccessControl contracts. The post lists the contract addresses involved and the proposed actions.",
+  "risk_flags": ["new facet registered on core beacon", "emergency removal power given to operator multisig", "depends on several pre-requirements by third parties"],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-11-28"
+}

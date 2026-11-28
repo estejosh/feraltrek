@@ -1,0 +1,11 @@
+{
+  "id": "forum-aave-26529",
+  "space": "aave",
+  "title": "Risk Stewards: Cap and IRM Changes on Aave V3 / 2026.11.27",
+  "url": "https://governance.aave.com/t/risk-stewards-cap-and-irm-changes-on-aave-v3-2026-11-27/26529",
+  "headline": "LlamaRisk recommends lowering supply or borrow caps for WBTC, LINK and USDe (Mantle) and trimming the USDC optimal usage ratio from 91% to 90% on Aave V3.",
+  "summary": "LlamaRisk, a risk provider funded in part by the Aave DAO, recommends parameter changes via the Risk Steward process. Aave V3 Core: WBTC supply cap 41,000 to 39,000; LINK supply cap 8,000,000 to 7,600,000; LINK borrow cap 500,000 to 300,000; USDC optimalUsageRatio 91.00% to 90.00%. Aave V3 Mantle: USDe supply cap 25,000,000 to 10,000,000 and borrow cap 10,000,000 to 5,000,000. For USDC, base rate, Slope 1 and Slope 2 stay unchanged, so the rate at the optimal point remains 4.70% APR and at full utilization 14.70% APR; at the current 79.3% utilization the variable borrow rate would move from 4.22% to 4.26% APR. The withdrawal buffer at the optimal point grows by about 41.7M while borrow headroom to optimal falls from 489.6M to 447.9M. The post notes the largest USDC supplier holds about 36% of supply and the top three about 55%. Cap utilization cited: WBTC 89.7% (about 93.9% after), LINK supply 93.8% and borrow 53.4%, Mantle USDe supply 7.3% after a 94.4% drop in 30-day supply. The post says LlamaRisk will implement the updates through the Risk Steward process; it states it is not financial advice.",
+  "risk_flags": ["supply and borrow cap reductions", "USDC interest rate model change", "concentrated USDC suppliers"],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-11-28"
+}
