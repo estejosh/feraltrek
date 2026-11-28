@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: aave</title><link>https://estejosh.github.io/feraltrek/</link>
 <description>New DAO governance proposals and discussions, summarized in plain English.</description>
-<lastBuildDate>Fri, 27 Nov 2026 12:58:17 +0000</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 22:08:59 +0000</lastBuildDate>
+<item><title>syrupUSDG on Aave Arbitrum Assessments (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-syrupusdg-on-aave-arbitrum-assessments--26531.html</link>
+<guid isPermaLink="false">forum-aave-26531</guid><pubDate>Fri, 27 Nov 2026 20:08:19 +0000</pubDate>
+<description>Low-information proposal</description></item>
+<item><title>Risk Stewards: Cap and IRM Changes on Aave V4 / 2026.11.27 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-cap-and-irm-changes-on-aave-v4-2026-11-27--26530.html</link>
+<guid isPermaLink="false">forum-aave-26530</guid><pubDate>Fri, 27 Nov 2026 17:12:09 +0000</pubDate>
+<description>LlamaRisk recommends raising many add and draw caps across Aave V4 hubs and spokes, plus small slope1 increases for frxUSD and USDT on the Ethereum Core Hub.</description></item>
+<item><title>Risk Stewards: Cap and IRM Changes on Aave V3 / 2026.11.27 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-cap-and-irm-changes-on-aave-v3-2026-11-27--26529.html</link>
+<guid isPermaLink="false">forum-aave-26529</guid><pubDate>Fri, 27 Nov 2026 14:35:12 +0000</pubDate>
+<description>LlamaRisk recommends lowering supply or borrow caps for WBTC, LINK and USDe (Mantle) and trimming the USDC optimal usage ratio from 91% to 90% on Aave V3.</description></item>
 <item><title>Syrup USDC (syrupUSDC) on Aave X Layer Assessments (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-syrup-usdc-syrupusdc-on-aave-x-layer-assessments--26521.html</link>
 <guid isPermaLink="false">forum-aave-26521</guid><pubDate>Thu, 26 Nov 2026 21:02:09 +0000</pubDate>
 <description>A single thread collecting risk and technical assessments of syrupUSDC on Aave X Layer.</description></item>
@@ -142,13 +151,4 @@
 <item><title>Request: wallet list behind the Aave Insights treasury figure (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-request-wallet-list-behind-the-aave-insights-treasury-figure--26135.html</link>
 <guid isPermaLink="false">forum-aave-26135</guid><pubDate>Mon, 09 Nov 2026 00:44:15 +0000</pubDate>
 <description>An independent treasury analysis service asks TokenLogic for the wallet list and method behind the Aave Insights treasury figure ($260.65M at Q3 2026 close) so it can reconcile its own numbers.</description></item>
-<item><title>Per-Asset Liquidation Thresholds Underpredict Co-Liquidation by 301× (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-per-asset-liquidation-thresholds-underpredict-co-liquidation-by-301--26131.html</link>
-<guid isPermaLink="false">forum-aave-26131</guid><pubDate>Mon, 09 Nov 2026 00:43:56 +0000</pubDate>
-<description>A forum post reports a backtest finding that Aave V3 per-asset liquidation thresholds do not account for assets falling together, and argues for a joint probability model.</description></item>
-<item><title>[TEMP CHECK] AAVE SECURITY SHIELD – Exploring Preventive Risk Controls for External Security Incidents (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-temp-check-aave-security-shield-exploring-preventive-risk-controls-for-exte--26124.html</link>
-<guid isPermaLink="false">forum-aave-26124</guid><pubDate>Mon, 09 Nov 2026 00:43:34 +0000</pubDate>
-<description>A community initiative (written in Spanish) proposes studying whether Aave could temporarily limit new debt during an external security incident while keeping repayments and liquidations working. It asks for a feasibility study, not protocol changes.</description></item>
-<item><title>Risk Stewards: Supply and Borrow Cap Increases on Aave V3 / 2026.11.08 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-supply-and-borrow-cap-increases-on-aave-v3-2026-11-08--26107.html</link>
-<guid isPermaLink="false">forum-aave-26107</guid><pubDate>Sun, 08 Nov 2026 10:12:08 +0000</pubDate>
-<description>LlamaRisk recommends raising the USDC borrow cap on Aave V3 Core from 2.6B to 2.75B and the USDe supply cap from 550M to 750M, after both reserves reached near-full utilization.</description></item>
 </channel></rss>

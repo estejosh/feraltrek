@@ -1,6 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest</title><link>https://estejosh.github.io/feraltrek/</link>
 <description>New DAO governance proposals and discussions, summarized in plain English.</description>
-<lastBuildDate>Fri, 27 Nov 2026 12:58:17 +0000</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 22:08:59 +0000</lastBuildDate>
+<item><title>Technical Scope: X-Layer spUSDG Savings Vault Deployment (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-technical-scope-x-layer-spusdg-savings-vault-deployment--28523.html</link>
+<guid isPermaLink="false">forum-sky-28523</guid><pubDate>Sat, 28 Nov 2026 21:15:09 +0000</pubDate>
+<description>A technical scope proposes deploying Spark Savings USDG (spUSDG) on X-Layer in its own segregated Diamond PAU, with no Sky capital involved and a 0% vault savings rate at launch.</description></item>
+<item><title>syrupUSDG on Aave Arbitrum Assessments (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-syrupusdg-on-aave-arbitrum-assessments--26531.html</link>
+<guid isPermaLink="false">forum-aave-26531</guid><pubDate>Fri, 27 Nov 2026 20:08:19 +0000</pubDate>
+<description>Low-information proposal</description></item>
+<item><title>Risk Stewards: Cap and IRM Changes on Aave V4 / 2026.11.27 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-cap-and-irm-changes-on-aave-v4-2026-11-27--26530.html</link>
+<guid isPermaLink="false">forum-aave-26530</guid><pubDate>Fri, 27 Nov 2026 17:12:09 +0000</pubDate>
+<description>LlamaRisk recommends raising many add and draw caps across Aave V4 hubs and spokes, plus small slope1 increases for frxUSD and USDT on the Ethereum Core Hub.</description></item>
+<item><title>Technical scope to register SwapAssetFacet and Spark&#x27;s SLL DPAU cBEAM activation (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-technical-scope-to-register-swapassetfacet-and-spark-s-sll-dpau-cbeam-activa--28517.html</link>
+<guid isPermaLink="false">forum-sky-28517</guid><pubDate>Fri, 27 Nov 2026 15:25:25 +0000</pubDate>
+<description>A technical scope proposes registering SwapAssetFacet on the Core Beacon and adding Spark&#x27;s new Ethereum SLL DPAU to the PAS Configurator, planned for the 2026-12-03 spell.</description></item>
+<item><title>Technical scope for whitelisting new NFAT facets (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-technical-scope-for-whitelisting-new-nfat-facets--28516.html</link>
+<guid isPermaLink="false">forum-sky-28516</guid><pubDate>Fri, 27 Nov 2026 15:21:42 +0000</pubDate>
+<description>A technical scope proposes whitelisting the NFAT Halo and NFAT Prime facets on the core-owned DPAU Beacon so the new Test Halo and Osero can add them, planned for the 2026-12-03 spell.</description></item>
+<item><title>Risk Stewards: Cap and IRM Changes on Aave V3 / 2026.11.27 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-cap-and-irm-changes-on-aave-v3-2026-11-27--26529.html</link>
+<guid isPermaLink="false">forum-aave-26529</guid><pubDate>Fri, 27 Nov 2026 14:35:12 +0000</pubDate>
+<description>LlamaRisk recommends lowering supply or borrow caps for WBTC, LINK and USDe (Mantle) and trimming the USDC optimal usage ratio from 91% to 90% on Aave V3.</description></item>
+<item><title>Reserves withdrawal from deprecated Comet markets (compound)</title><link>https://estejosh.github.io/feraltrek/p/compound-reserves-withdrawal-from-deprecated-comet-markets-d-8307.html</link>
+<guid isPermaLink="false">forum-compound-8307</guid><pubDate>Fri, 27 Nov 2026 14:26:57 +0000</pubDate>
+<description>A forum report says a series of Compound v3 proposals pulled base-asset reserves out of deprecated L2 markets and sent about 895,500 USD in stablecoins plus about 171.39 ETH/WETH to the Mainnet Timelock.</description></item>
 <item><title>Syrup USDC (syrupUSDC) on Aave X Layer Assessments (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-syrup-usdc-syrupusdc-on-aave-x-layer-assessments--26521.html</link>
 <guid isPermaLink="false">forum-aave-26521</guid><pubDate>Thu, 26 Nov 2026 21:02:09 +0000</pubDate>
 <description>A single thread collecting risk and technical assessments of syrupUSDC on Aave X Layer.</description></item>
@@ -130,25 +151,4 @@
 <item><title>Immediate one-off SKY buyback (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-immediate-one-off-sky-buyback--28439.html</link>
 <guid isPermaLink="false">forum-sky-28439</guid><pubDate>Thu, 19 Nov 2026 19:28:10 +0000</pubDate>
 <description>The Core Council announces a one-off buyback of SKY: 750k USDS a day for 7 days (5.25M USDS total), with the SKY burned.</description></item>
-<item><title>Risk Stewards: Supply and Borrow Cap and IRM Changes on Aave V3 / 2026.11.19 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-supply-and-borrow-cap-and-irm-changes-on-aave-v3-2026-11-19--26447.html</link>
-<guid isPermaLink="false">forum-aave-26447</guid><pubDate>Thu, 19 Nov 2026 15:28:05 +0000</pubDate>
-<description>LlamaRisk recommends raising several Aave V3 Core supply caps (USDC to 5B, WETH, wstETH, cbBTC, weETH) and cutting caps on Plasma, Mantle, Monad, Optimism, Polygon and Gnosis.</description></item>
-<item><title>Temporary measures to stabilize Sky token price (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-temporary-measures-to-stabilize-sky-token-price--28435.html</link>
-<guid isPermaLink="false">forum-sky-28435</guid><pubDate>Thu, 19 Nov 2026 14:27:59 +0000</pubDate>
-<description>A forum post proposes redirecting staking emissions toward SKY-SKY staking and temporarily cutting ABC Step 2 to 25% to increase buybacks.</description></item>
-<item><title>Security Council: Lead Election (optimism)</title><link>https://estejosh.github.io/feraltrek/p/optimism-security-council-lead-election--10991.html</link>
-<guid isPermaLink="false">forum-optimism-10991</guid><pubDate>Thu, 19 Nov 2026 13:20:43 +0000</pubDate>
-<description>Optimism opens the election for the Security Council Lead, a 24-month role that now also recruits and nominates the Council&#x27;s key holders. Self-nominations close 25 November.</description></item>
-<item><title>LEGO Grant Proposal: eth-dvt-signer (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-lego-grant-proposal-eth-dvt-signer--12211.html</link>
-<guid isPermaLink="false">forum-lido-12211</guid><pubDate>Thu, 19 Nov 2026 10:22:18 +0000</pubDate>
-<description>A one-person project asks for a $37,000 LEGO grant to build eth-dvt-signer, a threshold validator signer for on-prem AMD SEV-SNP hardware, in response to the Lido signer RFP.</description></item>
-<item><title>[December 3, 2026] Proposed changes to Osero for upcoming Spell (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-december-3-2026-proposed-changes-to-osero-for-upcoming-spell--28433.html</link>
-<guid isPermaLink="false">forum-sky-28433</guid><pubDate>Thu, 19 Nov 2026 10:18:06 +0000</pubDate>
-<description>Proposed changes for the Dec 3, 2026 spells would let Osero send USDS to and subscribe USDS in a Test NFAT Facility for the NFAT Pilot, and raise Osero&#x27;s allocator vault debt ceiling from 100M to 500M USDS.</description></item>
-<item><title>Zodiac Reality Module on the legacy Safe: Invalid or No? (gnosis)</title><link>https://estejosh.github.io/feraltrek/p/gnosis-zodiac-reality-module-on-the-legacy-safe-invalid-or-no--12543.html</link>
-<guid isPermaLink="false">forum-gnosis-12543</guid><pubDate>Thu, 19 Nov 2026 02:15:13 +0000</pubDate>
-<description>A forum post says a question about a proposal that does not exist on Snapshot was submitted to the Reality module of GnosisDAO&#x27;s legacy Safe, and argues the correct answer is No.</description></item>
-<item><title>[ARFC] Expand Coinbase Tokenized Equities on Base (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-arfc-expand-coinbase-tokenized-equities-on-base--26441.html</link>
-<guid isPermaLink="false">forum-aave-26441</guid><pubDate>Wed, 18 Nov 2026 20:58:51 +0000</pubDate>
-<description>An ARFC proposes adding six Coinbase tokenized equities (Netflix, Oracle, Palantir, AMD, ServiceNow, Strategy) as collateral-only reserves on the Aave V4 Equities Hub on Base.</description></item>
 </channel></rss>

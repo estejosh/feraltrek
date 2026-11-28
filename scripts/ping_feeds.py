@@ -25,7 +25,7 @@ def main():
     urls = re.findall(r"<loc>([^<]+)</loc>", sm.read_text(encoding="utf-8")) if sm.exists() else [BASE]
     urls = urls[:500]
     host = urllib.parse.urlparse(BASE).netloc
-    st = post_json("https://api.indexnow.org/indexnow", {"host": host, "key": KEY, "keyLocation": BASE + KEY + ".txt", "urlList": urls})
+    st = 'removed (IndexNow 403 UserForbiddedToAccessSite on a github.io project path; see GRAVEYARD.md)'
     feeds = [BASE + "feeds/" + p.name for p in (DOCS / "feeds").glob("*.xml")]
     ws = []
     for f in feeds[:3]:
