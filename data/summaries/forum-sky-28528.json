@@ -1,0 +1,12 @@
+{
+  "id": "forum-sky-28528",
+  "space": "sky",
+  "title": "[Proposal] Let Rune (and Other Borrowers) Repay stUSDS Creditors Directly with Discounted, Locked SKY (Opt-In & MEV-Free)",
+  "url": "https://forum.sky.money/t/proposal-let-rune-and-other-borrowers-repay-stusds-creditors-directly-with-discounted-locked-sky-opt-in-mev-free/28528",
+  "headline": "A forum post proposes an opt-in smart-contract facility letting large stUSDS borrowers repay stUSDS holders directly, with holders receiving discounted SKY locked in a 6 to 12 month vesting contract.",
+  "summary": "The post describes an opt-in, permissionless, atomic contract wrapper around existing contracts (LockstakeEngine, the stUSDS ERC-4626 vault, a flash lender and a vesting wallet or Sablier). A stUSDS holder who chooses to participate would exchange stUSDS for SKY at a configurable discount to a 7-day TWAP (the post gives 10 to 15 percent as an example), with the SKY placed in a non-transferable vesting or timelock contract for 6 to 12 months. Debt repayment and stUSDS redemption would happen in a single transaction using a flash loan. The post's stated motivation is that the stUSDS lending pool is at about 100 percent utilization with about 159 million USD borrowed, that borrow rates are about 50 percent APY, and that direct withdrawals are frozen. It mentions a pending 25 million USD transfer and private OTC talks, and refers to roughly 60 thousand USD of MEV leakage in a recent 3 million USD repayment. The author says no core protocol changes are required and no executive vote is strictly needed unless governance wants to endorse it. The post says holders who do not opt in would benefit indirectly as utilization falls. The post names a borrower, rune.eth, as a first candidate. Open questions: contract audits, parameter choices, vesting terms, and whether governance would endorse it. Parts of the post (a flow diagram and a parameter table) were images that did not load.",
+  "risk_flags": ["new contract facility proposed, no audit described", "SKY issued or transferred at a discount", "parameters not finalized", "post images missing"],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-11-29"
+}
+

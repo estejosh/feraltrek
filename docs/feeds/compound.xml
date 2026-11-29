@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: compound</title><link>https://estejosh.github.io/feraltrek/</link>
 <description>New DAO governance proposals and discussions, summarized in plain English.</description>
-<lastBuildDate>Sat, 28 Nov 2026 22:08:59 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 12:54:19 +0000</lastBuildDate>
 <item><title>Reserves withdrawal from deprecated Comet markets (compound)</title><link>https://estejosh.github.io/feraltrek/p/compound-reserves-withdrawal-from-deprecated-comet-markets-d-8307.html</link>
 <guid isPermaLink="false">forum-compound-8307</guid><pubDate>Fri, 27 Nov 2026 14:26:57 +0000</pubDate>
 <description>A forum report says a series of Compound v3 proposals pulled base-asset reserves out of deprecated L2 markets and sent about 895,500 USD in stablecoins plus about 171.39 ETH/WETH to the Mainnet Timelock.</description></item>

@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: sky</title><link>https://estejosh.github.io/feraltrek/</link>
 <description>New DAO governance proposals and discussions, summarized in plain English.</description>
-<lastBuildDate>Sat, 28 Nov 2026 22:08:59 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 12:54:19 +0000</lastBuildDate>
+<item><title>[Proposal] Let Rune (and Other Borrowers) Repay stUSDS Creditors Directly with Discounted, Locked SKY (Opt-In &amp; MEV-Free) (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-proposal-let-rune-and-other-borrowers-repay-stusds-creditors-directly-with-d--28528.html</link>
+<guid isPermaLink="false">forum-sky-28528</guid><pubDate>Sun, 29 Nov 2026 11:49:53 +0000</pubDate>
+<description>A forum post proposes an opt-in smart-contract facility letting large stUSDS borrowers repay stUSDS holders directly, with holders receiving discounted SKY locked in a 6 to 12 month vesting contract.</description></item>
+<item><title>Technical Scope: X Layer Spark Blue Chip USDC Morpho Vault Allocator Addition (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-technical-scope-x-layer-spark-blue-chip-usdc-morpho-vault-allocator-addition--28525.html</link>
+<guid isPermaLink="false">forum-sky-28525</guid><pubDate>Sat, 28 Nov 2026 22:09:18 +0000</pubDate>
+<description>Spark proposes adding the spUSDC PAU Administered Agent as a second allocator on its Blue Chip USDC Morpho vault on X Layer; the existing ALM Relayer Multisig stays an allocator.</description></item>
 <item><title>Technical Scope: X-Layer spUSDG Savings Vault Deployment (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-technical-scope-x-layer-spusdg-savings-vault-deployment--28523.html</link>
 <guid isPermaLink="false">forum-sky-28523</guid><pubDate>Sat, 28 Nov 2026 21:15:09 +0000</pubDate>
 <description>A technical scope proposes deploying Spark Savings USDG (spUSDG) on X-Layer in its own segregated Diamond PAU, with no Sky capital involved and a 0% vault savings rate at launch.</description></item>

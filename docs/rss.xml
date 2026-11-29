@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest</title><link>https://estejosh.github.io/feraltrek/</link>
 <description>New DAO governance proposals and discussions, summarized in plain English.</description>
-<lastBuildDate>Sat, 28 Nov 2026 22:08:59 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 12:54:19 +0000</lastBuildDate>
+<item><title>[Proposal] Let Rune (and Other Borrowers) Repay stUSDS Creditors Directly with Discounted, Locked SKY (Opt-In &amp; MEV-Free) (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-proposal-let-rune-and-other-borrowers-repay-stusds-creditors-directly-with-d--28528.html</link>
+<guid isPermaLink="false">forum-sky-28528</guid><pubDate>Sun, 29 Nov 2026 11:49:53 +0000</pubDate>
+<description>A forum post proposes an opt-in smart-contract facility letting large stUSDS borrowers repay stUSDS holders directly, with holders receiving discounted SKY locked in a 6 to 12 month vesting contract.</description></item>
+<item><title>Technical Scope: X Layer Spark Blue Chip USDC Morpho Vault Allocator Addition (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-technical-scope-x-layer-spark-blue-chip-usdc-morpho-vault-allocator-addition--28525.html</link>
+<guid isPermaLink="false">forum-sky-28525</guid><pubDate>Sat, 28 Nov 2026 22:09:18 +0000</pubDate>
+<description>Spark proposes adding the spUSDC PAU Administered Agent as a second allocator on its Blue Chip USDC Morpho vault on X Layer; the existing ALM Relayer Multisig stays an allocator.</description></item>
 <item><title>Technical Scope: X-Layer spUSDG Savings Vault Deployment (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-technical-scope-x-layer-spusdg-savings-vault-deployment--28523.html</link>
 <guid isPermaLink="false">forum-sky-28523</guid><pubDate>Sat, 28 Nov 2026 21:15:09 +0000</pubDate>
 <description>A technical scope proposes deploying Spark Savings USDG (spUSDG) on X-Layer in its own segregated Diamond PAU, with no Sky capital involved and a 0% vault savings rate at launch.</description></item>
@@ -145,10 +151,4 @@
 <item><title>Risk Stewards: Supply and Borrow Cap and IRM Changes on Aave V3 / 2026.11.20 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-supply-and-borrow-cap-and-irm-changes-on-aave-v3-2026-11-20--26457.html</link>
 <guid isPermaLink="false">forum-aave-26457</guid><pubDate>Fri, 20 Nov 2026 11:08:13 +0000</pubDate>
 <description>LlamaRisk recommends raising Aave V3 Core caps (USDC borrow to 4B, USDe, sUSDe, WBTC), cutting many caps across other instances, and setting rsETH-family supply caps to 1.</description></item>
-<item><title>Aave V3.8 for integrators: what the reentrancy guard covers and what it leaves open (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-aave-v3-8-for-integrators-what-the-reentrancy-guard-covers-and-what-it-leav--26456.html</link>
-<guid isPermaLink="false">forum-aave-26456</guid><pubDate>Fri, 20 Nov 2026 10:57:45 +0000</pubDate>
-<description>A technical forum post reviews Aave V3.8&#x27;s new reentrancy lock: most Pool actions are now guarded, but flash loan callbacks stay open, as in V3.7.</description></item>
-<item><title>Immediate one-off SKY buyback (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-immediate-one-off-sky-buyback--28439.html</link>
-<guid isPermaLink="false">forum-sky-28439</guid><pubDate>Thu, 19 Nov 2026 19:28:10 +0000</pubDate>
-<description>The Core Council announces a one-off buyback of SKY: 750k USDS a day for 7 days (5.25M USDS total), with the SKY burned.</description></item>
 </channel></rss>

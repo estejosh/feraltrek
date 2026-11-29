@@ -1,0 +1,11 @@
+{
+  "id": "forum-sky-28525",
+  "space": "sky",
+  "title": "Technical Scope: X Layer Spark Blue Chip USDC Morpho Vault Allocator Addition",
+  "url": "https://forum.sky.money/t/technical-scope-x-layer-spark-blue-chip-usdc-morpho-vault-allocator-addition/28525",
+  "headline": "Spark proposes adding the spUSDC PAU Administered Agent as a second allocator on its Blue Chip USDC Morpho vault on X Layer; the existing ALM Relayer Multisig stays an allocator.",
+  "summary": "This technical scope covers one action: adding the spUSDC PAU Administered Agent as an allocator of the Spark Blue Chip USDC Morpho Vault V2 on X Layer, so the Spark ALM planner can make allocator calls through the same contract its actors already use. The vault was onboarded in the November 19, 2026 Spark spell with the ALM Relayer Multisig as its only allocator; that multisig remains an allocator and no removal date is set. The post lists the timing: forum post on November 27, an SPK poll in the sparkfi.eth Snapshot space from November 30 to December 3, 2026, and, if the poll approves, one transaction from the 2-of-2 curator Safe on December 3. The change is made in one transaction because the allocator timelock is zero, so it is not queued before the poll closes. The post says no contract is deployed or upgraded, cites ChainSecurity and Blackthorn audits of Morpho Vault V2 and ChainSecurity and Cantina audits of the Administered Agent, and says the vault bytecode matches a previously audited Ethereum vault apart from the asset immutable. It also says no sentinel, cap, adapter, timelock or fee changes are made, and that an Atlas edit on November 30 would record the allocator addresses. Post-checks are read-only allocator lookups plus a forum report within 24 hours of execution. Open questions: the poll outcome and the exact execution date.",
+  "risk_flags": ["adds a new allocator role on a live vault", "allocator timelock is zero, executes in one transaction", "depends on an SPK poll not yet held"],
+  "vote": "Discussion stage; SPK poll planned 2026-11-30 to 2026-12-03",
+  "written": "2026-11-29"
+}
