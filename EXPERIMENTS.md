@@ -39,3 +39,5 @@ One entry per experiment. The un-drifter adds, closes, and judges them.
 - Metric: USDC payments; secondary: inbound email, indexed pages, Nostr engagement.
 - Review by: 2026-12-07 (2 weeks). First gate 2026-11-26: a free public data source for unlock schedules must be confirmed with no key or paid API; if none, fall back to the second option in PLAN.md.
 - Result: (open)
+
+- Interim review 2026-11-30 (un-drifter): KEEP. Day 7 of 14. Gate passed 11-24; pages, RSS and sample email live since 11-26/27 (131 tokens, 184 events in the next 30 days, 207 governance items). 0 USDC, 0 payments, 0 subscribers, no inbound email, no traffic, indexed-page or Nostr engagement data (still no instrumentation: the 11-23 graveyard rule is not met yet). Live-site check found the front page leading with a bad figure (SPCX tokenized stock, $39.9B for one event) and a stale governance title/H1. Both are fixed first this week, then a metrics_history.csv counter and monthly/largest pages. The product has had four days live, so no verdict before 12-07.
