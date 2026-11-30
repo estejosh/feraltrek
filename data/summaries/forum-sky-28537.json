@@ -1,0 +1,11 @@
+{
+  "id": "forum-sky-28537",
+  "space": "sky",
+  "title": "Delayed Migration Penalty Update - December 3rd Spell",
+  "url": "https://forum.sky.money/t/delayed-migration-penalty-update-december-3rd-spell/28537",
+  "headline": "The December 3rd spell is planned to raise the MKR to SKY Delayed Upgrade Penalty by 1 percentage point, from 5% to 6%.",
+  "summary": "The post cites Atlas section A.4.1.2.1.3, which set the Delayed Upgrade Penalty for the MKR to SKY conversion contract at 1% in the September 18, 2025 Executive Vote and says it is to rise by 1 percentage point every 3 months. Because the December 3rd Spell is the closest fit to the next 3-month mark, an action raising the penalty from 5% to 6% will be included in the spell contents. If the spell passes, it fulfills the Atlas intention of raising the penalty every three months. The only parameter change listed is the penalty increase. No other amounts are involved. Open question: the post does not state who authored it or the date by which holders could convert before the change.",
+  "risk_flags": ["parameter change: MKR to SKY penalty 5% to 6%"],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-11-30"
+}

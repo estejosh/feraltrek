@@ -1,0 +1,11 @@
+{
+  "id": "forum-sky-28535",
+  "space": "sky",
+  "title": "Proposal: Sustainable stUSDS Liquidity Recovery and Protocol Capital Preservation",
+  "url": "https://forum.sky.money/t/proposal-sustainable-stusds-liquidity-recovery-and-protocol-capital-preservation/28535",
+  "headline": "A community member suggests that any financial support to related-party borrowers be structured as repayable loans, and asks whether the 25 million USDS allocation to SFF could include a capital recovery mechanism.",
+  "summary": "A forum post from a SKY holder, not an official proposal, backs restoring stUSDS liquidity and adds four suggestions: (1) debt-repayment support structured as repayable internal loans with preferential rates benchmarked against SKY staking yields; (2) monthly principal and interest repayments deducted automatically from staking rewards, savings income and investment returns; (3) SKY collateral released after stUSDS debt repayment staying under lock-up or staking arrangements; and (4) a question to the governance team on whether the proposed 25 million USDS allocation to SFF could use a structured capital recovery mechanism. The author says the aim is to protect depositors, borrowers, protocol capital and SKY holders, and invites feedback from the Core Council, SFF, delegates and the community. No amounts beyond the 25 million USDS figure are given, and no implementation details or contract changes are specified. Open questions: whether governance wants repayment terms attached to the SFF allocation, and how enforceable terms would work.",
+  "risk_flags": ["references 25M USDS allocation to SFF", "informal suggestion, no formal proposal text"],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-11-30"
+}

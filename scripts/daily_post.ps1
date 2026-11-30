@@ -1,5 +1,8 @@
 # Daily worker, step 2: rebuild site, check payments, send digest (on digest day), metrics, log, push.
-param([string]$Note = "daily run")
+# Unquoted -Note text used to keep only its first word (log lines "Two", "12"); join the rest back in.
+param([string]$Note = "daily run", [Parameter(ValueFromRemainingArguments = $true)][string[]]$Rest)
+if ($Rest) { $Note = (@($Note) + $Rest) -join ' ' }
+if ($Note.Trim().Length -lt 15) { $Note = "$Note (short note: worker should say items summarized/skipped and plan step done)" }
 $ErrorActionPreference = 'Continue'
 Set-Location (Split-Path $PSScriptRoot -Parent)
 $out = @()

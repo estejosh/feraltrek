@@ -1,0 +1,11 @@
+{
+  "id": "forum-sky-28530",
+  "space": "sky",
+  "title": "Atlas Edit Weekly Cycle Proposal - Week Of 2026-11-30",
+  "url": "https://forum.sky.money/t/atlas-edit-weekly-cycle-proposal-week-of-2026-11-30/28530",
+  "headline": "Core GovOps proposes this week's batch of edits to the Sky Atlas, including raising the Galaxy Warehouse maximum exposure from 500,000,000 to 1,000,000,000 USD.",
+  "summary": "Core GovOps submitted the weekly Atlas Edit proposal, with the full text in a GitHub pull request (#394, sky-ecosystem/next-gen-atlas). The listed edits: raise the Galaxy Warehouse maximum exposure from 500,000,000 USD to 1,000,000,000 USD, matching a facility with Galaxy that allows up to 1,000,000,000 USD in total loans; correct the Kicker Module documents to match the deployed contract (funds move from the Surplus Buffer to the Splitter when the buffer is at or above the sum of khump and kbump, with no parameter values changed); update the PAU Factory, Administered Agent Factory and Swap Asset Facet addresses ahead of the Swap Asset Facet's approval in the December 3, 2026 Executive Vote; record the Controller pairing of the PAS Operators and the Spark Diamond PAU Configurator setup; set hop and maxChange rate limit bounds for the Spark Diamond PAU on Ethereum Mainnet to the default values; record a Freezer Multisig for the Test NFAT Facility contract; record Allocator role holders for Spark's X Layer Morpho USDC vault; apply the Diamond PAU documents to all Agents; reserve Reward Code ranges for Pattern, Obex and Launch Agent 7; record the 900,000 USDS November 2026 grant to the Skybase Foundation made in the November 5, 2026 Executive Vote; and make housekeeping wording fixes. Open question: how the larger Galaxy exposure limit interacts with other risk limits is not described in the post.",
+  "risk_flags": ["raises Galaxy Warehouse max exposure to 1,000,000,000 USD", "multiple contract address updates", "touches several documents at once"],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-11-30"
+}

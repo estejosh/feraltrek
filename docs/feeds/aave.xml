@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: aave</title><link>https://estejosh.github.io/feraltrek/</link>
 <description>New DAO governance proposals and discussions, summarized in plain English.</description>
-<lastBuildDate>Sun, 29 Nov 2026 12:54:19 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 12:57:54 +0000</lastBuildDate>
+<item><title>[ARFC] Aave Codebase Licence Records Alignment (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-arfc-aave-codebase-licence-records-alignment--26571.html</link>
+<guid isPermaLink="false">forum-aave-26571</guid><pubDate>Mon, 30 Nov 2026 12:28:36 +0000</pubDate>
+<description>An ARFC asks the Aave DAO to confirm how its codebases are licensed and to ratify one authoritative onchain licence record per release for Aave V3.1 to V3.7.</description></item>
 <item><title>syrupUSDG on Aave Arbitrum Assessments (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-syrupusdg-on-aave-arbitrum-assessments--26531.html</link>
 <guid isPermaLink="false">forum-aave-26531</guid><pubDate>Fri, 27 Nov 2026 20:08:19 +0000</pubDate>
 <description>Low-information proposal</description></item>
@@ -148,7 +151,4 @@
 <item><title>ACLManager: RISK_ADMIN_ROLE grants, Sep 2026 — decoded (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-aclmanager-risk-admin-role-grants-sep-2026-decoded--26139.html</link>
 <guid isPermaLink="false">forum-aave-26139</guid><pubDate>Mon, 09 Nov 2026 00:45:03 +0000</pubDate>
 <description>A forum post decodes three RISK_ADMIN_ROLE grants on Aave V3 Ethereum since 2 September 2026, all sent by the governance Executor, and notes the role can change caps and risk parameters without a full vote.</description></item>
-<item><title>Request: wallet list behind the Aave Insights treasury figure (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-request-wallet-list-behind-the-aave-insights-treasury-figure--26135.html</link>
-<guid isPermaLink="false">forum-aave-26135</guid><pubDate>Mon, 09 Nov 2026 00:44:15 +0000</pubDate>
-<description>An independent treasury analysis service asks TokenLogic for the wallet list and method behind the Aave Insights treasury figure ($260.65M at Q3 2026 close) so it can reconcile its own numbers.</description></item>
 </channel></rss>

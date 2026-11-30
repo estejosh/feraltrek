@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest</title><link>https://estejosh.github.io/feraltrek/</link>
 <description>New DAO governance proposals and discussions, summarized in plain English.</description>
-<lastBuildDate>Sun, 29 Nov 2026 12:54:19 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 12:57:54 +0000</lastBuildDate>
+<item><title>[ARFC] Aave Codebase Licence Records Alignment (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-arfc-aave-codebase-licence-records-alignment--26571.html</link>
+<guid isPermaLink="false">forum-aave-26571</guid><pubDate>Mon, 30 Nov 2026 12:28:36 +0000</pubDate>
+<description>An ARFC asks the Aave DAO to confirm how its codebases are licensed and to ratify one authoritative onchain licence record per release for Aave V3.1 to V3.7.</description></item>
+<item><title>Urgent: Out-of-Schedule Spell (SFF Transfer - Nov 26) Still Stalled After 4 Days (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-urgent-out-of-schedule-spell-sff-transfer-nov-26-still-stalled-after-4-days--28538.html</link>
+<guid isPermaLink="false">forum-sky-28538</guid><pubDate>Sun, 29 Nov 2026 23:25:06 +0000</pubDate>
+<description>A forum post says the November 26 out-of-schedule spell for a 25M USDS transfer to SFF had not reached its vote threshold four days after going live.</description></item>
+<item><title>Delayed Migration Penalty Update - December 3rd Spell (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-delayed-migration-penalty-update-december-3rd-spell--28537.html</link>
+<guid isPermaLink="false">forum-sky-28537</guid><pubDate>Sun, 29 Nov 2026 23:05:09 +0000</pubDate>
+<description>The December 3rd spell is planned to raise the MKR to SKY Delayed Upgrade Penalty by 1 percentage point, from 5% to 6%.</description></item>
+<item><title>Proposal: Sustainable stUSDS Liquidity Recovery and Protocol Capital Preservation (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-proposal-sustainable-stusds-liquidity-recovery-and-protocol-capital-preserva--28535.html</link>
+<guid isPermaLink="false">forum-sky-28535</guid><pubDate>Sun, 29 Nov 2026 22:50:13 +0000</pubDate>
+<description>A community member suggests that any financial support to related-party borrowers be structured as repayable loans, and asks whether the 25 million USDS allocation to SFF could include a capital recovery mechanism.</description></item>
+<item><title>Atlas Edit Weekly Cycle Proposal - Week Of 2026-11-30 (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-atlas-edit-weekly-cycle-proposal-week-of-2026-11-30--28530.html</link>
+<guid isPermaLink="false">forum-sky-28530</guid><pubDate>Sun, 29 Nov 2026 15:44:32 +0000</pubDate>
+<description>Core GovOps proposes this week&#x27;s batch of edits to the Sky Atlas, including raising the Galaxy Warehouse maximum exposure from 500,000,000 to 1,000,000,000 USD.</description></item>
 <item><title>[Proposal] Let Rune (and Other Borrowers) Repay stUSDS Creditors Directly with Discounted, Locked SKY (Opt-In &amp; MEV-Free) (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-proposal-let-rune-and-other-borrowers-repay-stusds-creditors-directly-with-d--28528.html</link>
 <guid isPermaLink="false">forum-sky-28528</guid><pubDate>Sun, 29 Nov 2026 11:49:53 +0000</pubDate>
 <description>A forum post proposes an opt-in smart-contract facility letting large stUSDS borrowers repay stUSDS holders directly, with holders receiving discounted SKY locked in a 6 to 12 month vesting contract.</description></item>
@@ -136,19 +151,4 @@
 <item><title>[ARFC] - Enable LiquidityBufferController Sweeps via Circle Gateway on Aave V4 Ethereum Core Hub (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-arfc-enable-liquiditybuffercontroller-sweeps-via-circle-gateway-on-aave-v4---26469.html</link>
 <guid isPermaLink="false">forum-aave-26469</guid><pubDate>Fri, 20 Nov 2026 22:32:21 +0000</pubDate>
 <description>A proposal would let Aave V4 move idle USDC from the Ethereum Core Hub into Circle Gateway to earn yield.</description></item>
-<item><title>Coinbase Wrapped BTC (cbBTC) on Aave Tempo Assessments (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-coinbase-wrapped-btc-cbbtc-on-aave-tempo-assessments--26468.html</link>
-<guid isPermaLink="false">forum-aave-26468</guid><pubDate>Fri, 20 Nov 2026 20:59:30 +0000</pubDate>
-<description>Low-information post: a thread collecting risk assessments for cbBTC on Aave Tempo.</description></item>
-<item><title>[Direct-To-AIP] Umbrella Reward Renewal and Parameter Update on Aave V3 Core (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-direct-to-aip-umbrella-reward-renewal-and-parameter-update-on-aave-v3-core--26462.html</link>
-<guid isPermaLink="false">forum-aave-26462</guid><pubDate>Fri, 20 Nov 2026 18:01:08 +0000</pubDate>
-<description>A direct-to-AIP proposal would extend Aave V3 Umbrella rewards to April 2, 2027 and raise stablecoin target liquidity.</description></item>
-<item><title>GIP-[XXX]: Blockscout SLA and Hosting Renewal (January 2027 - December 2027) (gnosis)</title><link>https://estejosh.github.io/feraltrek/p/gnosis-gip-xxx-blockscout-sla-and-hosting-renewal-january-2027-december-2027--12600.html</link>
-<guid isPermaLink="false">forum-gnosis-12600</guid><pubDate>Fri, 20 Nov 2026 15:42:26 +0000</pubDate>
-<description>A draft Gnosis funding proposal asks for $106,800 to renew Blockscout explorer hosting and SLA for 2027.</description></item>
-<item><title>Risk Stewards: Cap Changes on Aave V4 / 2026.11.20 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-cap-changes-on-aave-v4-2026-11-20--26458.html</link>
-<guid isPermaLink="false">forum-aave-26458</guid><pubDate>Fri, 20 Nov 2026 14:01:31 +0000</pubDate>
-<description>A risk-service forum post recommends raising several supply and borrow caps on Aave V4 and lowering the LBTC cap.</description></item>
-<item><title>Risk Stewards: Supply and Borrow Cap and IRM Changes on Aave V3 / 2026.11.20 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-supply-and-borrow-cap-and-irm-changes-on-aave-v3-2026-11-20--26457.html</link>
-<guid isPermaLink="false">forum-aave-26457</guid><pubDate>Fri, 20 Nov 2026 11:08:13 +0000</pubDate>
-<description>LlamaRisk recommends raising Aave V3 Core caps (USDC borrow to 4B, USDe, sUSDe, WBTC), cutting many caps across other instances, and setting rsETH-family supply caps to 1.</description></item>
 </channel></rss>

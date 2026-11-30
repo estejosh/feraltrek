@@ -2,14 +2,15 @@
 import json, os, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-CFG = json.loads((ROOT / "config" / "project.json").read_text(encoding="utf-8"))
+CFG = json.loads((ROOT / "config" / "project.json").read_text(encoding="utf-8-sig"))
 PRIVATE = ROOT / "data" / "private"
 PRIVATE.mkdir(parents=True, exist_ok=True)
 
 
 def load(path, default):
+    # utf-8-sig: PowerShell writes JSON with a BOM; plain utf-8 crashed build/nostr/metrics on 11-27 and 11-28.
     p = pathlib.Path(path)
-    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else default
+    return json.loads(p.read_text(encoding="utf-8-sig")) if p.exists() else default
 
 
 def save(path, obj):

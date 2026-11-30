@@ -1,0 +1,12 @@
+{
+  "id": "forum-aave-26571",
+  "space": "aave",
+  "title": "[ARFC] Aave Codebase Licence Records Alignment",
+  "url": "https://governance.aave.com/t/arfc-aave-codebase-licence-records-alignment/26571",
+  "headline": "An ARFC asks the Aave DAO to confirm how its codebases are licensed and to ratify one authoritative onchain licence record per release for Aave V3.1 to V3.7.",
+  "summary": "The request for comments asks the DAO to confirm or reaffirm how its codebases are licensed, approve the authoritative licensing records for Aave V3.1 to V3.7, and apply the same approach to other licensed codebases, including Umbrella, Governance V3 and Aave Delivery Infrastructure. It says a review of published licences and onchain records found room for improvement across releases, and that the ratified records would form part of the codebase IP data to transfer to the Aave Foundation under a separate proposal (ARFC The Aave Foundation, Phase 1). It recalls that Aave governance chose a Business Source Licence for Aave V3 in December 2021. Four principles are put forward: one release, one Licensed Work; governance decides and the vote is the record; the licence text and onchain record agree; and records are held by names the DAO controls. For V3.1 to V3.7 the DAO would ratify per-release terms, including a Change Date five years after each version's activation AIP was first executed. No treasury spend is mentioned in the part reviewed. Open questions: how differences between files and onchain records would be resolved.",
+  "risk_flags": ["licence terms for V3.1 to V3.7", "links to Aave Foundation IP transfer"],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-11-30"
+}
+
