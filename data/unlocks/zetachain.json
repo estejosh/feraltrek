@@ -12,7 +12,7 @@
       "tokens": 44260416.67,
       "groups": "ecosystem, noncirculating, farming, insiders",
       "type": "cliff",
-      "usd": 1120498.08,
+      "usd": 1279551.52,
       "pct_of_max": 2.108
     },
     {
@@ -21,7 +21,7 @@
       "tokens": 44260416.67,
       "groups": "ecosystem, noncirculating, farming, insiders",
       "type": "cliff",
-      "usd": 1120498.08,
+      "usd": 1279551.52,
       "pct_of_max": 2.108
     },
     {
@@ -30,7 +30,7 @@
       "tokens": 21802083.33,
       "groups": "ecosystem, noncirculating, farming",
       "type": "cliff",
-      "usd": 551942.22,
+      "usd": 630289.79,
       "pct_of_max": 1.038
     },
     {
@@ -39,7 +39,7 @@
       "tokens": 21802083.33,
       "groups": "ecosystem, noncirculating, farming",
       "type": "cliff",
-      "usd": 551942.22,
+      "usd": 630289.79,
       "pct_of_max": 1.038
     },
     {
@@ -48,7 +48,7 @@
       "tokens": 21802083.33,
       "groups": "ecosystem, noncirculating, farming",
       "type": "cliff",
-      "usd": 551942.22,
+      "usd": 630289.79,
       "pct_of_max": 1.038
     },
     {
@@ -57,7 +57,7 @@
       "tokens": 21802083.33,
       "groups": "ecosystem, noncirculating, farming",
       "type": "cliff",
-      "usd": 551942.22,
+      "usd": 630289.79,
       "pct_of_max": 1.038
     },
     {
@@ -66,7 +66,7 @@
       "tokens": 21802083.33,
       "groups": "ecosystem, noncirculating, farming",
       "type": "cliff",
-      "usd": 551942.22,
+      "usd": 630289.79,
       "pct_of_max": 1.038
     },
     {
@@ -75,7 +75,7 @@
       "tokens": 21802083.33,
       "groups": "ecosystem, noncirculating, farming",
       "type": "cliff",
-      "usd": 551942.22,
+      "usd": 630289.79,
       "pct_of_max": 1.038
     },
     {
@@ -84,7 +84,7 @@
       "tokens": 19177083.33,
       "groups": "noncirculating, farming",
       "type": "cliff",
-      "usd": 485487.64,
+      "usd": 554402.06,
       "pct_of_max": 0.913
     },
     {
@@ -93,7 +93,7 @@
       "tokens": 19177083.33,
       "groups": "noncirculating, farming",
       "type": "cliff",
-      "usd": 485487.64,
+      "usd": 554402.06,
       "pct_of_max": 0.913
     },
     {
@@ -102,7 +102,7 @@
       "tokens": 19177083.33,
       "groups": "noncirculating, farming",
       "type": "cliff",
-      "usd": 485487.64,
+      "usd": 554402.06,
       "pct_of_max": 0.913
     },
     {
@@ -111,7 +111,7 @@
       "tokens": 19177083.33,
       "groups": "noncirculating, farming",
       "type": "cliff",
-      "usd": 485487.64,
+      "usd": 554402.06,
       "pct_of_max": 0.913
     },
     {
@@ -120,10 +120,19 @@
       "tokens": 19177083.33,
       "groups": "noncirculating, farming",
       "type": "cliff",
-      "usd": 485487.64,
+      "usd": 554402.06,
+      "pct_of_max": 0.913
+    },
+    {
+      "ts": 1830343521,
+      "date": "2028-01-01",
+      "tokens": 19177083.33,
+      "groups": "noncirculating, farming",
+      "type": "cliff",
+      "usd": 554402.06,
       "pct_of_max": 0.913
     }
   ],
-  "price_usd": 0.025316031,
-  "fetched": "2026-11-25"
+  "price_usd": 0.028909613,
+  "fetched": "2026-12-01"
 }

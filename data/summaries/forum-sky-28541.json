@@ -1,0 +1,15 @@
+{
+  "id": "forum-sky-28541",
+  "space": "sky",
+  "title": "Sky Frontier Foundation Announces Galaxy Digital-Led Investor Group Has Signed Agreement to Acquire ~3.2 Billion SKY Tokens to Enable Repayment of Largest stUSDS Borrowing Position",
+  "url": "https://forum.sky.money/t/sky-frontier-foundation-announces-galaxy-digital-led-investor-group-has-signed-agreement-to-acquire-3-2-billion-sky-tokens-to-enable-repayment-of-largest-stusds-borrowing-position/28541",
+  "headline": "Sky Frontier Foundation announces that a Galaxy Digital-led investor group signed an agreement to acquire about 3.2 billion SKY tokens for about $103 million.",
+  "summary": "A short announcement post. It says the agreement was signed by an investor group led by Galaxy, covering roughly 3.2 billion SKY tokens for roughly $103 million. It says the purchase is meant in part to repay the majority of a large stUSDS borrowing position held by Rune Christensen, with settlement starting on 30 November. The post body is only a few lines and points to a linked document for details; the terms, schedule and any governance steps are not set out in the post itself. Open questions from the text alone: the exact settlement schedule, how much of the position is repaid, and what approvals, if any, are required.",
+  "risk_flags": [
+    "large token purchase",
+    "repayment of a large borrowing position",
+    "details only in linked document"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-01"
+}

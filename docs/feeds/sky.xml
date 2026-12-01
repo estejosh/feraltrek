@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: sky</title><link>https://estejosh.github.io/feraltrek/</link>
-<description>New DAO governance proposals and discussions, summarized in plain English.</description>
-<lastBuildDate>Mon, 30 Nov 2026 12:57:54 +0000</lastBuildDate>
+<description>Token unlock calendar and new DAO governance proposals, summarized in plain English. Data only, not advice.</description>
+<lastBuildDate>Tue, 01 Dec 2026 12:55:50 +0000</lastBuildDate>
+<item><title>Technical scope for Test Halo cBEAM activation (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-technical-scope-for-test-halo-cbeam-activation--28544.html</link>
+<guid isPermaLink="false">forum-sky-28544</guid><pubDate>Mon, 30 Nov 2026 15:40:58 +0000</pubDate>
+<description>A technical scope post describes authorizing the Test Halo cBEAM to adjust the Test NFAT Facility&#x27;s rate limits through the PAS Configurator.</description></item>
+<item><title>Technical Scope for the Test Halo Launch and NFAT Facility initialization (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-technical-scope-for-the-test-halo-launch-and-nfat-facility-initialization--28543.html</link>
+<guid isPermaLink="false">forum-sky-28543</guid><pubDate>Mon, 30 Nov 2026 15:37:10 +0000</pubDate>
+<description>A technical scope post describes the spell that would initialize the Test NFAT Facility for the Test Halo pilot on Ethereum mainnet.</description></item>
+<item><title>SAEP-26: Strategic investment in SKY tokens (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-saep-26-strategic-investment-in-sky-tokens--28542.html</link>
+<guid isPermaLink="false">forum-sky-28542</guid><pubDate>Mon, 30 Nov 2026 15:20:24 +0000</pubDate>
+<description>SAEP-26 proposes that Spark add SKY as a strategic investment through a 5 million USDS forward purchase from Galaxy Trading Asia, delivered in six monthly parts from September 2027.</description></item>
+<item><title>Sky Frontier Foundation Announces Galaxy Digital-Led Investor Group Has Signed Agreement to Acquire ~3.2 Billion SKY Tokens to Enable Repayment of Largest stUSDS Borrowing Position (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-sky-frontier-foundation-announces-galaxy-digital-led-investor-group-has-sign--28541.html</link>
+<guid isPermaLink="false">forum-sky-28541</guid><pubDate>Mon, 30 Nov 2026 14:30:06 +0000</pubDate>
+<description>Sky Frontier Foundation announces that a Galaxy Digital-led investor group signed an agreement to acquire about 3.2 billion SKY tokens for about $103 million.</description></item>
 <item><title>Urgent: Out-of-Schedule Spell (SFF Transfer - Nov 26) Still Stalled After 4 Days (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-urgent-out-of-schedule-spell-sff-transfer-nov-26-still-stalled-after-4-days--28538.html</link>
 <guid isPermaLink="false">forum-sky-28538</guid><pubDate>Sun, 29 Nov 2026 23:25:06 +0000</pubDate>
 <description>A forum post says the November 26 out-of-schedule spell for a 25M USDS transfer to SFF had not reached its vote threshold four days after going live.</description></item>

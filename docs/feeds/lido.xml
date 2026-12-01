@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: lido</title><link>https://estejosh.github.io/feraltrek/</link>
-<description>New DAO governance proposals and discussions, summarized in plain English.</description>
-<lastBuildDate>Mon, 30 Nov 2026 12:57:54 +0000</lastBuildDate>
+<description>Token unlock calendar and new DAO governance proposals, summarized in plain English. Data only, not advice.</description>
+<lastBuildDate>Tue, 01 Dec 2026 12:55:50 +0000</lastBuildDate>
+<item><title>Active Treasury Management Mandate (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-active-treasury-management-mandate--12238.html</link>
+<guid isPermaLink="false">forum-lido-12238</guid><pubDate>Mon, 30 Nov 2026 18:39:55 +0000</pubDate>
+<description>A proposal asks Lido DAO to let its Treasury Management Committee actively manage up to $21 million of the treasury in a DAO-owned vault.</description></item>
+<item><title>2027 Ecosystem Grant Request (EGG) of $35M Baseline: Executing GOOSE-4 (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-2027-ecosystem-grant-request-egg-of-35m-baseline-executing-goose-4--12237.html</link>
+<guid isPermaLink="false">forum-lido-12237</guid><pubDate>Mon, 30 Nov 2026 18:25:38 +0000</pubDate>
+<description>The 2027 Ecosystem Grant Request asks for a $35M baseline to fund the Lido Foundations in delivering the GOOSE-4 goals.</description></item>
+<item><title>GOOSE-4: Lido DAO Goals for 2027 (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-goose-4-lido-dao-goals-for-2027--12236.html</link>
+<guid isPermaLink="false">forum-lido-12236</guid><pubDate>Mon, 30 Nov 2026 17:28:29 +0000</pubDate>
+<description>GOOSE-4 sets Lido DAO&#x27;s goals for 2027: scale its product portfolio and keep staking lean and resilient through upcoming Ethereum changes.</description></item>
 <item><title>LEGO Grant Proposal: RoundBeat for Lido community stakers (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-lego-grant-proposal-roundbeat-for-lido-community-stakers--12231.html</link>
 <guid isPermaLink="false">forum-lido-12231</guid><pubDate>Thu, 26 Nov 2026 11:20:50 +0000</pubDate>
 <description>A LEGO grant request of $9,950 for 12 months to give small Lido CSM operators free access to a validator monitoring and alert service, plus two new views.</description></item>

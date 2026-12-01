@@ -1,0 +1,15 @@
+{
+  "id": "forum-sky-28544",
+  "space": "sky",
+  "title": "Technical scope for Test Halo cBEAM activation",
+  "url": "https://forum.sky.money/t/technical-scope-for-test-halo-cbeam-activation/28544",
+  "headline": "A technical scope post describes authorizing the Test Halo cBEAM to adjust the Test NFAT Facility's rate limits through the PAS Configurator.",
+  "summary": "The post covers a Core change that would register the Test Halo cBEAM, RateLimits and Controller in BeamState and pair the cBEAM with both contracts, with all Controller actions kept disabled. The cBEAM, operated as a multisig by Soter Labs, could then adjust the Test NFAT Facility Diamond PAU's rate limits on Ethereum mainnet as the pilot moves through approved phases, once a separate Test Halo spell sets the initial limits and grants the PAS Configurator the admin role. Under the Atlas pilot rules, issuance limits can increase with a 16-hour hop per key and a maxChange of 1.2e18, each eligible increase capped at 20% of the current value; principal and interest repayment limits stay at their initial values. The Core executive vote is targeted for 3 December 2026, when it would also register the NFAT integrations on the Beacon and plot the Test Halo and Osero payloads. Open questions: how the Atlas transitional measures route BeamState control.",
+  "risk_flags": [
+    "changes permissions on rate limits",
+    "multisig operated by Soter Labs",
+    "target vote 2026-12-03"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-01"
+}

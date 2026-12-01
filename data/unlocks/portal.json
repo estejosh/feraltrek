@@ -7,21 +7,12 @@
   "source": "https://defillama-datasets.llama.fi/emissions/portal",
   "events": [
     {
-      "ts": 1795737600,
-      "date": "2026-11-27",
-      "tokens": 50411392.41,
-      "groups": "insiders",
-      "type": "cliff",
-      "usd": 395702.59,
-      "pct_of_max": 0.504
-    },
-    {
       "ts": 1796947200,
       "date": "2026-12-11",
       "tokens": 50411392.41,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 395702.59,
+      "usd": 464682.69,
       "pct_of_max": 0.504
     },
     {
@@ -30,7 +21,7 @@
       "tokens": 50411392.41,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 395702.59,
+      "usd": 464682.69,
       "pct_of_max": 0.504
     },
     {
@@ -39,7 +30,7 @@
       "tokens": 50411392.41,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 395702.59,
+      "usd": 464682.69,
       "pct_of_max": 0.504
     },
     {
@@ -48,7 +39,7 @@
       "tokens": 50411392.41,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 395702.59,
+      "usd": 464682.69,
       "pct_of_max": 0.504
     },
     {
@@ -57,7 +48,7 @@
       "tokens": 50411392.41,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 395702.59,
+      "usd": 464682.69,
       "pct_of_max": 0.504
     },
     {
@@ -66,7 +57,7 @@
       "tokens": 50411392.41,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 395702.59,
+      "usd": 464682.69,
       "pct_of_max": 0.504
     },
     {
@@ -75,7 +66,7 @@
       "tokens": 50411392.41,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 395702.59,
+      "usd": 464682.69,
       "pct_of_max": 0.504
     },
     {
@@ -84,7 +75,7 @@
       "tokens": 50411392.41,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 395702.59,
+      "usd": 464682.69,
       "pct_of_max": 0.504
     },
     {
@@ -93,7 +84,7 @@
       "tokens": 50411392.41,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 395702.59,
+      "usd": 464682.69,
       "pct_of_max": 0.504
     },
     {
@@ -102,7 +93,7 @@
       "tokens": 50411392.41,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 395702.59,
+      "usd": 464682.69,
       "pct_of_max": 0.504
     },
     {
@@ -111,7 +102,7 @@
       "tokens": 50411392.41,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 395702.59,
+      "usd": 464682.69,
       "pct_of_max": 0.504
     },
     {
@@ -120,7 +111,7 @@
       "tokens": 50411392.41,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 395702.59,
+      "usd": 464682.69,
       "pct_of_max": 0.504
     },
     {
@@ -129,7 +120,7 @@
       "tokens": 50411392.41,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 395702.59,
+      "usd": 464682.69,
       "pct_of_max": 0.504
     },
     {
@@ -138,7 +129,7 @@
       "tokens": 50411392.41,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 395702.59,
+      "usd": 464682.69,
       "pct_of_max": 0.504
     },
     {
@@ -147,7 +138,7 @@
       "tokens": 50411392.41,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 395702.59,
+      "usd": 464682.69,
       "pct_of_max": 0.504
     },
     {
@@ -156,7 +147,7 @@
       "tokens": 50411392.41,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 395702.59,
+      "usd": 464682.69,
       "pct_of_max": 0.504
     },
     {
@@ -165,7 +156,7 @@
       "tokens": 50411392.41,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 395702.59,
+      "usd": 464682.69,
       "pct_of_max": 0.504
     },
     {
@@ -174,7 +165,7 @@
       "tokens": 50411392.41,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 395702.59,
+      "usd": 464682.69,
       "pct_of_max": 0.504
     },
     {
@@ -183,7 +174,7 @@
       "tokens": 50411392.41,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 395702.59,
+      "usd": 464682.69,
       "pct_of_max": 0.504
     },
     {
@@ -192,7 +183,7 @@
       "tokens": 50411392.41,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 395702.59,
+      "usd": 464682.69,
       "pct_of_max": 0.504
     },
     {
@@ -201,7 +192,7 @@
       "tokens": 50411392.41,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 395702.59,
+      "usd": 464682.69,
       "pct_of_max": 0.504
     },
     {
@@ -210,7 +201,7 @@
       "tokens": 50411392.41,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 395702.59,
+      "usd": 464682.69,
       "pct_of_max": 0.504
     },
     {
@@ -219,7 +210,7 @@
       "tokens": 50411392.41,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 395702.59,
+      "usd": 464682.69,
       "pct_of_max": 0.504
     },
     {
@@ -228,7 +219,7 @@
       "tokens": 50411392.41,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 395702.59,
+      "usd": 464682.69,
       "pct_of_max": 0.504
     },
     {
@@ -237,7 +228,7 @@
       "tokens": 50411392.41,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 395702.59,
+      "usd": 464682.69,
       "pct_of_max": 0.504
     },
     {
@@ -246,7 +237,7 @@
       "tokens": 50411392.41,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 395702.59,
+      "usd": 464682.69,
       "pct_of_max": 0.504
     },
     {
@@ -255,7 +246,7 @@
       "tokens": 50411392.41,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 395702.59,
+      "usd": 464682.69,
       "pct_of_max": 0.504
     },
     {
@@ -264,10 +255,10 @@
       "tokens": 50411392.41,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 395702.59,
+      "usd": 464682.69,
       "pct_of_max": 0.504
     }
   ],
-  "price_usd": 0.0078494676,
-  "fetched": "2026-11-25"
+  "price_usd": 0.009217811125,
+  "fetched": "2026-12-01"
 }

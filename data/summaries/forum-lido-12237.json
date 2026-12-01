@@ -1,0 +1,15 @@
+{
+  "id": "forum-lido-12237",
+  "space": "lido",
+  "title": "2027 Ecosystem Grant Request (EGG) of $35M Baseline: Executing GOOSE-4",
+  "url": "https://research.lido.fi/t/2027-ecosystem-grant-request-egg-of-35m-baseline-executing-goose-4/12237",
+  "headline": "The 2027 Ecosystem Grant Request asks for a $35M baseline to fund the Lido Foundations in delivering the GOOSE-4 goals.",
+  "summary": "A consolidated request from Lido Labs Foundation, Lido Ecosystem Foundation, Lido Alliance BORG and Free Software Foundation to fund GOOSE-4. The baseline of $34.9M is described as the only part spent without further conditions; roughly half would fund new products (Lido Lend, Lido stUSD), go-to-market and R&D, and the rest keeps live products running. It is 15% below the 2026 baseline request of $40.9M. Discretionary items are conditional: the Foundations may draw up to $2M once a defined trigger is met, no more than $1M per item, and anything beyond needs a DAO vote. Funds are requested as needed via Easy Track, and unused funds are returned to the treasury or offset against the next request. The post projects 2027 net revenue of $34.2M against the $34.9M baseline, a result of minus $0.7M for the DAO, and says spending was below requests in 2025 ($45.5M against $77M approved). Open questions: how closely actual spending will track the baseline.",
+  "risk_flags": [
+    "treasury spend $34.9M baseline",
+    "up to $2M discretionary",
+    "funding via Easy Track"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-01"
+}

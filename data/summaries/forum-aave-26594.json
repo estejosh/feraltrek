@@ -1,0 +1,15 @@
+{
+  "id": "forum-aave-26594",
+  "space": "aave",
+  "title": "Risk Stewards: Cap and IRM Changes on Aave V3 / 2026.12.01",
+  "url": "https://governance.aave.com/t/risk-stewards-cap-and-irm-changes-on-aave-v3-2026-12-01/26594",
+  "headline": "LlamaRisk recommends cap and interest-rate changes on Aave V3 Core, Monad and Horizon for 1 December 2026.",
+  "summary": "The post lists parameter changes. Aave V3 Core: reduce the WBTC borrow cap from 1,500 to 1,000. Aave V3 Monad: reduce the wstETH supply cap from 9,200 to 4,000, reduce the mUSD supply cap from 150,000,000 to 100,000,000, and raise the mUSD optimal usage ratio from 86% to 89%. Aave V3 Horizon: raise the JAAA supply cap from 80,000,000 to 100,000,000. For JAAA, supply is at 93.8% of its cap and up about 136% in 30 days; the largest position holds about 47% of supply and the top three about 81%, and nine of ten suppliers carry debt with health factors between 1.04 and 1.47. For mUSD, the base rate and slopes are unchanged; at current 84.3% utilization the variable borrow rate would move from 4.90% to 4.73% APR and the supply rate from 3.72% to 3.59%, and the withdrawal buffer at the optimal point would fall by about 1.8M. Open questions: concentration of supply in a few holders.",
+  "risk_flags": [
+    "cap reductions and increases",
+    "interest-rate curve change for mUSD",
+    "concentrated supply in JAAA"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-01"
+}

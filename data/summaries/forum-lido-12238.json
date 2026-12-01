@@ -1,0 +1,15 @@
+{
+  "id": "forum-lido-12238",
+  "space": "lido",
+  "title": "Active Treasury Management Mandate",
+  "url": "https://research.lido.fi/t/active-treasury-management-mandate/12238",
+  "headline": "A proposal asks Lido DAO to let its Treasury Management Committee actively manage up to $21 million of the treasury in a DAO-owned vault.",
+  "summary": "The Treasury Management Committee (TMC) would operate a DAO-owned vault within onchain-enforced permissions. The vault would take over $4.4M of Lido Earn legacy positions allocated in March 2026, now held by Lido Ecosystem Foundation on the DAO's behalf, and would also hold a $1M increase in earnUSD first-loss protection if the separate 2027 grant request passes. The proposal seeks authority to add up to $15.6M in total of stETH and stablecoins over time; no funds move with the vote. The stated motivations: allocating to Lido products without a separate vote each time, exiting positions within hours during a depeg or exploit rather than waiting days for governance, reducing exposure from an ETH-heavy treasury against dollar costs, and putting idle stablecoins ($16.6M earning nothing) to work. As of 29 November 2026 the treasury held about $80M excluding LDO, around 73% ETH-denominated. Open questions: the exact permission limits and risk controls for the vault.",
+  "risk_flags": [
+    "treasury authority up to $21M",
+    "faster exits without a vote",
+    "stablecoin and stETH allocation"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-01"
+}

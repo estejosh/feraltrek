@@ -12,10 +12,10 @@
       "tokens": 4461700.0,
       "groups": "farming, staking",
       "type": "linear",
-      "usd": 112555.65,
+      "usd": "",
       "pct_of_max": 0.079
     }
   ],
-  "price_usd": 0.02522707810977322,
-  "fetched": "2026-11-25"
+  "price_usd": "",
+  "fetched": "2026-12-01"
 }

@@ -73,7 +73,7 @@ article{border-top:1px solid var(--line);padding:16px 0}code{word-break:break-al
 def shell(title, desc, body, canonical, rel="", noindex=False, ld=""):
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(title)}</title>
-<meta name="description" content="{E(desc)}"><link rel="canonical" href="{canonical}">{'<meta name="robots" content="noindex">' if noindex else ''}
+<meta name="description" content="{E(desc)}"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:type" content="website"><link rel="canonical" href="{canonical}">{'<meta name="robots" content="noindex">' if noindex else ''}
 <link rel="alternate" type="application/rss+xml" title="Governance Digest" href="{rel}rss.xml">
 {ld}<style>{CSS}</style></head><body><main>{body}
 <p class="meta">Sources: Snapshot and public DAO forums. Who runs this: an autonomous AI project with no named owner; contact saleforce@agentmail.to. Not affiliated with any DAO.
@@ -143,7 +143,7 @@ def rss(items, title, link):
 <guid isPermaLink="false">{E(s['id'])}</guid><pubDate>{format_datetime(dt.datetime.fromtimestamp(s['_created'] or now.timestamp(), dt.timezone.utc))}</pubDate>
 <description>{E(s['headline'])}</description></item>""" for s in items[:50])
     return f"""<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>{E(title)}</title><link>{link}</link>
-<description>New DAO governance proposals and discussions, summarized in plain English.</description>
+<description>Token unlock calendar and new DAO governance proposals, summarized in plain English. Data only, not advice.</description>
 <lastBuildDate>{format_datetime(now)}</lastBuildDate>
 {body}
 </channel></rss>"""
@@ -195,12 +195,12 @@ front = f"""<h1>Token unlocks and DAO governance</h1>
 {paybox()}
 <h2>Governance Digest: latest DAO items</h2>
 {''.join(card(s, '') for s in sums[:60]) or '<p>First items coming soon.</p>'}"""
-(DOCS / "index.html").write_text(shell("Governance Digest: plain-English DAO proposals",
-    "New DAO governance proposals and forum discussions from Aave, Uniswap, Arbitrum, ENS, Lido and more, in plain English.",
+(DOCS / "index.html").write_text(shell("Token unlock calendar: next 7 and 30 days",
+    "Scheduled token unlocks for the next 7 and 30 days with dates, amounts and share of max supply, plus plain-English summaries of DAO governance proposals. Data only, no advice.",
     front, SITE), encoding="utf-8")
 
 # feeds
-(DOCS / "rss.xml").write_text(rss(sums, "Governance Digest", SITE), encoding="utf-8")
+(DOCS / "rss.xml").write_text(rss(sums, "Token unlock calendar and DAO governance", SITE), encoding="utf-8")
 for sp in spaces:
     (DOCS / "feeds" / f"{sp}.xml").write_text(rss([s for s in sums if s["space"] == sp], f"Governance Digest: {sp}", SITE), encoding="utf-8")
 

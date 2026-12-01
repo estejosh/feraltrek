@@ -7,21 +7,12 @@
   "source": "https://defillama-datasets.llama.fi/emissions/echelon-prime",
   "events": [
     {
-      "ts": 1796060460,
-      "date": "2026-11-30",
-      "tokens": 441309.0,
-      "groups": "insiders",
-      "type": "cliff",
-      "usd": 44291.13,
-      "pct_of_max": 0.397
-    },
-    {
       "ts": 1798690203,
       "date": "2026-12-31",
       "tokens": 441309.0,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 44291.13,
+      "usd": 46637.36,
       "pct_of_max": 0.397
     },
     {
@@ -30,7 +21,7 @@
       "tokens": 441309.0,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 44291.13,
+      "usd": 46637.36,
       "pct_of_max": 0.397
     },
     {
@@ -39,7 +30,7 @@
       "tokens": 441309.0,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 44291.13,
+      "usd": 46637.36,
       "pct_of_max": 0.397
     },
     {
@@ -48,7 +39,7 @@
       "tokens": 441309.0,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 44291.13,
+      "usd": 46637.36,
       "pct_of_max": 0.397
     },
     {
@@ -57,7 +48,7 @@
       "tokens": 441309.0,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 44291.13,
+      "usd": 46637.36,
       "pct_of_max": 0.397
     },
     {
@@ -66,7 +57,7 @@
       "tokens": 441309.0,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 44291.13,
+      "usd": 46637.36,
       "pct_of_max": 0.397
     },
     {
@@ -75,7 +66,7 @@
       "tokens": 441309.0,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 44291.13,
+      "usd": 46637.36,
       "pct_of_max": 0.397
     },
     {
@@ -84,7 +75,7 @@
       "tokens": 441309.0,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 44291.13,
+      "usd": 46637.36,
       "pct_of_max": 0.397
     },
     {
@@ -93,7 +84,7 @@
       "tokens": 441309.0,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 44291.13,
+      "usd": 46637.36,
       "pct_of_max": 0.397
     },
     {
@@ -102,7 +93,7 @@
       "tokens": 441309.0,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 44291.13,
+      "usd": 46637.36,
       "pct_of_max": 0.397
     },
     {
@@ -111,10 +102,10 @@
       "tokens": 441309.0,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 44291.13,
+      "usd": 46637.36,
       "pct_of_max": 0.397
     }
   ],
-  "price_usd": 0.1003630738466847,
-  "fetched": "2026-11-25"
+  "price_usd": 0.10567961249999999,
+  "fetched": "2026-12-01"
 }

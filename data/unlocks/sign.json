@@ -12,7 +12,7 @@
       "tokens": 666666666.67,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 5539234.13,
+      "usd": 5873826.0,
       "pct_of_max": 6.667
     },
     {
@@ -21,7 +21,7 @@
       "tokens": 298235294.12,
       "groups": "ecosystem, Uncategorized",
       "type": "cliff",
-      "usd": 2477992.68,
+      "usd": 2627673.34,
       "pct_of_max": 2.982
     },
     {
@@ -30,7 +30,7 @@
       "tokens": 298235294.12,
       "groups": "ecosystem, Uncategorized",
       "type": "cliff",
-      "usd": 2477992.68,
+      "usd": 2627673.34,
       "pct_of_max": 2.982
     },
     {
@@ -39,7 +39,7 @@
       "tokens": 666666666.67,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 5539234.13,
+      "usd": 5873826.0,
       "pct_of_max": 6.667
     },
     {
@@ -48,7 +48,7 @@
       "tokens": 298235294.12,
       "groups": "ecosystem, Uncategorized",
       "type": "cliff",
-      "usd": 2477992.68,
+      "usd": 2627673.34,
       "pct_of_max": 2.982
     },
     {
@@ -57,10 +57,10 @@
       "tokens": 298235294.12,
       "groups": "ecosystem, Uncategorized",
       "type": "cliff",
-      "usd": 2477992.68,
+      "usd": 2627673.34,
       "pct_of_max": 2.982
     }
   ],
-  "price_usd": 0.0083088512,
-  "fetched": "2026-11-25"
+  "price_usd": 0.008810739,
+  "fetched": "2026-12-01"
 }

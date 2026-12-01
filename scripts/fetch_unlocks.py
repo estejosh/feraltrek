@@ -103,6 +103,16 @@ def main():
         if not r["events"]:
             continue
         p = px.get(r["price_id"])
+        # Data-quality rule (plan 2026-12-01): never show a price or USD value we cannot trust.
+        # Blank (shown as "n/a") when the id is a tokenized stock, when price x max supply is above $1T,
+        # or when a single event is above $2B.
+        pid = str(r.get("price_id", "")).lower()
+        if p is not None and ("stock" in pid or "bstocks" in pid):
+            p = None
+        if p is not None and r["max_supply"] and p * r["max_supply"] > 1e12:
+            p = None
+        if p is not None and any(e["tokens"] * p > 2e9 for e in r["events"]):
+            p = None
         r["price_usd"] = p if p is not None else ""
         r["fetched"] = today
         for e in r["events"]:

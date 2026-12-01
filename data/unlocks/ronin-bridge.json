@@ -7,21 +7,12 @@
   "source": "https://defillama-datasets.llama.fi/emissions/ronin-bridge",
   "events": [
     {
-      "ts": 1795766694,
-      "date": "2026-11-27",
-      "tokens": 1673400.0,
-      "groups": "staking, farming, insiders, noncirculating",
-      "type": "linear",
-      "usd": 55816.81,
-      "pct_of_max": 0.167
-    },
-    {
       "ts": 1803655923,
       "date": "2027-02-26",
       "tokens": 1607200.0,
       "groups": "staking, farming, insiders, noncirculating",
       "type": "linear",
-      "usd": 53608.68,
+      "usd": 57477.35,
       "pct_of_max": 0.161
     },
     {
@@ -30,7 +21,7 @@
       "tokens": 1544400.0,
       "groups": "staking, farming, insiders, noncirculating",
       "type": "linear",
-      "usd": 51513.97,
+      "usd": 55231.47,
       "pct_of_max": 0.154
     },
     {
@@ -39,7 +30,7 @@
       "tokens": 1498300.0,
       "groups": "staking, farming, insiders, noncirculating",
       "type": "linear",
-      "usd": 49976.29,
+      "usd": 53582.82,
       "pct_of_max": 0.15
     },
     {
@@ -48,10 +39,10 @@
       "tokens": 1446500.0,
       "groups": "staking, farming, insiders, noncirculating",
       "type": "linear",
-      "usd": 48248.48,
+      "usd": 51730.33,
       "pct_of_max": 0.145
     }
   ],
-  "price_usd": 0.0333553279007918,
-  "fetched": "2026-11-25"
+  "price_usd": 0.03576241,
+  "fetched": "2026-12-01"
 }

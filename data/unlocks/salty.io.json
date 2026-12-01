@@ -7,60 +7,6 @@
   "source": "https://defillama-datasets.llama.fi/emissions/salty.io",
   "events": [
     {
-      "ts": 1795694339,
-      "date": "2026-11-26",
-      "tokens": 334.1,
-      "groups": "liquidity",
-      "type": "linear",
-      "usd": 0.03,
-      "pct_of_max": 0.0
-    },
-    {
-      "ts": 1795780739,
-      "date": "2026-11-27",
-      "tokens": 331.5,
-      "groups": "liquidity",
-      "type": "linear",
-      "usd": 0.03,
-      "pct_of_max": 0.0
-    },
-    {
-      "ts": 1795867139,
-      "date": "2026-11-28",
-      "tokens": 329.0,
-      "groups": "liquidity",
-      "type": "linear",
-      "usd": 0.03,
-      "pct_of_max": 0.0
-    },
-    {
-      "ts": 1795953539,
-      "date": "2026-11-29",
-      "tokens": 140226.6,
-      "groups": "farming, liquidity",
-      "type": "linear",
-      "usd": 12.41,
-      "pct_of_max": 0.14
-    },
-    {
-      "ts": 1796039939,
-      "date": "2026-11-30",
-      "tokens": 324.1,
-      "groups": "liquidity",
-      "type": "linear",
-      "usd": 0.03,
-      "pct_of_max": 0.0
-    },
-    {
-      "ts": 1796126339,
-      "date": "2026-12-01",
-      "tokens": 321.7,
-      "groups": "liquidity",
-      "type": "linear",
-      "usd": 0.03,
-      "pct_of_max": 0.0
-    },
-    {
       "ts": 1796212739,
       "date": "2026-12-02",
       "tokens": 319.2,
@@ -102,7 +48,7 @@
       "tokens": 139509.8,
       "groups": "farming, liquidity",
       "type": "linear",
-      "usd": 12.34,
+      "usd": 12.69,
       "pct_of_max": 0.14
     },
     {
@@ -165,7 +111,7 @@
       "tokens": 138793.9,
       "groups": "farming, liquidity",
       "type": "linear",
-      "usd": 12.28,
+      "usd": 12.62,
       "pct_of_max": 0.139
     },
     {
@@ -219,7 +165,7 @@
       "tokens": 280.9,
       "groups": "liquidity",
       "type": "linear",
-      "usd": 0.02,
+      "usd": 0.03,
       "pct_of_max": 0.0
     },
     {
@@ -228,7 +174,7 @@
       "tokens": 138078.9,
       "groups": "farming, liquidity",
       "type": "linear",
-      "usd": 12.22,
+      "usd": 12.56,
       "pct_of_max": 0.138
     },
     {
@@ -237,7 +183,7 @@
       "tokens": 276.8,
       "groups": "liquidity",
       "type": "linear",
-      "usd": 0.02,
+      "usd": 0.03,
       "pct_of_max": 0.0
     },
     {
@@ -291,7 +237,7 @@
       "tokens": 137364.49,
       "groups": "farming, liquidity",
       "type": "linear",
-      "usd": 12.15,
+      "usd": 12.49,
       "pct_of_max": 0.137
     },
     {
@@ -354,7 +300,7 @@
       "tokens": 136650.9,
       "groups": "farming, liquidity",
       "type": "linear",
-      "usd": 12.09,
+      "usd": 12.43,
       "pct_of_max": 0.137
     },
     {
@@ -417,7 +363,7 @@
       "tokens": 135938.07,
       "groups": "farming, liquidity",
       "type": "linear",
-      "usd": 12.03,
+      "usd": 12.36,
       "pct_of_max": 0.136
     },
     {
@@ -480,7 +426,7 @@
       "tokens": 135325.78,
       "groups": "farming, liquidity",
       "type": "linear",
-      "usd": 11.97,
+      "usd": 12.31,
       "pct_of_max": 0.135
     },
     {
@@ -543,10 +489,64 @@
       "tokens": 134614.24,
       "groups": "farming, liquidity",
       "type": "linear",
-      "usd": 11.91,
+      "usd": 12.24,
       "pct_of_max": 0.135
+    },
+    {
+      "ts": 1800878339,
+      "date": "2027-01-25",
+      "tokens": 212.63,
+      "groups": "liquidity",
+      "type": "linear",
+      "usd": 0.02,
+      "pct_of_max": 0.0
+    },
+    {
+      "ts": 1800964739,
+      "date": "2027-01-26",
+      "tokens": 211.04,
+      "groups": "liquidity",
+      "type": "linear",
+      "usd": 0.02,
+      "pct_of_max": 0.0
+    },
+    {
+      "ts": 1801051139,
+      "date": "2027-01-27",
+      "tokens": 209.44,
+      "groups": "liquidity",
+      "type": "linear",
+      "usd": 0.02,
+      "pct_of_max": 0.0
+    },
+    {
+      "ts": 1801137539,
+      "date": "2027-01-28",
+      "tokens": 207.85,
+      "groups": "liquidity",
+      "type": "linear",
+      "usd": 0.02,
+      "pct_of_max": 0.0
+    },
+    {
+      "ts": 1801223939,
+      "date": "2027-01-29",
+      "tokens": 206.27,
+      "groups": "liquidity",
+      "type": "linear",
+      "usd": 0.02,
+      "pct_of_max": 0.0
+    },
+    {
+      "ts": 1801310339,
+      "date": "2027-01-30",
+      "tokens": 204.79,
+      "groups": "liquidity",
+      "type": "linear",
+      "usd": 0.02,
+      "pct_of_max": 0.0
     }
   ],
-  "price_usd": 8.8467927256313e-05,
-  "fetched": "2026-11-25"
+  "price_usd": 9.095891997495e-05,
+  "fetched": "2026-12-01"
 }

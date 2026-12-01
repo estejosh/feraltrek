@@ -7,21 +7,12 @@
   "source": "https://defillama-datasets.llama.fi/emissions/aster",
   "events": [
     {
-      "ts": 1795953144,
-      "date": "2026-11-29",
-      "tokens": 2250000.0,
-      "groups": "staking",
-      "type": "cliff",
-      "usd": 1076867.56,
-      "pct_of_max": 0.028
-    },
-    {
       "ts": 1798582887,
       "date": "2026-12-29",
       "tokens": 2250000.0,
       "groups": "staking",
       "type": "cliff",
-      "usd": 1076867.56,
+      "usd": 1091677.53,
       "pct_of_max": 0.028
     },
     {
@@ -30,7 +21,7 @@
       "tokens": 2250000.0,
       "groups": "staking",
       "type": "cliff",
-      "usd": 1076867.56,
+      "usd": 1091677.53,
       "pct_of_max": 0.028
     },
     {
@@ -39,7 +30,7 @@
       "tokens": 2250000.0,
       "groups": "staking",
       "type": "cliff",
-      "usd": 1076867.56,
+      "usd": 1091677.53,
       "pct_of_max": 0.028
     },
     {
@@ -48,7 +39,7 @@
       "tokens": 2250000.0,
       "groups": "staking",
       "type": "cliff",
-      "usd": 1076867.56,
+      "usd": 1091677.53,
       "pct_of_max": 0.028
     },
     {
@@ -57,7 +48,7 @@
       "tokens": 2250000.0,
       "groups": "staking",
       "type": "cliff",
-      "usd": 1076867.56,
+      "usd": 1091677.53,
       "pct_of_max": 0.028
     },
     {
@@ -66,7 +57,7 @@
       "tokens": 2250000.0,
       "groups": "staking",
       "type": "cliff",
-      "usd": 1076867.56,
+      "usd": 1091677.53,
       "pct_of_max": 0.028
     },
     {
@@ -75,7 +66,7 @@
       "tokens": 2250000.0,
       "groups": "staking",
       "type": "cliff",
-      "usd": 1076867.56,
+      "usd": 1091677.53,
       "pct_of_max": 0.028
     },
     {
@@ -84,7 +75,7 @@
       "tokens": 2250000.0,
       "groups": "staking",
       "type": "cliff",
-      "usd": 1076867.56,
+      "usd": 1091677.53,
       "pct_of_max": 0.028
     },
     {
@@ -93,7 +84,7 @@
       "tokens": 2250000.0,
       "groups": "staking",
       "type": "cliff",
-      "usd": 1076867.56,
+      "usd": 1091677.53,
       "pct_of_max": 0.028
     },
     {
@@ -102,7 +93,7 @@
       "tokens": 2250000.0,
       "groups": "staking",
       "type": "cliff",
-      "usd": 1076867.56,
+      "usd": 1091677.53,
       "pct_of_max": 0.028
     },
     {
@@ -111,7 +102,7 @@
       "tokens": 2250000.0,
       "groups": "staking",
       "type": "cliff",
-      "usd": 1076867.56,
+      "usd": 1091677.53,
       "pct_of_max": 0.028
     },
     {
@@ -120,7 +111,7 @@
       "tokens": 2250000.0,
       "groups": "staking",
       "type": "cliff",
-      "usd": 1076867.56,
+      "usd": 1091677.53,
       "pct_of_max": 0.028
     },
     {
@@ -129,10 +120,10 @@
       "tokens": 2250000.0,
       "groups": "staking",
       "type": "cliff",
-      "usd": 1076867.56,
+      "usd": 1091677.53,
       "pct_of_max": 0.028
     }
   ],
-  "price_usd": 0.478607805,
-  "fetched": "2026-11-25"
+  "price_usd": 0.48519001500000003,
+  "fetched": "2026-12-01"
 }

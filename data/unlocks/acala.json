@@ -7,21 +7,12 @@
   "source": "https://defillama-datasets.llama.fi/emissions/acala",
   "events": [
     {
-      "ts": 1795637094,
-      "date": "2026-11-25",
-      "tokens": 4722222.22,
-      "groups": "farming",
-      "type": "cliff",
-      "usd": 657.1,
-      "pct_of_max": 0.295
-    },
-    {
       "ts": 1798266837,
       "date": "2026-12-26",
       "tokens": 4722222.22,
       "groups": "farming",
       "type": "cliff",
-      "usd": 657.1,
+      "usd": 152.31,
       "pct_of_max": 0.295
     },
     {
@@ -30,7 +21,7 @@
       "tokens": 4722222.22,
       "groups": "farming",
       "type": "cliff",
-      "usd": 657.1,
+      "usd": 152.31,
       "pct_of_max": 0.295
     },
     {
@@ -39,7 +30,7 @@
       "tokens": 4722222.22,
       "groups": "farming",
       "type": "cliff",
-      "usd": 657.1,
+      "usd": 152.31,
       "pct_of_max": 0.295
     },
     {
@@ -48,7 +39,7 @@
       "tokens": 4722222.22,
       "groups": "farming",
       "type": "cliff",
-      "usd": 657.1,
+      "usd": 152.31,
       "pct_of_max": 0.295
     },
     {
@@ -57,7 +48,7 @@
       "tokens": 4722222.22,
       "groups": "farming",
       "type": "cliff",
-      "usd": 657.1,
+      "usd": 152.31,
       "pct_of_max": 0.295
     },
     {
@@ -66,7 +57,7 @@
       "tokens": 4722222.22,
       "groups": "farming",
       "type": "cliff",
-      "usd": 657.1,
+      "usd": 152.31,
       "pct_of_max": 0.295
     },
     {
@@ -75,7 +66,7 @@
       "tokens": 4722222.22,
       "groups": "farming",
       "type": "cliff",
-      "usd": 657.1,
+      "usd": 152.31,
       "pct_of_max": 0.295
     },
     {
@@ -84,7 +75,7 @@
       "tokens": 4722222.22,
       "groups": "farming",
       "type": "cliff",
-      "usd": 657.1,
+      "usd": 152.31,
       "pct_of_max": 0.295
     },
     {
@@ -93,7 +84,7 @@
       "tokens": 4722222.22,
       "groups": "farming",
       "type": "cliff",
-      "usd": 657.1,
+      "usd": 152.31,
       "pct_of_max": 0.295
     },
     {
@@ -102,7 +93,7 @@
       "tokens": 4722222.22,
       "groups": "farming",
       "type": "cliff",
-      "usd": 657.1,
+      "usd": 152.31,
       "pct_of_max": 0.295
     },
     {
@@ -111,7 +102,7 @@
       "tokens": 4722222.22,
       "groups": "farming",
       "type": "cliff",
-      "usd": 657.1,
+      "usd": 152.31,
       "pct_of_max": 0.295
     },
     {
@@ -120,7 +111,7 @@
       "tokens": 4722222.22,
       "groups": "farming",
       "type": "cliff",
-      "usd": 657.1,
+      "usd": 152.31,
       "pct_of_max": 0.295
     },
     {
@@ -129,10 +120,10 @@
       "tokens": 4722222.22,
       "groups": "farming",
       "type": "cliff",
-      "usd": 657.1,
+      "usd": 152.31,
       "pct_of_max": 0.295
     }
   ],
-  "price_usd": 0.00013915157211248438,
-  "fetched": "2026-11-25"
+  "price_usd": 3.225355174275862e-05,
+  "fetched": "2026-12-01"
 }

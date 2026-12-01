@@ -1,0 +1,12 @@
+{
+  "id": "forum-aave-26574",
+  "space": "aave",
+  "title": "[Recovery Request] USDC accidentally sent to aArbUSDCn token contract on Arbitrum",
+  "url": "https://governance.aave.com/t/recovery-request-usdc-accidentally-sent-to-aarbusdcn-token-contract-on-arbitrum/26574",
+  "headline": "Skipped",
+  "summary": "Personal fund recovery request from one user, not a governance item",
+  "risk_flags": [],
+  "vote": "Discussion stage, no vote yet",
+  "skip": true,
+  "written": "2026-12-01"
+}

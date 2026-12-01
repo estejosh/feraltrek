@@ -7,15 +7,6 @@
   "source": "https://defillama-datasets.llama.fi/emissions/valas-finance",
   "events": [
     {
-      "ts": 1795950408,
-      "date": "2026-11-29",
-      "tokens": 1499052.0,
-      "groups": "farming",
-      "type": "cliff",
-      "usd": "",
-      "pct_of_max": 0.05
-    },
-    {
       "ts": 1798580151,
       "date": "2026-12-29",
       "tokens": 1374773.0,
@@ -53,5 +44,5 @@
     }
   ],
   "price_usd": "",
-  "fetched": "2026-11-25"
+  "fetched": "2026-12-01"
 }

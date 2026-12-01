@@ -7,21 +7,12 @@
   "source": "https://defillama-datasets.llama.fi/emissions/scallop",
   "events": [
     {
-      "ts": 1795638462,
-      "date": "2026-11-25",
-      "tokens": 395300.0,
-      "groups": "farming",
-      "type": "linear",
-      "usd": 1526.17,
-      "pct_of_max": 0.158
-    },
-    {
       "ts": 1798268205,
       "date": "2026-12-26",
       "tokens": 389400.0,
       "groups": "farming",
       "type": "linear",
-      "usd": 1503.39,
+      "usd": 1595.27,
       "pct_of_max": 0.156
     },
     {
@@ -30,7 +21,7 @@
       "tokens": 383600.0,
       "groups": "farming",
       "type": "linear",
-      "usd": 1481.0,
+      "usd": 1571.5,
       "pct_of_max": 0.153
     },
     {
@@ -39,7 +30,7 @@
       "tokens": 377800.0,
       "groups": "farming",
       "type": "linear",
-      "usd": 1458.6,
+      "usd": 1547.74,
       "pct_of_max": 0.151
     },
     {
@@ -48,7 +39,7 @@
       "tokens": 372100.0,
       "groups": "farming",
       "type": "linear",
-      "usd": 1436.6,
+      "usd": 1524.39,
       "pct_of_max": 0.149
     },
     {
@@ -57,7 +48,7 @@
       "tokens": 366500.0,
       "groups": "farming",
       "type": "linear",
-      "usd": 1414.98,
+      "usd": 1501.45,
       "pct_of_max": 0.147
     },
     {
@@ -66,7 +57,7 @@
       "tokens": 361100.0,
       "groups": "farming",
       "type": "linear",
-      "usd": 1394.13,
+      "usd": 1479.33,
       "pct_of_max": 0.144
     },
     {
@@ -75,7 +66,7 @@
       "tokens": 355600.0,
       "groups": "farming",
       "type": "linear",
-      "usd": 1372.89,
+      "usd": 1456.8,
       "pct_of_max": 0.142
     },
     {
@@ -84,7 +75,7 @@
       "tokens": 350300.0,
       "groups": "farming",
       "type": "linear",
-      "usd": 1352.43,
+      "usd": 1435.08,
       "pct_of_max": 0.14
     },
     {
@@ -93,7 +84,7 @@
       "tokens": 345000.0,
       "groups": "farming",
       "type": "linear",
-      "usd": 1331.97,
+      "usd": 1413.37,
       "pct_of_max": 0.138
     },
     {
@@ -102,7 +93,7 @@
       "tokens": 339900.0,
       "groups": "farming",
       "type": "linear",
-      "usd": 1312.28,
+      "usd": 1392.48,
       "pct_of_max": 0.136
     },
     {
@@ -111,7 +102,7 @@
       "tokens": 334800.0,
       "groups": "farming",
       "type": "linear",
-      "usd": 1292.59,
+      "usd": 1371.58,
       "pct_of_max": 0.134
     },
     {
@@ -120,7 +111,7 @@
       "tokens": 329800.0,
       "groups": "farming",
       "type": "linear",
-      "usd": 1273.29,
+      "usd": 1351.1,
       "pct_of_max": 0.132
     },
     {
@@ -129,10 +120,10 @@
       "tokens": 324800.0,
       "groups": "farming",
       "type": "linear",
-      "usd": 1253.98,
+      "usd": 1330.62,
       "pct_of_max": 0.13
     }
   ],
-  "price_usd": 0.003860779890547267,
-  "fetched": "2026-11-25"
+  "price_usd": 0.004096727062165302,
+  "fetched": "2026-12-01"
 }

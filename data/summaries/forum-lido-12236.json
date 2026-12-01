@@ -1,0 +1,15 @@
+{
+  "id": "forum-lido-12236",
+  "space": "lido",
+  "title": "GOOSE-4: Lido DAO Goals for 2027",
+  "url": "https://research.lido.fi/t/goose-4-lido-dao-goals-for-2027/12236",
+  "headline": "GOOSE-4 sets Lido DAO's goals for 2027: scale its product portfolio and keep staking lean and resilient through upcoming Ethereum changes.",
+  "summary": "The post describes Lido as a staking protocol with 9.7M ETH staked and a growing product line: Lido Earn (about $220M in total value locked), Lido Lend (launching late 2026) and Lido stUSD (entering incubation in 2026, live early 2027). For 2027 it proposes two goals: scale and diversify the product portfolio, and make staking lean, resilient and financially sustainable through 2027 hard forks, the post-quantum transition and a possibly tighter issuance regime. Targets quoted for Lido Earn include $4.6M annual run-rate revenue, 287k ETH in EarnETH and $204M in EarnUSD, with $3.3M net revenue against $0.95M in 2026. Each new product line is held to the 2027 targets and, if it misses them, is evaluated for continuation or closure, with the reasoning made public. Open questions: whether the targets are achievable and how post-quantum migration costs would be met.",
+  "risk_flags": [
+    "sets DAO goals for 2027",
+    "revenue targets",
+    "linked to a $35M grant request"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-01"
+}

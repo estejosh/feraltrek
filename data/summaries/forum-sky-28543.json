@@ -1,0 +1,15 @@
+{
+  "id": "forum-sky-28543",
+  "space": "sky",
+  "title": "Technical Scope for the Test Halo Launch and NFAT Facility initialization",
+  "url": "https://forum.sky.money/t/technical-scope-for-the-test-halo-launch-and-nfat-facility-initialization/28543",
+  "headline": "A technical scope post describes the spell that would initialize the Test NFAT Facility for the Test Halo pilot on Ethereum mainnet.",
+  "summary": "The post sets out what a spell would do to start the Test Halo pilot, which exercises onchain USDS lending and borrowing without an offchain allocation. The spell would initialize the deployed Test NFAT Facility and its Diamond PAU (including the AdministeredAgent), assign contract roles, import the approved NFAT Halo integration, set three initial rate limits and an interest growth cap, and authorize the PAS Configurator. Osero's ALMProxy would subscribe USDS and receive the NFAT on issuance; the Test Halo ALMProxy would receive principal, repay into the facility, and Osero would fund test interest separately. The Soter relayer would operate through the AdministeredAgent, which holds the allocator role. Rate limits start bounded so operators can check balances, ownership, repayment accounting and limit usage before exposure rises. Timing: core governance setup was initialized on 23 November 2026, with the 3 December executive vote targeted to register the integrations and plot the payloads. Open questions: the exact limit values and phase schedule are in linked references.",
+  "risk_flags": [
+    "pilot with bounded rate limits",
+    "spell changes roles and permissions",
+    "target vote 2026-12-03"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-01"
+}

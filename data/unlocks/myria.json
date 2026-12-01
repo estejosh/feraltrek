@@ -12,10 +12,10 @@
       "tokens": 42000000.0,
       "groups": "farming",
       "type": "linear",
-      "usd": 897.99,
+      "usd": 936.2,
       "pct_of_max": 0.085
     }
   ],
-  "price_usd": 2.1380626531667468e-05,
-  "fetched": "2026-11-25"
+  "price_usd": 2.2290465271637778e-05,
+  "fetched": "2026-12-01"
 }

@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: aave</title><link>https://estejosh.github.io/feraltrek/</link>
-<description>New DAO governance proposals and discussions, summarized in plain English.</description>
-<lastBuildDate>Mon, 30 Nov 2026 12:57:54 +0000</lastBuildDate>
+<description>Token unlock calendar and new DAO governance proposals, summarized in plain English. Data only, not advice.</description>
+<lastBuildDate>Tue, 01 Dec 2026 12:55:50 +0000</lastBuildDate>
+<item><title>AL Development Update | November 2026 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-al-development-update-november-2026--26595.html</link>
+<guid isPermaLink="false">forum-aave-26595</guid><pubDate>Tue, 01 Dec 2026 12:25:42 +0000</pubDate>
+<description>Aave Labs&#x27; November 2026 development update reports the V3.8 upgrade, more than $2B in Aave V4 deposits and the Aave App launch.</description></item>
+<item><title>Risk Stewards: Cap and IRM Changes on Aave V3 / 2026.12.01 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-cap-and-irm-changes-on-aave-v3-2026-12-01--26594.html</link>
+<guid isPermaLink="false">forum-aave-26594</guid><pubDate>Tue, 01 Dec 2026 12:02:47 +0000</pubDate>
+<description>LlamaRisk recommends cap and interest-rate changes on Aave V3 Core, Monad and Horizon for 1 December 2026.</description></item>
+<item><title>Bring protocol position tracking, alerts, and an opt-in lock into Aave App (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-bring-protocol-position-tracking-alerts-and-an-opt-in-lock-into-aave-app--26576.html</link>
+<guid isPermaLink="false">forum-aave-26576</guid><pubDate>Mon, 30 Nov 2026 13:01:30 +0000</pubDate>
+<description>A community member suggests adding position tracking, health-factor alerts and an opt-in delayed withdrawal lock to the Aave App.</description></item>
 <item><title>[ARFC] Aave Codebase Licence Records Alignment (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-arfc-aave-codebase-licence-records-alignment--26571.html</link>
 <guid isPermaLink="false">forum-aave-26571</guid><pubDate>Mon, 30 Nov 2026 12:28:36 +0000</pubDate>
 <description>An ARFC asks the Aave DAO to confirm how its codebases are licensed and to ratify one authoritative onchain licence record per release for Aave V3.1 to V3.7.</description></item>
@@ -142,13 +151,4 @@
 <item><title>Risk Stewards: Supply and Borrow Cap Changes on Aave V3 / 2026.11.10 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-supply-and-borrow-cap-changes-on-aave-v3-2026-11-10--26181.html</link>
 <guid isPermaLink="false">forum-aave-26181</guid><pubDate>Tue, 10 Nov 2026 16:10:57 +0000</pubDate>
 <description>LlamaRisk recommends 14 supply and borrow cap changes across Aave V3 markets, mostly reductions, with one increase for WBTC on Arbitrum.</description></item>
-<item><title>Circle Wrapped Bitcoin (cirBTC) on Aave Ethereum Assessments (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-circle-wrapped-bitcoin-cirbtc-on-aave-ethereum-assessments--26179.html</link>
-<guid isPermaLink="false">forum-aave-26179</guid><pubDate>Tue, 10 Nov 2026 15:08:56 +0000</pubDate>
-<description>Low-information proposal</description></item>
-<item><title>Risk Stewards: Supply and Borrow Cap Changes on Aave V3 / 2026.11.09 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-supply-and-borrow-cap-changes-on-aave-v3-2026-11-09--26145.html</link>
-<guid isPermaLink="false">forum-aave-26145</guid><pubDate>Mon, 09 Nov 2026 16:09:23 +0000</pubDate>
-<description>LlamaRisk recommends lowering most supply and borrow caps across Aave V3 instances, and raising one: the USD₮0 borrow cap on Arbitrum from 45M to 52.4M.</description></item>
-<item><title>ACLManager: RISK_ADMIN_ROLE grants, Sep 2026 — decoded (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-aclmanager-risk-admin-role-grants-sep-2026-decoded--26139.html</link>
-<guid isPermaLink="false">forum-aave-26139</guid><pubDate>Mon, 09 Nov 2026 00:45:03 +0000</pubDate>
-<description>A forum post decodes three RISK_ADMIN_ROLE grants on Aave V3 Ethereum since 2 September 2026, all sent by the governance Executor, and notes the role can change caps and risk parameters without a full vote.</description></item>
 </channel></rss>

@@ -1,0 +1,30 @@
+{
+  "slug": "osmosis-dex",
+  "name": "Osmosis DEX",
+  "price_id": "coingecko:osmosis",
+  "max_supply": 999999999.9999999,
+  "link": "https://defillama.com/unlocks/osmosis-dex",
+  "source": "https://defillama-datasets.llama.fi/emissions/osmosis-dex",
+  "events": [
+    {
+      "ts": 1813274104,
+      "date": "2027-06-17",
+      "tokens": 213000.0,
+      "groups": "insiders",
+      "type": "linear",
+      "usd": 5954.55,
+      "pct_of_max": 0.021
+    },
+    {
+      "ts": 1813315956,
+      "date": "2027-06-18",
+      "tokens": 717140.0,
+      "groups": "airdrop, staking, noncirculating",
+      "type": "linear",
+      "usd": 20048.09,
+      "pct_of_max": 0.072
+    }
+  ],
+  "price_usd": 0.02795561575,
+  "fetched": "2026-12-01"
+}

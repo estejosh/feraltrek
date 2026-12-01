@@ -12,7 +12,7 @@
       "tokens": 407800.0,
       "groups": "noncirculating",
       "type": "linear",
-      "usd": 18410.83,
+      "usd": 21133.91,
       "pct_of_max": 0.059
     },
     {
@@ -21,7 +21,7 @@
       "tokens": 408800.0,
       "groups": "noncirculating",
       "type": "linear",
-      "usd": 18455.97,
+      "usd": 21185.73,
       "pct_of_max": 0.059
     },
     {
@@ -30,7 +30,7 @@
       "tokens": 409900.0,
       "groups": "noncirculating",
       "type": "linear",
-      "usd": 18505.64,
+      "usd": 21242.74,
       "pct_of_max": 0.059
     },
     {
@@ -39,7 +39,7 @@
       "tokens": 410900.0,
       "groups": "noncirculating",
       "type": "linear",
-      "usd": 18550.78,
+      "usd": 21294.56,
       "pct_of_max": 0.059
     },
     {
@@ -48,7 +48,7 @@
       "tokens": 411900.0,
       "groups": "noncirculating",
       "type": "linear",
-      "usd": 18595.93,
+      "usd": 21346.38,
       "pct_of_max": 0.06
     },
     {
@@ -57,7 +57,7 @@
       "tokens": 412900.0,
       "groups": "noncirculating",
       "type": "linear",
-      "usd": 18641.08,
+      "usd": 21398.21,
       "pct_of_max": 0.06
     },
     {
@@ -66,7 +66,7 @@
       "tokens": 414000.0,
       "groups": "noncirculating",
       "type": "linear",
-      "usd": 18690.74,
+      "usd": 21455.22,
       "pct_of_max": 0.06
     },
     {
@@ -75,7 +75,7 @@
       "tokens": 415000.0,
       "groups": "noncirculating",
       "type": "linear",
-      "usd": 18735.88,
+      "usd": 21507.04,
       "pct_of_max": 0.06
     },
     {
@@ -84,7 +84,7 @@
       "tokens": 416000.0,
       "groups": "noncirculating",
       "type": "linear",
-      "usd": 18781.03,
+      "usd": 21558.86,
       "pct_of_max": 0.06
     },
     {
@@ -93,7 +93,7 @@
       "tokens": 417100.0,
       "groups": "noncirculating",
       "type": "linear",
-      "usd": 18830.69,
+      "usd": 21615.87,
       "pct_of_max": 0.06
     },
     {
@@ -102,7 +102,7 @@
       "tokens": 418100.0,
       "groups": "noncirculating",
       "type": "linear",
-      "usd": 18875.84,
+      "usd": 21667.69,
       "pct_of_max": 0.06
     },
     {
@@ -111,7 +111,7 @@
       "tokens": 419200.0,
       "groups": "noncirculating",
       "type": "linear",
-      "usd": 18925.5,
+      "usd": 21724.7,
       "pct_of_max": 0.061
     },
     {
@@ -120,10 +120,19 @@
       "tokens": 420200.0,
       "groups": "noncirculating",
       "type": "linear",
-      "usd": 18970.65,
+      "usd": 21776.53,
+      "pct_of_max": 0.061
+    },
+    {
+      "ts": 1830339432,
+      "date": "2028-01-01",
+      "tokens": 421300.0,
+      "groups": "noncirculating",
+      "type": "linear",
+      "usd": 21833.53,
       "pct_of_max": 0.061
     }
   ],
-  "price_usd": 0.04514670861179473,
-  "fetched": "2026-11-25"
+  "price_usd": 0.05182419203650354,
+  "fetched": "2026-12-01"
 }

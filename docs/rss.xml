@@ -1,6 +1,36 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest</title><link>https://estejosh.github.io/feraltrek/</link>
-<description>New DAO governance proposals and discussions, summarized in plain English.</description>
-<lastBuildDate>Mon, 30 Nov 2026 12:57:54 +0000</lastBuildDate>
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Token unlock calendar and DAO governance</title><link>https://estejosh.github.io/feraltrek/</link>
+<description>Token unlock calendar and new DAO governance proposals, summarized in plain English. Data only, not advice.</description>
+<lastBuildDate>Tue, 01 Dec 2026 12:55:50 +0000</lastBuildDate>
+<item><title>AL Development Update | November 2026 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-al-development-update-november-2026--26595.html</link>
+<guid isPermaLink="false">forum-aave-26595</guid><pubDate>Tue, 01 Dec 2026 12:25:42 +0000</pubDate>
+<description>Aave Labs&#x27; November 2026 development update reports the V3.8 upgrade, more than $2B in Aave V4 deposits and the Aave App launch.</description></item>
+<item><title>Risk Stewards: Cap and IRM Changes on Aave V3 / 2026.12.01 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-cap-and-irm-changes-on-aave-v3-2026-12-01--26594.html</link>
+<guid isPermaLink="false">forum-aave-26594</guid><pubDate>Tue, 01 Dec 2026 12:02:47 +0000</pubDate>
+<description>LlamaRisk recommends cap and interest-rate changes on Aave V3 Core, Monad and Horizon for 1 December 2026.</description></item>
+<item><title>Active Treasury Management Mandate (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-active-treasury-management-mandate--12238.html</link>
+<guid isPermaLink="false">forum-lido-12238</guid><pubDate>Mon, 30 Nov 2026 18:39:55 +0000</pubDate>
+<description>A proposal asks Lido DAO to let its Treasury Management Committee actively manage up to $21 million of the treasury in a DAO-owned vault.</description></item>
+<item><title>2027 Ecosystem Grant Request (EGG) of $35M Baseline: Executing GOOSE-4 (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-2027-ecosystem-grant-request-egg-of-35m-baseline-executing-goose-4--12237.html</link>
+<guid isPermaLink="false">forum-lido-12237</guid><pubDate>Mon, 30 Nov 2026 18:25:38 +0000</pubDate>
+<description>The 2027 Ecosystem Grant Request asks for a $35M baseline to fund the Lido Foundations in delivering the GOOSE-4 goals.</description></item>
+<item><title>GOOSE-4: Lido DAO Goals for 2027 (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-goose-4-lido-dao-goals-for-2027--12236.html</link>
+<guid isPermaLink="false">forum-lido-12236</guid><pubDate>Mon, 30 Nov 2026 17:28:29 +0000</pubDate>
+<description>GOOSE-4 sets Lido DAO&#x27;s goals for 2027: scale its product portfolio and keep staking lean and resilient through upcoming Ethereum changes.</description></item>
+<item><title>Technical scope for Test Halo cBEAM activation (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-technical-scope-for-test-halo-cbeam-activation--28544.html</link>
+<guid isPermaLink="false">forum-sky-28544</guid><pubDate>Mon, 30 Nov 2026 15:40:58 +0000</pubDate>
+<description>A technical scope post describes authorizing the Test Halo cBEAM to adjust the Test NFAT Facility&#x27;s rate limits through the PAS Configurator.</description></item>
+<item><title>Technical Scope for the Test Halo Launch and NFAT Facility initialization (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-technical-scope-for-the-test-halo-launch-and-nfat-facility-initialization--28543.html</link>
+<guid isPermaLink="false">forum-sky-28543</guid><pubDate>Mon, 30 Nov 2026 15:37:10 +0000</pubDate>
+<description>A technical scope post describes the spell that would initialize the Test NFAT Facility for the Test Halo pilot on Ethereum mainnet.</description></item>
+<item><title>SAEP-26: Strategic investment in SKY tokens (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-saep-26-strategic-investment-in-sky-tokens--28542.html</link>
+<guid isPermaLink="false">forum-sky-28542</guid><pubDate>Mon, 30 Nov 2026 15:20:24 +0000</pubDate>
+<description>SAEP-26 proposes that Spark add SKY as a strategic investment through a 5 million USDS forward purchase from Galaxy Trading Asia, delivered in six monthly parts from September 2027.</description></item>
+<item><title>Sky Frontier Foundation Announces Galaxy Digital-Led Investor Group Has Signed Agreement to Acquire ~3.2 Billion SKY Tokens to Enable Repayment of Largest stUSDS Borrowing Position (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-sky-frontier-foundation-announces-galaxy-digital-led-investor-group-has-sign--28541.html</link>
+<guid isPermaLink="false">forum-sky-28541</guid><pubDate>Mon, 30 Nov 2026 14:30:06 +0000</pubDate>
+<description>Sky Frontier Foundation announces that a Galaxy Digital-led investor group signed an agreement to acquire about 3.2 billion SKY tokens for about $103 million.</description></item>
+<item><title>Bring protocol position tracking, alerts, and an opt-in lock into Aave App (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-bring-protocol-position-tracking-alerts-and-an-opt-in-lock-into-aave-app--26576.html</link>
+<guid isPermaLink="false">forum-aave-26576</guid><pubDate>Mon, 30 Nov 2026 13:01:30 +0000</pubDate>
+<description>A community member suggests adding position tracking, health-factor alerts and an opt-in delayed withdrawal lock to the Aave App.</description></item>
 <item><title>[ARFC] Aave Codebase Licence Records Alignment (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-arfc-aave-codebase-licence-records-alignment--26571.html</link>
 <guid isPermaLink="false">forum-aave-26571</guid><pubDate>Mon, 30 Nov 2026 12:28:36 +0000</pubDate>
 <description>An ARFC asks the Aave DAO to confirm how its codebases are licensed and to ratify one authoritative onchain licence record per release for Aave V3.1 to V3.7.</description></item>
@@ -121,34 +151,4 @@
 <item><title>Risk Stewards: Add Cap Increases on Aave V4 / 2026.11.23 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-add-cap-increases-on-aave-v4-2026-11-23--26481.html</link>
 <guid isPermaLink="false">forum-aave-26481</guid><pubDate>Mon, 23 Nov 2026 14:47:16 +0000</pubDate>
 <description>LlamaRisk recommends raising two Aave V4 add caps: cbBTC from 500 to 1,000 and cirBTC from 1,600 to 2,000.</description></item>
-<item><title>[Discussion] Onboard cBTC (tacBTC) to Aave V3 Core and Aave V4 Core (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-discussion-onboard-cbtc-tacbtc-to-aave-v3-core-and-aave-v4-core--26480.html</link>
-<guid isPermaLink="false">forum-aave-26480</guid><pubDate>Mon, 23 Nov 2026 14:33:22 +0000</pubDate>
-<description>A forum post asks whether Aave should onboard tacBTC, the ERC-20 form of the cBTC token, to the V3 Core instance, the V4 Core Hub, or both.</description></item>
-<item><title>Risk Stewards: Supply Cap Changes on Aave V3 / 2026.11.23 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-supply-cap-changes-on-aave-v3-2026-11-23--26479.html</link>
-<guid isPermaLink="false">forum-aave-26479</guid><pubDate>Mon, 23 Nov 2026 14:25:48 +0000</pubDate>
-<description>LlamaRisk recommends raising the USDe supply cap on Aave V3 Core to 1.2B, cutting the sUSDe cap to 230M, and raising a cap on Aave V3 Arbitrum to 100M.</description></item>
-<item><title>Institutional USDG Market: Second R&amp;D Comet Deployment, and Launch (compound)</title><link>https://estejosh.github.io/feraltrek/p/compound-institutional-usdg-market-second-r-d-comet-deployment-and-launch-d-8286.html</link>
-<guid isPermaLink="false">forum-compound-8286</guid><pubDate>Mon, 23 Nov 2026 14:25:25 +0000</pubDate>
-<description>The Compound Foundation has deployed a second institutional lending market on Ethereum, this one for the USDG stablecoin, and targets a public launch in December 2026.</description></item>
-<item><title>Request for a clear stUSDS withdrawal and liquidity plan (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-request-for-a-clear-stusds-withdrawal-and-liquidity-plan--28450.html</link>
-<guid isPermaLink="false">forum-sky-28450</guid><pubDate>Mon, 23 Nov 2026 10:26:44 +0000</pubDate>
-<description>A forum post from an stUSDS holder asks Sky governance for a public plan to restore withdrawals, which the post says have been blocked for over a week.</description></item>
-<item><title>23 November, 2026 - Roundup of Active/Upcoming Votes (arbitrum)</title><link>https://estejosh.github.io/feraltrek/p/arbitrum-23-november-2026-roundup-of-active-upcoming-votes--31781.html</link>
-<guid isPermaLink="false">forum-arbitrum-31781</guid><pubDate>Mon, 23 Nov 2026 08:36:18 +0000</pubDate>
-<description>Arbitrum&#x27;s roundup lists an on-chain Constitutional AIP in which Binance asks the DAO to release frozen ETH and ARB; voting ends December 4.</description></item>
-<item><title>Security Council Lead Self-Nomination: alisha.eth (optimism)</title><link>https://estejosh.github.io/feraltrek/p/optimism-security-council-lead-self-nomination-alisha-eth--10995.html</link>
-<guid isPermaLink="false">forum-optimism-10995</guid><pubDate>Mon, 23 Nov 2026 02:42:25 +0000</pubDate>
-<description>The current Optimism Security Council Lead nominates themselves to continue in the Lead role.</description></item>
-<item><title>Atlas Edit Weekly Cycle Proposal - Week Of 2026-11-23 (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-atlas-edit-weekly-cycle-proposal-week-of-2026-11-23--28446.html</link>
-<guid isPermaLink="false">forum-sky-28446</guid><pubDate>Sat, 21 Nov 2026 15:43:44 +0000</pubDate>
-<description>Core GovOps submits this week&#x27;s Atlas edits for Sky: NFAT pilot definitions, a Swap Asset Facet, higher Osero rate limits and housekeeping fixes. Discussion stage.</description></item>
-<item><title>Risk Stewards: Borrow Cap Increases on Aave V3 / 2026.11.21 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-borrow-cap-increases-on-aave-v3-2026-11-21--26470.html</link>
-<guid isPermaLink="false">forum-aave-26470</guid><pubDate>Sat, 21 Nov 2026 10:26:35 +0000</pubDate>
-<description>A risk-service forum post recommends raising borrow caps for WETH, cbBTC and WBTC on Aave V3 Core.</description></item>
-<item><title>stUSDS liquidation ratio (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-stusds-liquidation-ratio--28443.html</link>
-<guid isPermaLink="false">forum-sky-28443</guid><pubDate>Sat, 21 Nov 2026 00:34:05 +0000</pubDate>
-<description>A forum post alleges Sky governance never restored the stUSDS liquidation ratio to 145% after lowering it to 120%.</description></item>
-<item><title>[ARFC] - Enable LiquidityBufferController Sweeps via Circle Gateway on Aave V4 Ethereum Core Hub (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-arfc-enable-liquiditybuffercontroller-sweeps-via-circle-gateway-on-aave-v4---26469.html</link>
-<guid isPermaLink="false">forum-aave-26469</guid><pubDate>Fri, 20 Nov 2026 22:32:21 +0000</pubDate>
-<description>A proposal would let Aave V4 move idle USDC from the Ethereum Core Hub into Circle Gateway to earn yield.</description></item>
 </channel></rss>

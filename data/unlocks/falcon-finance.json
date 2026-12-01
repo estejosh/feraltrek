@@ -7,30 +7,12 @@
   "source": "https://defillama-datasets.llama.fi/emissions/falcon-finance",
   "events": [
     {
-      "ts": 1795904487,
-      "date": "2026-11-28",
-      "tokens": 75000000.0,
-      "groups": "ecosystem",
-      "type": "cliff",
-      "usd": 7683190.71,
-      "pct_of_max": 0.75
-    },
-    {
-      "ts": 1795937229,
-      "date": "2026-11-29",
-      "tokens": 128055555.56,
-      "groups": "insiders, privateSale, ecosystem",
-      "type": "cliff",
-      "usd": 13118336.73,
-      "pct_of_max": 1.281
-    },
-    {
       "ts": 1798534230,
       "date": "2026-12-29",
       "tokens": 75000000.0,
       "groups": "ecosystem",
       "type": "cliff",
-      "usd": 7683190.71,
+      "usd": 6240190.91,
       "pct_of_max": 0.75
     },
     {
@@ -39,7 +21,7 @@
       "tokens": 128055555.56,
       "groups": "insiders, privateSale, ecosystem",
       "type": "cliff",
-      "usd": 13118336.73,
+      "usd": 10654548.19,
       "pct_of_max": 1.281
     },
     {
@@ -48,7 +30,7 @@
       "tokens": 75000000.0,
       "groups": "ecosystem",
       "type": "cliff",
-      "usd": 7683190.71,
+      "usd": 6240190.91,
       "pct_of_max": 0.75
     },
     {
@@ -57,7 +39,7 @@
       "tokens": 128055555.56,
       "groups": "insiders, privateSale, ecosystem",
       "type": "cliff",
-      "usd": 13118336.73,
+      "usd": 10654548.19,
       "pct_of_max": 1.281
     },
     {
@@ -66,7 +48,7 @@
       "tokens": 75000000.0,
       "groups": "ecosystem",
       "type": "cliff",
-      "usd": 7683190.71,
+      "usd": 6240190.91,
       "pct_of_max": 0.75
     },
     {
@@ -75,7 +57,7 @@
       "tokens": 128055555.56,
       "groups": "insiders, privateSale, ecosystem",
       "type": "cliff",
-      "usd": 13118336.73,
+      "usd": 10654548.19,
       "pct_of_max": 1.281
     },
     {
@@ -84,7 +66,7 @@
       "tokens": 75000000.0,
       "groups": "ecosystem",
       "type": "cliff",
-      "usd": 7683190.71,
+      "usd": 6240190.91,
       "pct_of_max": 0.75
     },
     {
@@ -93,7 +75,7 @@
       "tokens": 128055555.56,
       "groups": "insiders, privateSale, ecosystem",
       "type": "cliff",
-      "usd": 13118336.73,
+      "usd": 10654548.19,
       "pct_of_max": 1.281
     },
     {
@@ -102,7 +84,7 @@
       "tokens": 75000000.0,
       "groups": "ecosystem",
       "type": "cliff",
-      "usd": 7683190.71,
+      "usd": 6240190.91,
       "pct_of_max": 0.75
     },
     {
@@ -111,7 +93,7 @@
       "tokens": 128055555.56,
       "groups": "insiders, privateSale, ecosystem",
       "type": "cliff",
-      "usd": 13118336.73,
+      "usd": 10654548.19,
       "pct_of_max": 1.281
     },
     {
@@ -120,7 +102,7 @@
       "tokens": 75000000.0,
       "groups": "ecosystem",
       "type": "cliff",
-      "usd": 7683190.71,
+      "usd": 6240190.91,
       "pct_of_max": 0.75
     },
     {
@@ -129,7 +111,7 @@
       "tokens": 128055555.56,
       "groups": "insiders, privateSale, ecosystem",
       "type": "cliff",
-      "usd": 13118336.73,
+      "usd": 10654548.19,
       "pct_of_max": 1.281
     },
     {
@@ -138,7 +120,7 @@
       "tokens": 75000000.0,
       "groups": "ecosystem",
       "type": "cliff",
-      "usd": 7683190.71,
+      "usd": 6240190.91,
       "pct_of_max": 0.75
     },
     {
@@ -147,7 +129,7 @@
       "tokens": 128055555.56,
       "groups": "insiders, privateSale, ecosystem",
       "type": "cliff",
-      "usd": 13118336.73,
+      "usd": 10654548.19,
       "pct_of_max": 1.281
     },
     {
@@ -156,7 +138,7 @@
       "tokens": 75000000.0,
       "groups": "ecosystem",
       "type": "cliff",
-      "usd": 7683190.71,
+      "usd": 6240190.91,
       "pct_of_max": 0.75
     },
     {
@@ -165,7 +147,7 @@
       "tokens": 128055555.56,
       "groups": "insiders, privateSale, ecosystem",
       "type": "cliff",
-      "usd": 13118336.73,
+      "usd": 10654548.19,
       "pct_of_max": 1.281
     },
     {
@@ -174,7 +156,7 @@
       "tokens": 75000000.0,
       "groups": "ecosystem",
       "type": "cliff",
-      "usd": 7683190.71,
+      "usd": 6240190.91,
       "pct_of_max": 0.75
     },
     {
@@ -183,7 +165,7 @@
       "tokens": 128055555.56,
       "groups": "insiders, privateSale, ecosystem",
       "type": "cliff",
-      "usd": 13118336.73,
+      "usd": 10654548.19,
       "pct_of_max": 1.281
     },
     {
@@ -192,7 +174,7 @@
       "tokens": 75000000.0,
       "groups": "ecosystem",
       "type": "cliff",
-      "usd": 7683190.71,
+      "usd": 6240190.91,
       "pct_of_max": 0.75
     },
     {
@@ -201,7 +183,7 @@
       "tokens": 128055555.56,
       "groups": "insiders, privateSale, ecosystem",
       "type": "cliff",
-      "usd": 13118336.73,
+      "usd": 10654548.19,
       "pct_of_max": 1.281
     },
     {
@@ -210,7 +192,7 @@
       "tokens": 75000000.0,
       "groups": "ecosystem",
       "type": "cliff",
-      "usd": 7683190.71,
+      "usd": 6240190.91,
       "pct_of_max": 0.75
     },
     {
@@ -219,7 +201,7 @@
       "tokens": 128055555.56,
       "groups": "insiders, privateSale, ecosystem",
       "type": "cliff",
-      "usd": 13118336.73,
+      "usd": 10654548.19,
       "pct_of_max": 1.281
     },
     {
@@ -228,7 +210,7 @@
       "tokens": 75000000.0,
       "groups": "ecosystem",
       "type": "cliff",
-      "usd": 7683190.71,
+      "usd": 6240190.91,
       "pct_of_max": 0.75
     },
     {
@@ -237,7 +219,7 @@
       "tokens": 128055555.56,
       "groups": "insiders, privateSale, ecosystem",
       "type": "cliff",
-      "usd": 13118336.73,
+      "usd": 10654548.19,
       "pct_of_max": 1.281
     },
     {
@@ -246,7 +228,7 @@
       "tokens": 75000000.0,
       "groups": "ecosystem",
       "type": "cliff",
-      "usd": 7683190.71,
+      "usd": 6240190.91,
       "pct_of_max": 0.75
     },
     {
@@ -255,10 +237,10 @@
       "tokens": 128055555.56,
       "groups": "insiders, privateSale, ecosystem",
       "type": "cliff",
-      "usd": 13118336.73,
+      "usd": 10654548.19,
       "pct_of_max": 1.281
     }
   ],
-  "price_usd": 0.10244254280000001,
-  "fetched": "2026-11-25"
+  "price_usd": 0.0832025455,
+  "fetched": "2026-12-01"
 }

@@ -7,15 +7,6 @@
   "source": "https://defillama-datasets.llama.fi/emissions/hypha",
   "events": [
     {
-      "ts": 1795805349,
-      "date": "2026-11-27",
-      "tokens": 70312.5,
-      "groups": "staking",
-      "type": "cliff",
-      "usd": "",
-      "pct_of_max": 0.312
-    },
-    {
       "ts": 1798435092,
       "date": "2026-12-28",
       "tokens": 70312.5,
@@ -62,5 +53,5 @@
     }
   ],
   "price_usd": "",
-  "fetched": "2026-11-25"
+  "fetched": "2026-12-01"
 }

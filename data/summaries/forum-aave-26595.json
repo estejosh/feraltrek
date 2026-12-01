@@ -1,0 +1,14 @@
+{
+  "id": "forum-aave-26595",
+  "space": "aave",
+  "title": "AL Development Update | November 2026",
+  "url": "https://governance.aave.com/t/al-development-update-november-2026/26595",
+  "headline": "Aave Labs' November 2026 development update reports the V3.8 upgrade, more than $2B in Aave V4 deposits and the Aave App launch.",
+  "summary": "Aave Labs reports its November work as a service provider. Aave V3 was upgraded to V3.8 across active instances, and Aave V4 passed $2B in deposits, with active loans above $600M. Sentora, the first external curator on V4, crossed $200M in deposits in under six weeks. The Aave App launched to everyone on iOS and Android with $70M in deposits, and Aave Pro added leverage, collateral swaps and loan swaps. New assets onboarded include cirBTC, PAXGy and USAT. On V3, about $1.5B of USDC was supplied within 24 hours, taking USDC deposits to $5B. Aave Labs says it published its 180 Day Report, worked with LlamaRisk on a Rate Limiter for Aave V3, and submitted a legal framework for decentralized lending protocols to US regulators. After the Binance incident in late October, it says precautionary measures were taken and Aave's contracts were unaffected. A new maintenance thread was opened. Open questions: none raised in the reviewed part.",
+  "risk_flags": [
+    "service provider update",
+    "no treasury spend requested"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-01"
+}
