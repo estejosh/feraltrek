@@ -518,8 +518,17 @@
       "type": "linear",
       "usd": "",
       "pct_of_max": 0.069
+    },
+    {
+      "ts": 1830736605,
+      "date": "2028-01-06",
+      "tokens": 136000.0,
+      "groups": "Uncategorized",
+      "type": "linear",
+      "usd": "",
+      "pct_of_max": 0.068
     }
   ],
   "price_usd": "",
-  "fetched": "2026-12-01"
+  "fetched": "2026-12-02"
 }

@@ -1,0 +1,15 @@
+{
+  "id": "forum-optimism-11012",
+  "space": "optimism",
+  "title": "Upgrade 22: Lagoon, Interop and ZK Proofs",
+  "url": "https://gov.optimism.io/t/upgrade-22-lagoon-interop-and-zk-proofs/11012",
+  "headline": "OP Labs proposes Upgrade 22: contracts v10.0.0, the Lagoon hardfork, OP Mainnet and Unichain interop, ZK dispute games, and per-chain withdrawal delays.",
+  "summary": "Upgrade 22 ships op-contracts/v10.0.0 and the Lagoon hardfork in three steps. First, OP Mainnet, Ink, Soneium and Unichain move to the new contracts, keeping existing dispute games. Second, OP Mainnet and Unichain migrate into one interop dependency set sharing a DisputeGameFactory, AnchorStateRegistry and ETHLockbox; Ink and Soneium are not migrated. Lagoon activates at 16:00:01 UTC on Jan 11, 2027 on all four chains and adds 8-day interop message expiry, a new PostExec transaction type for Sequencer Defined Metering, lower BLS12-381 precompile input limits and L1 pause coverage of ETHLiquidity. Third, after activation the OPCM upgrade is re-run on OP, Unichain and Ink to enable the ZK dispute game, with proposals staying optimistic and a proof needed only if challenged. It also includes L1 bridge fixes and makes withdrawal delays per-chain values within fixed bounds; current values carry forward, so no chain's withdrawal time changes. Refunds under metering are off by default and need a per-chain opt-in. The post warns that proofs against games from the old factory are no longer accepted after the migrate, so integrators handling withdrawals on OP Mainnet or Unichain should check their flows.",
+  "risk_flags": [
+    "protocol upgrade",
+    "old-factory withdrawal proofs invalidated after migrate",
+    "hardfork date 2027-01-11"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-02"
+}

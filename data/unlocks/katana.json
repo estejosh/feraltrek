@@ -12,10 +12,10 @@
       "tokens": 1668250000.0,
       "groups": "airdrop, noncirculating, insiders",
       "type": "cliff",
-      "usd": 5064807.0,
+      "usd": 4862038.94,
       "pct_of_max": 16.683
     }
   ],
-  "price_usd": 0.003036,
-  "fetched": "2026-12-01"
+  "price_usd": 0.00291445463,
+  "fetched": "2026-12-02"
 }

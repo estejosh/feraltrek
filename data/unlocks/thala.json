@@ -518,8 +518,17 @@
       "type": "linear",
       "usd": "",
       "pct_of_max": 0.048
+    },
+    {
+      "ts": 1830736800,
+      "date": "2028-01-06",
+      "tokens": 47930.0,
+      "groups": "farming",
+      "type": "linear",
+      "usd": "",
+      "pct_of_max": 0.048
     }
   ],
   "price_usd": "",
-  "fetched": "2026-12-01"
+  "fetched": "2026-12-02"
 }

@@ -2,7 +2,7 @@
   "slug": "monad",
   "name": "Monad",
   "price_id": "coingecko:monad",
-  "max_supply": 101840486113.9125,
+  "max_supply": 101845099949.7804,
   "link": "https://defillama.com/unlocks/monad",
   "source": "https://defillama-datasets.llama.fi/emissions/monad",
   "events": [
@@ -12,7 +12,7 @@
       "tokens": 492708333.33,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 4477597.9,
+      "usd": 4428987.23,
       "pct_of_max": 0.484
     },
     {
@@ -21,7 +21,7 @@
       "tokens": 492708333.33,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 4477597.9,
+      "usd": 4428987.23,
       "pct_of_max": 0.484
     },
     {
@@ -30,7 +30,7 @@
       "tokens": 492708333.33,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 4477597.9,
+      "usd": 4428987.23,
       "pct_of_max": 0.484
     },
     {
@@ -39,7 +39,7 @@
       "tokens": 492708333.33,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 4477597.9,
+      "usd": 4428987.23,
       "pct_of_max": 0.484
     },
     {
@@ -48,7 +48,7 @@
       "tokens": 492708333.33,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 4477597.9,
+      "usd": 4428987.23,
       "pct_of_max": 0.484
     },
     {
@@ -57,7 +57,7 @@
       "tokens": 492708333.33,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 4477597.9,
+      "usd": 4428987.23,
       "pct_of_max": 0.484
     },
     {
@@ -66,7 +66,7 @@
       "tokens": 492708333.33,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 4477597.9,
+      "usd": 4428987.23,
       "pct_of_max": 0.484
     },
     {
@@ -75,7 +75,7 @@
       "tokens": 492708333.33,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 4477597.9,
+      "usd": 4428987.23,
       "pct_of_max": 0.484
     },
     {
@@ -84,7 +84,7 @@
       "tokens": 492708333.33,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 4477597.9,
+      "usd": 4428987.23,
       "pct_of_max": 0.484
     },
     {
@@ -93,7 +93,7 @@
       "tokens": 492708333.33,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 4477597.9,
+      "usd": 4428987.23,
       "pct_of_max": 0.484
     },
     {
@@ -102,7 +102,7 @@
       "tokens": 492708333.33,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 4477597.9,
+      "usd": 4428987.23,
       "pct_of_max": 0.484
     },
     {
@@ -111,7 +111,7 @@
       "tokens": 492708333.33,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 4477597.9,
+      "usd": 4428987.23,
       "pct_of_max": 0.484
     },
     {
@@ -120,10 +120,10 @@
       "tokens": 492708333.33,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 4477597.9,
+      "usd": 4428987.23,
       "pct_of_max": 0.484
     }
   ],
-  "price_usd": 0.009087725125000001,
-  "fetched": "2026-12-01"
+  "price_usd": 0.008989065,
+  "fetched": "2026-12-02"
 }

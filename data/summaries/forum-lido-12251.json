@@ -1,0 +1,14 @@
+{
+  "id": "forum-lido-12251",
+  "space": "lido",
+  "title": "LEGO Grant Proposal: DVTEE",
+  "url": "https://research.lido.fi/t/lego-grant-proposal-dvtee/12251",
+  "headline": "Obol proposes a LEGO grant for DVTEE, a remote signer for distributed validators that keeps key shares inside AMD SEV-SNP hardware enclaves.",
+  "summary": "Obol proposes DVTEE, a remote signer built for distributed validators that also works for solo validators. Each operator's key share lives inside an AMD SEV-SNP guest on hardware the operator controls; if a share is lost, a threshold of the cluster's operators rebuilds it inside a new guest, so no key copy exists outside a trusted execution environment. The post says the best use is as part of a stage-one distributed validator setup, so there is no single point of failure: with DVTEEs holding two of four keys, validators stay safe if an operator is compromised and also if the DVTEEs fail. Status: DVTEE has signed on the Hoodi testnet since 1 Dec 2026, with each guest attested against AMD's certificate chain, an expected measurement and a minimum TCB before receiving a key. A canary cluster node (1 of 4, threshold 3) has been attesting since epoch 140461, and a test cluster with 2 of 4 nodes on DVTEE is in the activation queue. The post cites Obol Labs as a 2021 Lido grant recipient, Obol's Charon software used by Lido in production since 2024, and an open-source repository. The grant amount and milestones are in the full post.",
+  "risk_flags": [
+    "grant request",
+    "testnet only so far"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-02"
+}

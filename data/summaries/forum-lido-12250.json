@@ -1,0 +1,14 @@
+{
+  "id": "forum-lido-12250",
+  "space": "lido",
+  "title": "Lido Automation Owner Multisig: Scope and Signers",
+  "url": "https://research.lido.fi/t/lido-automation-owner-multisig-scope-and-signers/12250",
+  "headline": "A forum post discloses the Lido Automation Owner multisig, a 3-of-5 signer group that manages the automated cross-chain staking sync for CCIP Direct Staking.",
+  "summary": "The post publishes the setup of the Lido Automation Owner multisig under the Lido DAO Ops Multisigs Policy 3.0. It uses a 3-of-5 signing threshold with the same address and signer set on Ethereum, Arbitrum, Base, Optimism and Linea, and is run by DeFi Engineering. Its purpose: CCIP Direct Staking periodically sends WETH collected in the layer-2 oracle pool to Ethereum for staking and bridges wstETH back. A Chainlink Runtime Environment workflow checks when a sync is due and calls the trigger contract. The multisig owns the SyncTrigger and CREReceiver contracts on the four layer-2 networks and the workflow itself, and can set sync delay (minimum one minute), minimum and maximum sync amounts, fee parameters, gas ceiling and forwarder, withdraw assets held by those contracts, transfer or renounce ownership, and deploy, update, pause or delete the workflow. It does not own the oracle pool and cannot change where a sync sends funds. DAO governance, through the Governance Bridge Executor on each network, can revoke the sync role to disable this route without the multisig. Five signers are listed, each to confirm participation with proof of address ownership.",
+  "risk_flags": [
+    "multisig signer disclosure",
+    "owner can pause or delete automation workflow"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-02"
+}

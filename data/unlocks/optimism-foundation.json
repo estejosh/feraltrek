@@ -7,21 +7,12 @@
   "source": "https://defillama-datasets.llama.fi/emissions/optimism-foundation",
   "events": [
     {
-      "ts": 1796151861,
-      "date": "2026-12-01",
-      "tokens": 4473924.0,
-      "groups": "insiders",
-      "type": "cliff",
-      "usd": 327638.99,
-      "pct_of_max": 0.104
-    },
-    {
       "ts": 1804041090,
       "date": "2027-03-03",
       "tokens": 4473924.0,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 327638.99,
+      "usd": 326825.23,
       "pct_of_max": 0.104
     },
     {
@@ -30,7 +21,7 @@
       "tokens": 4473924.0,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 327638.99,
+      "usd": 326825.23,
       "pct_of_max": 0.104
     },
     {
@@ -39,7 +30,7 @@
       "tokens": 4473924.0,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 327638.99,
+      "usd": 326825.23,
       "pct_of_max": 0.104
     },
     {
@@ -48,10 +39,10 @@
       "tokens": 4473924.0,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 327638.99,
+      "usd": 326825.23,
       "pct_of_max": 0.104
     }
   ],
-  "price_usd": 0.07323302450000001,
-  "fetched": "2026-12-01"
+  "price_usd": 0.0730511349,
+  "fetched": "2026-12-02"
 }

@@ -1,0 +1,15 @@
+{
+  "id": "forum-sky-28555",
+  "space": "sky",
+  "title": "Bootstrapping Governance Poll - December 1, 2026 - Temporary Use of Genesis Capital by Grove",
+  "url": "https://forum.sky.money/t/bootstrapping-governance-poll-december-1-2026-temporary-use-of-genesis-capital-by-grove/28555",
+  "headline": "Sky Core announces an out-of-schedule Bootstrapping Governance Poll on Atlas edits letting Grove temporarily use part of its Genesis Capital for a strategic SKY investment.",
+  "summary": "The Core Facilitator will run an out-of-schedule Bootstrapping Governance Poll to ratify Atlas changes tied to the Grove strategic investment in SKY tokens. The edits would authorize a transfer of 5,000,000 USDS from the Grove SubProxy to the Grove Foundation Multisig, define 'Genesis Capital In Use' with accounting requirements, restrict further discretionary transfers from the Grove SubProxy until that amount has been reduced to zero, and end the temporary permission once Grove's Eligible Genesis Capital is restored. The post justifies the timing by saying the opportunity arose over the weekend and left too little time for Grove to meet the normal governance cycle, whereas Spark submitted in time. The full edits will be posted in replies. The poll is to be published as soon as possible and close at 16:00 UTC on Thursday, December 3, 2026, in line with the other polls this week, so the related spell action can join that week's Executive Vote.",
+  "risk_flags": [
+    "treasury transfer 5M USDS",
+    "out-of-schedule poll",
+    "short voting window"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-02"
+}

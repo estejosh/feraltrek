@@ -1,0 +1,14 @@
+{
+  "id": "forum-ens-22560",
+  "space": "ens",
+  "title": "ENS DAO Newsletter #125 — 12/01/2026",
+  "url": "https://discuss.ens.domains/t/ens-dao-newsletter-125-12-01-2026/22560",
+  "headline": "ENS DAO Newsletter #125 reports two endowment-policy votes passed with over 89% approval, a DNSSEC upgrade pending, and a November financial report.",
+  "summary": "The 1 December newsletter lists the month's proposals. Social: IPS Amendment No.1 (let the endowment write fully collateralized options during required ETH/stablecoin rebalances, with Rysk as sole venue pending board approval) shows 95.42% approval; IPS Amendment No.2 (let the ENS Foundation Board amend the Endowment policy after a 7-day discussion, replacing the Meta-Governance group, via a 3/5 Safe with a 9-day timelock) shows 89.11%. Executable: funding for the Meta-Governance Working Group through Term 7 (about 200k USDC) is marked executed; an upgrade of the DNSSEC oracle and registrar after the 2026 root key rollover is pending. No temp checks this week. Other items: a call to revamp the ecosystem group for hackathon projects, an ETHGlobal Agentic Markets hackathon on Dec 3-10 with $50,000 in prizes, merkle-builder v0.4.0 (replay throughput from 26,449 to 43,047 names/s), and ens.eth now hosted on Swarm. The financial report for November states revenue of $0.6M against a normalized monthly burn of $1.37M, reserves of $93M and 68 months of runway.",
+  "risk_flags": [
+    "treasury and endowment policy changes",
+    "DNSSEC upgrade pending"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-02"
+}

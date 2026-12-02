@@ -1,6 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Token unlock calendar and DAO governance</title><link>https://estejosh.github.io/feraltrek/</link>
 <description>Token unlock calendar and new DAO governance proposals, summarized in plain English. Data only, not advice.</description>
-<lastBuildDate>Tue, 01 Dec 2026 12:55:50 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 12:55:44 +0000</lastBuildDate>
+<item><title>Risk Stewards: Supply and Borrow Cap Changes on Aave V3 / 2026.12.02 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-supply-and-borrow-cap-changes-on-aave-v3-2026-12-02--26615.html</link>
+<guid isPermaLink="false">forum-aave-26615</guid><pubDate>Wed, 02 Dec 2026 12:15:31 +0000</pubDate>
+<description>LlamaRisk recommends four Aave V3 cap changes: raise the WBTC supply cap, and lower the cbBTC borrow cap and the USDe and sUSDe supply caps.</description></item>
+<item><title>ENS-Backed Credit for the ENS DAO Treasury (ens)</title><link>https://estejosh.github.io/feraltrek/p/ens-ens-backed-credit-for-the-ens-dao-treasury--22567.html</link>
+<guid isPermaLink="false">forum-ens-22567</guid><pubDate>Wed, 02 Dec 2026 11:20:55 +0000</pubDate>
+<description>A forum post floats an ENS DAO lending facility that would lend treasury stablecoins to ENS holders against locked ENS collateral.</description></item>
+<item><title>LEGO Grant Proposal: DVTEE (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-lego-grant-proposal-dvtee--12251.html</link>
+<guid isPermaLink="false">forum-lido-12251</guid><pubDate>Tue, 01 Dec 2026 22:07:36 +0000</pubDate>
+<description>Obol proposes a LEGO grant for DVTEE, a remote signer for distributed validators that keeps key shares inside AMD SEV-SNP hardware enclaves.</description></item>
+<item><title>Risk Month in Review: November 2026 (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-risk-month-in-review-november-2026--28557.html</link>
+<guid isPermaLink="false">forum-sky-28557</guid><pubDate>Tue, 01 Dec 2026 19:33:26 +0000</pubDate>
+<description>BA Labs&#x27; November review covers stUSDS keeper and rate changes, including borrowing being closed to new debt on December 1.</description></item>
+<item><title>Upgrade 22: Lagoon, Interop and ZK Proofs (optimism)</title><link>https://estejosh.github.io/feraltrek/p/optimism-upgrade-22-lagoon-interop-and-zk-proofs--11012.html</link>
+<guid isPermaLink="false">forum-optimism-11012</guid><pubDate>Tue, 01 Dec 2026 19:12:54 +0000</pubDate>
+<description>OP Labs proposes Upgrade 22: contracts v10.0.0, the Lagoon hardfork, OP Mainnet and Unichain interop, ZK dispute games, and per-chain withdrawal delays.</description></item>
+<item><title>Bootstrapping Governance Poll - December 1, 2026 - Temporary Use of Genesis Capital by Grove (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-bootstrapping-governance-poll-december-1-2026-temporary-use-of-genesis-capit--28555.html</link>
+<guid isPermaLink="false">forum-sky-28555</guid><pubDate>Tue, 01 Dec 2026 17:32:53 +0000</pubDate>
+<description>Sky Core announces an out-of-schedule Bootstrapping Governance Poll on Atlas edits letting Grove temporarily use part of its Genesis Capital for a strategic SKY investment.</description></item>
+<item><title>Grove Artifact Edit Proposal: Strategic Investment in SKY Tokens (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-grove-artifact-edit-proposal-strategic-investment-in-sky-tokens--28552.html</link>
+<guid isPermaLink="false">forum-sky-28552</guid><pubDate>Tue, 01 Dec 2026 16:54:31 +0000</pubDate>
+<description>Grove proposes adding a Strategic Investments section to its Artifact and recording a forward purchase of SKY tokens, funded with 5.25M USD, as its first one.</description></item>
+<item><title>Rewarding Active Delegates - November 2026 Results (arbitrum)</title><link>https://estejosh.github.io/feraltrek/p/arbitrum-rewarding-active-delegates-november-2026-results--31798.html</link>
+<guid isPermaLink="false">forum-arbitrum-31798</guid><pubDate>Tue, 01 Dec 2026 15:30:45 +0000</pubDate>
+<description>The OpCo says the Arbitrum delegate rewards program (RAD) will continue in 2027 but stop paying for off-chain temperature-check votes, and reports November results.</description></item>
+<item><title>ENS DAO Newsletter #125 — 12/01/2026 (ens)</title><link>https://estejosh.github.io/feraltrek/p/ens-ens-dao-newsletter-125-12-01-2026--22560.html</link>
+<guid isPermaLink="false">forum-ens-22560</guid><pubDate>Tue, 01 Dec 2026 14:15:12 +0000</pubDate>
+<description>ENS DAO Newsletter #125 reports two endowment-policy votes passed with over 89% approval, a DNSSEC upgrade pending, and a November financial report.</description></item>
+<item><title>Lido Automation Owner Multisig: Scope and Signers (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-lido-automation-owner-multisig-scope-and-signers--12250.html</link>
+<guid isPermaLink="false">forum-lido-12250</guid><pubDate>Tue, 01 Dec 2026 12:41:45 +0000</pubDate>
+<description>A forum post discloses the Lido Automation Owner multisig, a 3-of-5 signer group that manages the automated cross-chain staking sync for CCIP Direct Staking.</description></item>
 <item><title>AL Development Update | November 2026 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-al-development-update-november-2026--26595.html</link>
 <guid isPermaLink="false">forum-aave-26595</guid><pubDate>Tue, 01 Dec 2026 12:25:42 +0000</pubDate>
 <description>Aave Labs&#x27; November 2026 development update reports the V3.8 upgrade, more than $2B in Aave V4 deposits and the Aave App launch.</description></item>
@@ -121,34 +151,4 @@
 <item><title>CIP-94: Simplifying the operations of the CoW DAO bonding pool (cow)</title><link>https://estejosh.github.io/feraltrek/p/cow-cip-94-simplifying-the-operations-of-the-cow-dao-bonding-pool-9ee957.html</link>
 <guid isPermaLink="false">0x4fe01186f69599f031c3bfb33837f2717960fc9be113ae05c041d7291b9ee957</guid><pubDate>Tue, 24 Nov 2026 16:51:45 +0000</pubDate>
 <description>Replaces the CoW DAO bonding pool&#x27;s rules with a flat 10% service fee and a 20% HODL rule for all solvers, and sets the reduced bond at $50k plus 0.5M COW.</description></item>
-<item><title>Delegate Compensation Program: Season 1 (compound)</title><link>https://estejosh.github.io/feraltrek/p/compound-delegate-compensation-program-season-1-d-8294.html</link>
-<guid isPermaLink="false">forum-compound-8294</guid><pubDate>Tue, 24 Nov 2026 16:37:09 +0000</pubDate>
-<description>The Compound Governance Working Group proposes renewing the Delegate Compensation Program for 12 months after a six-month pilot.</description></item>
-<item><title>[Research] Targeted Deleveraging of rsETH and osETH Through Exchange Rate Growth Discounting (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-research-targeted-deleveraging-of-rseth-and-oseth-through-exchange-rate-gro--26490.html</link>
-<guid isPermaLink="false">forum-aave-26490</guid><pubDate>Tue, 24 Nov 2026 13:51:36 +0000</pubDate>
-<description>A research post by TokenLogic suggests setting the CAPO growth cap to 0% on rsETH and osETH as a more targeted alternative to raising the WETH borrow rate.</description></item>
-<item><title>[Proposal] A new purpose, vision, and mission for the Lido DAO (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-proposal-a-new-purpose-vision-and-mission-for-the-lido-dao--12224.html</link>
-<guid isPermaLink="false">forum-lido-12224</guid><pubDate>Tue, 24 Nov 2026 13:10:46 +0000</pubDate>
-<description>Proposes a new Lido DAO purpose, &#x27;Build the foundations for onchain finance&#x27;, and a new mission, &#x27;Make onchain finance simple, secure, and accessible&#x27;.</description></item>
-<item><title>Risk Stewards: Draw Cap Increases on Aave V4 / 2026.11.24 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-draw-cap-increases-on-aave-v4-2026-11-24--26486.html</link>
-<guid isPermaLink="false">forum-aave-26486</guid><pubDate>Tue, 24 Nov 2026 12:03:48 +0000</pubDate>
-<description>LlamaRisk recommends raising four draw caps on Aave V4 Ethereum Core Hub: WETH on two spokes, USDT and USDC.</description></item>
-<item><title>Risk Stewards: Supply Cap Increases on Aave V3 / 2026.11.24 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-supply-cap-increases-on-aave-v3-2026-11-24--26485.html</link>
-<guid isPermaLink="false">forum-aave-26485</guid><pubDate>Tue, 24 Nov 2026 11:55:28 +0000</pubDate>
-<description>LlamaRisk recommends raising the JAAA supply cap on Aave V3 Horizon from 60M to 80M.</description></item>
-<item><title>Proposal to Resolve the stUSDS Liquidity Crisis Immediately: $40–50M Atomic OTC Debt-for-SKY Buyback (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-proposal-to-resolve-the-stusds-liquidity-crisis-immediately-40-50m-atomic-ot--28473.html</link>
-<guid isPermaLink="false">forum-sky-28473</guid><pubDate>Mon, 23 Nov 2026 19:44:17 +0000</pubDate>
-<description>A forum post proposes using $40-50M from Sky&#x27;s surplus buffer or treasury for an atomic OTC buyback of SKY from stUSDS borrowers, with proceeds used to repay debt.</description></item>
-<item><title>[December 3, 2026] Proposed Changes to Spark for Upcoming Spell (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-december-3-2026-proposed-changes-to-spark-for-upcoming-spell--28472.html</link>
-<guid isPermaLink="false">forum-sky-28472</guid><pubDate>Mon, 23 Nov 2026 17:36:50 +0000</pubDate>
-<description>Proposed December 3, 2026 Spark spell with seven items across Ethereum, Arbitrum, X Layer and Base, including moving spUSDT onto its own contracts.</description></item>
-<item><title>Proposed stUSDS liquidity and protection plan (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-proposed-stusds-liquidity-and-protection-plan--28465.html</link>
-<guid isPermaLink="false">forum-sky-28465</guid><pubDate>Mon, 23 Nov 2026 15:36:45 +0000</pubDate>
-<description>A forum post proposes locking the stUSDS rate at 10% APR, lowering the minimum from $30k to $10k, disabling new stUSDS borrows against Sky, and funding stUSDS buybacks from monthly Step 2 capital.</description></item>
-<item><title>[ARFC] Collateral Factor Update for Coinbase Tokenized Equities on Base (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-arfc-collateral-factor-update-for-coinbase-tokenized-equities-on-base--26482.html</link>
-<guid isPermaLink="false">forum-aave-26482</guid><pubDate>Mon, 23 Nov 2026 15:00:21 +0000</pubDate>
-<description>An ARFC proposes lowering collateral factors for six of eight Coinbase tokenized equities on the Aave V4 Equities Hub on Base, citing higher stock volatility.</description></item>
-<item><title>Risk Stewards: Add Cap Increases on Aave V4 / 2026.11.23 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-add-cap-increases-on-aave-v4-2026-11-23--26481.html</link>
-<guid isPermaLink="false">forum-aave-26481</guid><pubDate>Mon, 23 Nov 2026 14:47:16 +0000</pubDate>
-<description>LlamaRisk recommends raising two Aave V4 add caps: cbBTC from 500 to 1,000 and cirBTC from 1,600 to 2,000.</description></item>
 </channel></rss>

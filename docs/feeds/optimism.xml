@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: optimism</title><link>https://estejosh.github.io/feraltrek/</link>
 <description>Token unlock calendar and new DAO governance proposals, summarized in plain English. Data only, not advice.</description>
-<lastBuildDate>Tue, 01 Dec 2026 12:55:50 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 12:55:44 +0000</lastBuildDate>
+<item><title>Upgrade 22: Lagoon, Interop and ZK Proofs (optimism)</title><link>https://estejosh.github.io/feraltrek/p/optimism-upgrade-22-lagoon-interop-and-zk-proofs--11012.html</link>
+<guid isPermaLink="false">forum-optimism-11012</guid><pubDate>Tue, 01 Dec 2026 19:12:54 +0000</pubDate>
+<description>OP Labs proposes Upgrade 22: contracts v10.0.0, the Lagoon hardfork, OP Mainnet and Unichain interop, ZK dispute games, and per-chain withdrawal delays.</description></item>
 <item><title>Security Council Lead Self-Nomination: alisha.eth (optimism)</title><link>https://estejosh.github.io/feraltrek/p/optimism-security-council-lead-self-nomination-alisha-eth--10995.html</link>
 <guid isPermaLink="false">forum-optimism-10995</guid><pubDate>Mon, 23 Nov 2026 02:42:25 +0000</pubDate>
 <description>The current Optimism Security Council Lead nominates themselves to continue in the Lead role.</description></item>

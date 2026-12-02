@@ -1,0 +1,14 @@
+{
+  "id": "forum-sky-28557",
+  "space": "sky",
+  "title": "Risk Month in Review: November 2026",
+  "url": "https://forum.sky.money/t/risk-month-in-review-november-2026/28557",
+  "headline": "BA Labs' November review covers stUSDS keeper and rate changes, including borrowing being closed to new debt on December 1.",
+  "summary": "BA Labs reports its November 2026 work for the Sky Ecosystem Stability Scope. On stUSDS it published a parity analysis of 980 keeper runs against the Lite Dashboard and recommended enabling on-chain keeper submission. With utilization near 100%, it raised the time drift speed from 0.03 to 0.17 and then 0.45, so both rates reached their 50% maximum by November 23. On November 30, after repayments lowered utilization, it recommended disabling on-chain submission and setting the line to 0, temporarily closing SKY-backed borrowing through stUSDS to new debt. On December 1, with debt at 89.9M USDS and utilization around 74.6%, it recommended setting the keeper's line factor to 0 and re-enabling on-chain submission, so rate updates resume while borrowing stays closed. The post lists the related BEAM configuration updates and points to a Sky Frontier Foundation announcement about an investor group agreeing to acquire about 3.2 billion SKY to enable repayment of the largest stUSDS borrowing position. It also covers the Treasury Management Function using October net revenue of 18,600,412 USDS for the November 19 spell.",
+  "risk_flags": [
+    "borrowing closed to new debt",
+    "near-100% utilization episode"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-02"
+}

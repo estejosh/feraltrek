@@ -1,0 +1,15 @@
+{
+  "id": "forum-sky-28552",
+  "space": "sky",
+  "title": "Grove Artifact Edit Proposal: Strategic Investment in SKY Tokens",
+  "url": "https://forum.sky.money/t/grove-artifact-edit-proposal-strategic-investment-in-sky-tokens/28552",
+  "headline": "Grove proposes adding a Strategic Investments section to its Artifact and recording a forward purchase of SKY tokens, funded with 5.25M USD, as its first one.",
+  "summary": "Grove Labs, as Nested Contributor, submits this Grove Artifact edit on behalf of Cedar Grove Ltd, a Grove Foundation subsidiary. It would add a Strategic Investments section modeled on Spark's, with delegated authority defined for each investment, and record SKY as the first. The post states that on November 27, 2026 Cedar Grove Ltd entered into a forward with an affiliate of Galaxy Digital to buy 5,250,000 USD of SKY at a discount to the spot price at execution, paid in full up front. Delivery is in six equal monthly installments from September 1, 2027 to February 1, 2028, with the SKY locked until delivered and Galaxy remaining the owner until each date. Funding is 5,000,000 USDS from the Grove SubProxy, to be moved in the December 3 Sky Core spell, plus 250,000 USDS paid by the Osero Foundation for its portion. Grove governance would decide how the retained SKY is staked, delegated or disposed of. No existing documents are modified. The transfer relies on a related Bootstrapping Governance Poll. Open questions include approval timing and the conditions if Galaxy's own acquisition fails.",
+  "risk_flags": [
+    "treasury spend 5.25M USD",
+    "related Atlas edit via bootstrapping poll",
+    "out-of-schedule timing"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-02"
+}

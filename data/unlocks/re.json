@@ -12,7 +12,7 @@
       "tokens": 7091666.67,
       "groups": "airdrop",
       "type": "cliff",
-      "usd": 1536666.53,
+      "usd": 1427552.5,
       "pct_of_max": 0.709
     },
     {
@@ -21,7 +21,7 @@
       "tokens": 7091666.67,
       "groups": "airdrop",
       "type": "cliff",
-      "usd": 1536666.53,
+      "usd": 1427552.5,
       "pct_of_max": 0.709
     },
     {
@@ -30,7 +30,7 @@
       "tokens": 7091666.67,
       "groups": "airdrop",
       "type": "cliff",
-      "usd": 1536666.53,
+      "usd": 1427552.5,
       "pct_of_max": 0.709
     },
     {
@@ -39,7 +39,7 @@
       "tokens": 7091666.67,
       "groups": "airdrop",
       "type": "cliff",
-      "usd": 1536666.53,
+      "usd": 1427552.5,
       "pct_of_max": 0.709
     },
     {
@@ -48,7 +48,7 @@
       "tokens": 7091666.67,
       "groups": "airdrop",
       "type": "cliff",
-      "usd": 1536666.53,
+      "usd": 1427552.5,
       "pct_of_max": 0.709
     },
     {
@@ -57,7 +57,7 @@
       "tokens": 7091666.67,
       "groups": "airdrop",
       "type": "cliff",
-      "usd": 1536666.53,
+      "usd": 1427552.5,
       "pct_of_max": 0.709
     },
     {
@@ -66,7 +66,7 @@
       "tokens": 17369444.44,
       "groups": "airdrop, privateSale, insiders",
       "type": "cliff",
-      "usd": 3763719.48,
+      "usd": 3496469.17,
       "pct_of_max": 1.737
     },
     {
@@ -75,7 +75,7 @@
       "tokens": 17369444.44,
       "groups": "airdrop, privateSale, insiders",
       "type": "cliff",
-      "usd": 3763719.48,
+      "usd": 3496469.17,
       "pct_of_max": 1.737
     },
     {
@@ -84,7 +84,7 @@
       "tokens": 17369444.44,
       "groups": "airdrop, privateSale, insiders",
       "type": "cliff",
-      "usd": 3763719.48,
+      "usd": 3496469.17,
       "pct_of_max": 1.737
     },
     {
@@ -93,7 +93,7 @@
       "tokens": 17369444.44,
       "groups": "airdrop, privateSale, insiders",
       "type": "cliff",
-      "usd": 3763719.48,
+      "usd": 3496469.17,
       "pct_of_max": 1.737
     },
     {
@@ -102,7 +102,7 @@
       "tokens": 17369444.44,
       "groups": "airdrop, privateSale, insiders",
       "type": "cliff",
-      "usd": 3763719.48,
+      "usd": 3496469.17,
       "pct_of_max": 1.737
     },
     {
@@ -111,7 +111,7 @@
       "tokens": 17369444.44,
       "groups": "airdrop, privateSale, insiders",
       "type": "cliff",
-      "usd": 3763719.48,
+      "usd": 3496469.17,
       "pct_of_max": 1.737
     },
     {
@@ -120,10 +120,10 @@
       "tokens": 17369444.44,
       "groups": "airdrop, privateSale, insiders",
       "type": "cliff",
-      "usd": 3763719.48,
+      "usd": 3496469.17,
       "pct_of_max": 1.737
     }
   ],
-  "price_usd": 0.21668623250000002,
-  "fetched": "2026-12-01"
+  "price_usd": 0.2013,
+  "fetched": "2026-12-02"
 }

@@ -1,0 +1,15 @@
+{
+  "id": "forum-ens-22567",
+  "space": "ens",
+  "title": "ENS-Backed Credit for the ENS DAO Treasury",
+  "url": "https://discuss.ens.domains/t/ens-backed-credit-for-the-ens-dao-treasury/22567",
+  "headline": "A forum post floats an ENS DAO lending facility that would lend treasury stablecoins to ENS holders against locked ENS collateral.",
+  "summary": "The post suggests that ENS DAO lend part of its stablecoin holdings to long-term ENS holders on fixed-term, fixed-rate, overcollateralized terms. A borrower would lock ENS worth twice the amount borrowed for 5 years and repay principal plus interest in fixed monthly payments. Interest would become stablecoin income for the treasury, and principal could be retained or lent again. If a borrower defaults, the treasury could claim the locked collateral, which the post describes as a buyback at a 50% discount to the price at origination. The post's worked example is a 1,000,000 loan book at 7.00% fixed APR over 5 years with 50% loan-to-value, giving monthly payments of 19,801.20, annual payments of 237,614 and total interest of 188,072 over five years. It says the design would, if conservative, create recurring income, lock collateral, give holders liquidity without selling and build new utility around ENS. This is an early idea posted for discussion; it names no formal vote, and questions remain around default handling and the size of any allocation.",
+  "risk_flags": [
+    "treasury allocation idea",
+    "collateral default mechanics",
+    "early stage idea"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-02"
+}

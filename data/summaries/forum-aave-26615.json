@@ -1,0 +1,14 @@
+{
+  "id": "forum-aave-26615",
+  "space": "aave",
+  "title": "Risk Stewards: Supply and Borrow Cap Changes on Aave V3 / 2026.12.02",
+  "url": "https://governance.aave.com/t/risk-stewards-supply-and-borrow-cap-changes-on-aave-v3-2026-12-02/26615",
+  "headline": "LlamaRisk recommends four Aave V3 cap changes: raise the WBTC supply cap, and lower the cbBTC borrow cap and the USDe and sUSDe supply caps.",
+  "summary": "LlamaRisk recommends these parameter changes dated 2026.12.02. Aave V3 Core: raise the WBTC supply cap from 39,000 to 40,000; reduce the cbBTC borrow cap from 500 to 250; reduce the USDe supply cap from 1.2 billion to 1.0 billion. Aave V3 Plasma: reduce the sUSDe supply cap from 140 million to 125 million. The post's data: WBTC supply cap utilization is 95.2%, and the change would put it near 92.8%; the top twenty WBTC suppliers have health factors between 1.14 and 5.78 with a median of 1.62, 19 of 20 carry debt, and the largest supplier holds 5.3% of the reserve. cbBTC is at 16.7% borrow cap utilization (84 of 500) with borrows down 39.7% over 30 days, and the new cap would be about 33.5% used. USDe is at 72.5% supply cap utilization (870.34M of 1.2B) with supply up 226.1% over 30 days, giving about 87.0% after the change. sUSDe is at 66.5% (93.13M of 140M) with supply down 33.1%, giving about 74.5% after the change. A specification table follows.",
+  "risk_flags": [
+    "risk parameter changes",
+    "supply and borrow caps"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-02"
+}

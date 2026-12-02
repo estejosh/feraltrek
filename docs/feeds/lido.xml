@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: lido</title><link>https://estejosh.github.io/feraltrek/</link>
 <description>Token unlock calendar and new DAO governance proposals, summarized in plain English. Data only, not advice.</description>
-<lastBuildDate>Tue, 01 Dec 2026 12:55:50 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 12:55:44 +0000</lastBuildDate>
+<item><title>LEGO Grant Proposal: DVTEE (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-lego-grant-proposal-dvtee--12251.html</link>
+<guid isPermaLink="false">forum-lido-12251</guid><pubDate>Tue, 01 Dec 2026 22:07:36 +0000</pubDate>
+<description>Obol proposes a LEGO grant for DVTEE, a remote signer for distributed validators that keeps key shares inside AMD SEV-SNP hardware enclaves.</description></item>
+<item><title>Lido Automation Owner Multisig: Scope and Signers (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-lido-automation-owner-multisig-scope-and-signers--12250.html</link>
+<guid isPermaLink="false">forum-lido-12250</guid><pubDate>Tue, 01 Dec 2026 12:41:45 +0000</pubDate>
+<description>A forum post discloses the Lido Automation Owner multisig, a 3-of-5 signer group that manages the automated cross-chain staking sync for CCIP Direct Staking.</description></item>
 <item><title>Active Treasury Management Mandate (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-active-treasury-management-mandate--12238.html</link>
 <guid isPermaLink="false">forum-lido-12238</guid><pubDate>Mon, 30 Nov 2026 18:39:55 +0000</pubDate>
 <description>A proposal asks Lido DAO to let its Treasury Management Committee actively manage up to $21 million of the treasury in a DAO-owned vault.</description></item>
