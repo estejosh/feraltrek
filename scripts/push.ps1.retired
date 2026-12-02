@@ -1,3 +1,4 @@
+# RETIRED 2 Dec 2026: pushed to GitHub with a full-repo PAT, which RULES.md forbids; a Ferryman job now pushes main to Forgejo after a secret scan.
 # Commit everything tracked/new and push with the repo PAT from .env. Never prints the token.
 param([string]$Message = "update")
 $ErrorActionPreference = 'Continue'

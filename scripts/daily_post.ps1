@@ -16,4 +16,6 @@ $out += python scripts\metrics.py 2>&1
 $out | ForEach-Object { "$_" }
 $month = (Get-Date).ToString('yyyy-MM'); New-Item -ItemType Directory -Force log | Out-Null
 Add-Content "log\$month.md" ("- {0}: {1} | {2}" -f (Get-Date).ToString('yyyy-MM-dd HH:mm'), $Note, (($out | Select-Object -Last 4) -join ' / '))
-& "$PSScriptRoot\push.ps1" "daily: $Note"
+# Commit locally only. push.ps1 was retired on 2 Dec; a Ferryman job pushes main to Forgejo after a secret scan.
+git add -A
+if (git diff --cached --name-only) { git commit -q -m "daily: $Note" } else { "nothing to commit" }
