@@ -1,0 +1,15 @@
+{
+  "id": "forum-sky-28569",
+  "space": "sky",
+  "title": "Post-Mortem for Immunefi bug report #90100",
+  "url": "https://forum.sky.money/t/post-mortem-for-immunefi-bug-report-90100/28569",
+  "headline": "A post-mortem on an August 2026 report that Sky portal queries silently capped results at 1,000 rows, which could skew poll tallies; the post says no published result was affected.",
+  "summary": "On August 23, 2026 a report was submitted through the Immunefi bug bounty about the Sky Governance Portal. Queries loading poll ballots were sent as one request without pagination, while the indexer silently caps every response at 1,000 rows and gives no error. A poll with more than 1,000 ballots would have been tallied using only the earliest 1,000, letting someone who cast many early ballots influence the published result. Pagination was already on the team's backlog. The post says no published poll result was affected, as no poll had more than about 42 votes at the time, and no funds were at risk. The whitehat's demonstration was a simulation outside production. The team confirmed the cap with a read-only test: an Arbitrum poll with 1,583 ballots returned exactly 1,000. The same cap also affected vote history weights and delegation history for the largest delegates, in one case stopping at 1,000 of more than 6,000 events. A shared pagination helper now covers all portal queries that could exceed the cap, and poll tallies fail with an error rather than return partial data. Tallies for polls 1600 to 1650 matched published results. The fix was released in early October 2026 and no further work is outstanding.",
+  "risk_flags": [
+    "security post-mortem",
+    "indexer cap affected delegate history data",
+    "fix released early October 2026"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-03"
+}

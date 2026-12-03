@@ -1,25 +1,25 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: optimism</title><link>https://estejosh.github.io/feraltrek/</link>
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: optimism</title><link>https://digest.fu.observer/</link>
 <description>Token unlock calendar and new DAO governance proposals, summarized in plain English. Data only, not advice.</description>
-<lastBuildDate>Wed, 02 Dec 2026 12:55:44 +0000</lastBuildDate>
-<item><title>Upgrade 22: Lagoon, Interop and ZK Proofs (optimism)</title><link>https://estejosh.github.io/feraltrek/p/optimism-upgrade-22-lagoon-interop-and-zk-proofs--11012.html</link>
+<lastBuildDate>Thu, 03 Dec 2026 13:00:09 +0000</lastBuildDate>
+<item><title>Upgrade 22: Lagoon, Interop and ZK Proofs (optimism)</title><link>https://digest.fu.observer/p/optimism-upgrade-22-lagoon-interop-and-zk-proofs--11012.html</link>
 <guid isPermaLink="false">forum-optimism-11012</guid><pubDate>Tue, 01 Dec 2026 19:12:54 +0000</pubDate>
 <description>OP Labs proposes Upgrade 22: contracts v10.0.0, the Lagoon hardfork, OP Mainnet and Unichain interop, ZK dispute games, and per-chain withdrawal delays.</description></item>
-<item><title>Security Council Lead Self-Nomination: alisha.eth (optimism)</title><link>https://estejosh.github.io/feraltrek/p/optimism-security-council-lead-self-nomination-alisha-eth--10995.html</link>
+<item><title>Security Council Lead Self-Nomination: alisha.eth (optimism)</title><link>https://digest.fu.observer/p/optimism-security-council-lead-self-nomination-alisha-eth--10995.html</link>
 <guid isPermaLink="false">forum-optimism-10995</guid><pubDate>Mon, 23 Nov 2026 02:42:25 +0000</pubDate>
 <description>The current Optimism Security Council Lead nominates themselves to continue in the Lead role.</description></item>
-<item><title>Security Council: Lead Election (optimism)</title><link>https://estejosh.github.io/feraltrek/p/optimism-security-council-lead-election--10991.html</link>
+<item><title>Security Council: Lead Election (optimism)</title><link>https://digest.fu.observer/p/optimism-security-council-lead-election--10991.html</link>
 <guid isPermaLink="false">forum-optimism-10991</guid><pubDate>Thu, 19 Nov 2026 13:20:43 +0000</pubDate>
 <description>Optimism opens the election for the Security Council Lead, a 24-month role that now also recruits and nominates the Council&#x27;s key holders. Self-nominations close 25 November.</description></item>
-<item><title>What factors should be considered when selecting Security Council members? (optimism)</title><link>https://estejosh.github.io/feraltrek/p/optimism-what-factors-should-be-considered-when-selecting-security-council-membe--10987.html</link>
+<item><title>What factors should be considered when selecting Security Council members? (optimism)</title><link>https://digest.fu.observer/p/optimism-what-factors-should-be-considered-when-selecting-security-council-membe--10987.html</link>
 <guid isPermaLink="false">forum-optimism-10987</guid><pubDate>Sun, 15 Nov 2026 16:48:57 +0000</pubDate>
 <description>A community member proposes ten criteria for choosing Optimism Security Council members, including independence, disclosure and ongoing monitoring, while a separate proposal to change selection is under discussion.</description></item>
-<item><title>Maintenance Upgrade Proposal: Soneium Mainnet Proposer Rotation and Fee Vault Config Update (optimism)</title><link>https://estejosh.github.io/feraltrek/p/optimism-maintenance-upgrade-proposal-soneium-mainnet-proposer-rotation-and-fee---10978.html</link>
+<item><title>Maintenance Upgrade Proposal: Soneium Mainnet Proposer Rotation and Fee Vault Config Update (optimism)</title><link>https://digest.fu.observer/p/optimism-maintenance-upgrade-proposal-soneium-mainnet-proposer-rotation-and-fee---10978.html</link>
 <guid isPermaLink="false">forum-optimism-10978</guid><pubDate>Mon, 09 Nov 2026 18:37:19 +0000</pubDate>
 <description>A maintenance upgrade proposal would rotate the Soneium dispute game proposer to OP Enterprise and repoint two fee vaults to its cost recipient, as Soneium&#x27;s operator moves from Sony to the Optimism Foundation.</description></item>
-<item><title>Proposal for Sequencer Fee Rebates on OP Mainnet (optimism)</title><link>https://estejosh.github.io/feraltrek/p/optimism-proposal-for-sequencer-fee-rebates-on-op-mainnet--10940.html</link>
+<item><title>Proposal for Sequencer Fee Rebates on OP Mainnet (optimism)</title><link>https://digest.fu.observer/p/optimism-proposal-for-sequencer-fee-rebates-on-op-mainnet--10940.html</link>
 <guid isPermaLink="false">forum-optimism-10940</guid><pubDate>Thu, 29 Oct 2026 14:44:31 +0000</pubDate>
 <description>The Optimism Foundation asks to rebate part of OP Mainnet sequencer fees to select partners, for activity those partners bring, paid in ETH fee revenue rather than OP.</description></item>
-<item><title>Maintenance Upgrade Proposal: OP Mainnet Proposer Rotation (optimism)</title><link>https://estejosh.github.io/feraltrek/p/optimism-maintenance-upgrade-proposal-op-mainnet-proposer-rotation--10939.html</link>
+<item><title>Maintenance Upgrade Proposal: OP Mainnet Proposer Rotation (optimism)</title><link>https://digest.fu.observer/p/optimism-maintenance-upgrade-proposal-op-mainnet-proposer-rotation--10939.html</link>
 <guid isPermaLink="false">forum-optimism-10939</guid><pubDate>Tue, 27 Oct 2026 13:00:09 +0000</pubDate>
 <description>OP Labs proposes rotating the proposer key on OP Mainnet&#x27;s permissioned fallback dispute game to new OP Enterprise infrastructure; it passes unless vetoed during a one-week window.</description></item>
 </channel></rss>

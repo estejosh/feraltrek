@@ -1,0 +1,16 @@
+{
+  "id": "forum-arbitrum-31799",
+  "space": "arbitrum",
+  "title": "OpCo Update November 2026",
+  "url": "https://forum.arbitrum.foundation/t/opco-update-november-2026/31799",
+  "headline": "Arbitrum's operating company reports November progress: a passed USDG initiative, 1,800 ETH moved to treasury managers, and the rewards program for delegates continuing into 2027.",
+  "summary": "The November update from Arbitrum's operating company (OpCo) covers several workstreams. The onchain vote to adopt USDG as a core strategic initiative closed on November 12 and passed; it routes fees from Arbitrum Expansion Program (AEP) chains, net of the Developer Guild's share, to the treasury management committee (ATMC) for conversion into USDG, and adds 100M ARB to the DRIP incentive program. The post reports USDG supply on Arbitrum at $73.9M and deposits in USDG vaults on Morpho rising from about $10M in mid-October to over $130M by November 12, plus several new integrations. A separate vote to transfer 1,800 ETH from the treasury passed and executed, with about 1,714 ETH going to the ATMC and about 86 ETH to the Developer Guild; two allocation proposals from the manager Entropy were approved. The delegate rewards program (RAD) will continue in 2027, but from January 2027 offchain temp-check votes will no longer have a budget or earn rewards. The Watchdog program received two reports in November: one is under investigation and one was deemed invalid. The wind-down of AGV continues under the DAO's July 2 mandate.",
+  "risk_flags": [
+    "status report, not a proposal",
+    "continues delegate rewards program in 2027",
+    "no rewards for offchain temp-check votes from Jan 2027",
+    "two Watchdog reports, one still under investigation"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-03"
+}

@@ -1,154 +1,154 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: aave</title><link>https://estejosh.github.io/feraltrek/</link>
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: aave</title><link>https://digest.fu.observer/</link>
 <description>Token unlock calendar and new DAO governance proposals, summarized in plain English. Data only, not advice.</description>
-<lastBuildDate>Wed, 02 Dec 2026 12:55:44 +0000</lastBuildDate>
-<item><title>Risk Stewards: Supply and Borrow Cap Changes on Aave V3 / 2026.12.02 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-supply-and-borrow-cap-changes-on-aave-v3-2026-12-02--26615.html</link>
+<lastBuildDate>Thu, 03 Dec 2026 13:00:09 +0000</lastBuildDate>
+<item><title>LlamaRisk Mid-Term Update: Epoch 4 (aave)</title><link>https://digest.fu.observer/p/aave-llamarisk-mid-term-update-epoch-4--26630.html</link>
+<guid isPermaLink="false">forum-aave-26630</guid><pubDate>Wed, 02 Dec 2026 23:55:25 +0000</pubDate>
+<description>LlamaRisk reports on the first half of its Epoch 4 term as Aave&#x27;s risk service provider, covering its LlamaGuard risk oracles, 402 Risk Steward updates and incident response.</description></item>
+<item><title>Risk Stewards: Supply and Borrow Cap Changes on Aave V3 / 2026.12.02 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-supply-and-borrow-cap-changes-on-aave-v3-2026-12-02--26615.html</link>
 <guid isPermaLink="false">forum-aave-26615</guid><pubDate>Wed, 02 Dec 2026 12:15:31 +0000</pubDate>
 <description>LlamaRisk recommends four Aave V3 cap changes: raise the WBTC supply cap, and lower the cbBTC borrow cap and the USDe and sUSDe supply caps.</description></item>
-<item><title>AL Development Update | November 2026 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-al-development-update-november-2026--26595.html</link>
+<item><title>AL Development Update | November 2026 (aave)</title><link>https://digest.fu.observer/p/aave-al-development-update-november-2026--26595.html</link>
 <guid isPermaLink="false">forum-aave-26595</guid><pubDate>Tue, 01 Dec 2026 12:25:42 +0000</pubDate>
 <description>Aave Labs&#x27; November 2026 development update reports the V3.8 upgrade, more than $2B in Aave V4 deposits and the Aave App launch.</description></item>
-<item><title>Risk Stewards: Cap and IRM Changes on Aave V3 / 2026.12.01 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-cap-and-irm-changes-on-aave-v3-2026-12-01--26594.html</link>
+<item><title>Risk Stewards: Cap and IRM Changes on Aave V3 / 2026.12.01 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-cap-and-irm-changes-on-aave-v3-2026-12-01--26594.html</link>
 <guid isPermaLink="false">forum-aave-26594</guid><pubDate>Tue, 01 Dec 2026 12:02:47 +0000</pubDate>
 <description>LlamaRisk recommends cap and interest-rate changes on Aave V3 Core, Monad and Horizon for 1 December 2026.</description></item>
-<item><title>Bring protocol position tracking, alerts, and an opt-in lock into Aave App (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-bring-protocol-position-tracking-alerts-and-an-opt-in-lock-into-aave-app--26576.html</link>
+<item><title>Bring protocol position tracking, alerts, and an opt-in lock into Aave App (aave)</title><link>https://digest.fu.observer/p/aave-bring-protocol-position-tracking-alerts-and-an-opt-in-lock-into-aave-app--26576.html</link>
 <guid isPermaLink="false">forum-aave-26576</guid><pubDate>Mon, 30 Nov 2026 13:01:30 +0000</pubDate>
 <description>A community member suggests adding position tracking, health-factor alerts and an opt-in delayed withdrawal lock to the Aave App.</description></item>
-<item><title>[ARFC] Aave Codebase Licence Records Alignment (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-arfc-aave-codebase-licence-records-alignment--26571.html</link>
+<item><title>[ARFC] Aave Codebase Licence Records Alignment (aave)</title><link>https://digest.fu.observer/p/aave-arfc-aave-codebase-licence-records-alignment--26571.html</link>
 <guid isPermaLink="false">forum-aave-26571</guid><pubDate>Mon, 30 Nov 2026 12:28:36 +0000</pubDate>
 <description>An ARFC asks the Aave DAO to confirm how its codebases are licensed and to ratify one authoritative onchain licence record per release for Aave V3.1 to V3.7.</description></item>
-<item><title>syrupUSDG on Aave Arbitrum Assessments (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-syrupusdg-on-aave-arbitrum-assessments--26531.html</link>
+<item><title>syrupUSDG on Aave Arbitrum Assessments (aave)</title><link>https://digest.fu.observer/p/aave-syrupusdg-on-aave-arbitrum-assessments--26531.html</link>
 <guid isPermaLink="false">forum-aave-26531</guid><pubDate>Fri, 27 Nov 2026 20:08:19 +0000</pubDate>
 <description>Low-information proposal</description></item>
-<item><title>Risk Stewards: Cap and IRM Changes on Aave V4 / 2026.11.27 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-cap-and-irm-changes-on-aave-v4-2026-11-27--26530.html</link>
+<item><title>Risk Stewards: Cap and IRM Changes on Aave V4 / 2026.11.27 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-cap-and-irm-changes-on-aave-v4-2026-11-27--26530.html</link>
 <guid isPermaLink="false">forum-aave-26530</guid><pubDate>Fri, 27 Nov 2026 17:12:09 +0000</pubDate>
 <description>LlamaRisk recommends raising many add and draw caps across Aave V4 hubs and spokes, plus small slope1 increases for frxUSD and USDT on the Ethereum Core Hub.</description></item>
-<item><title>Risk Stewards: Cap and IRM Changes on Aave V3 / 2026.11.27 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-cap-and-irm-changes-on-aave-v3-2026-11-27--26529.html</link>
+<item><title>Risk Stewards: Cap and IRM Changes on Aave V3 / 2026.11.27 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-cap-and-irm-changes-on-aave-v3-2026-11-27--26529.html</link>
 <guid isPermaLink="false">forum-aave-26529</guid><pubDate>Fri, 27 Nov 2026 14:35:12 +0000</pubDate>
 <description>LlamaRisk recommends lowering supply or borrow caps for WBTC, LINK and USDe (Mantle) and trimming the USDC optimal usage ratio from 91% to 90% on Aave V3.</description></item>
-<item><title>Syrup USDC (syrupUSDC) on Aave X Layer Assessments (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-syrup-usdc-syrupusdc-on-aave-x-layer-assessments--26521.html</link>
+<item><title>Syrup USDC (syrupUSDC) on Aave X Layer Assessments (aave)</title><link>https://digest.fu.observer/p/aave-syrup-usdc-syrupusdc-on-aave-x-layer-assessments--26521.html</link>
 <guid isPermaLink="false">forum-aave-26521</guid><pubDate>Thu, 26 Nov 2026 21:02:09 +0000</pubDate>
 <description>A single thread collecting risk and technical assessments of syrupUSDC on Aave X Layer.</description></item>
-<item><title>Risk Stewards: IRM Changes on Aave V3 / 2026.11.26 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-irm-changes-on-aave-v3-2026-11-26--26515.html</link>
+<item><title>Risk Stewards: IRM Changes on Aave V3 / 2026.11.26 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-irm-changes-on-aave-v3-2026-11-26--26515.html</link>
 <guid isPermaLink="false">forum-aave-26515</guid><pubDate>Thu, 26 Nov 2026 13:08:34 +0000</pubDate>
 <description>LlamaRisk recommends raising the base borrow-rate slope (Slope 1) by about 10-15 BPS on several stablecoin reserves across Aave V3 instances, plus changes to USDC on Arbitrum and mUSD on Monad.</description></item>
-<item><title>[ARFC] Sentora Externally Curated Hub &amp; Spoke Framework on Aave V4: Tempo OUSD Instance (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-arfc-sentora-externally-curated-hub-spoke-framework-on-aave-v4-tempo-ousd-i--26510.html</link>
+<item><title>[ARFC] Sentora Externally Curated Hub &amp; Spoke Framework on Aave V4: Tempo OUSD Instance (aave)</title><link>https://digest.fu.observer/p/aave-arfc-sentora-externally-curated-hub-spoke-framework-on-aave-v4-tempo-ousd-i--26510.html</link>
 <guid isPermaLink="false">forum-aave-26510</guid><pubDate>Wed, 25 Nov 2026 23:19:54 +0000</pubDate>
 <description>An ARFC proposes a Sentora-curated Aave V4 Hub on the Tempo network where OUSD is the only borrowable asset, with BTC wrappers and PRIME as launch collateral.</description></item>
-<item><title>[ARFC] Sentora Externally Curated Hub &amp; Spoke on Aave V4: Base RLUSD Instance (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-arfc-sentora-externally-curated-hub-spoke-on-aave-v4-base-rlusd-instance--26509.html</link>
+<item><title>[ARFC] Sentora Externally Curated Hub &amp; Spoke on Aave V4: Base RLUSD Instance (aave)</title><link>https://digest.fu.observer/p/aave-arfc-sentora-externally-curated-hub-spoke-on-aave-v4-base-rlusd-instance--26509.html</link>
 <guid isPermaLink="false">forum-aave-26509</guid><pubDate>Wed, 25 Nov 2026 22:59:39 +0000</pubDate>
 <description>An ARFC proposes a second Sentora-curated Aave V4 Hub on Base where RLUSD is the only borrowable asset, with cbBTC and cbXRP as launch collateral.</description></item>
-<item><title>Risk Stewards: Add and Draw Cap Increases on Aave V4 / 2026.11.25 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-add-and-draw-cap-increases-on-aave-v4-2026-11-25--26502.html</link>
+<item><title>Risk Stewards: Add and Draw Cap Increases on Aave V4 / 2026.11.25 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-add-and-draw-cap-increases-on-aave-v4-2026-11-25--26502.html</link>
 <guid isPermaLink="false">forum-aave-26502</guid><pubDate>Wed, 25 Nov 2026 12:56:15 +0000</pubDate>
 <description>LlamaRisk recommends raising supply (add) and borrow (draw) caps on seven Aave V4 reserves, mainly USDC, USDT, WETH and WBTC on the Core Hub.</description></item>
-<item><title>Risk Stewards: Cap and IRM Changes on Aave V3 / 2026.11.25 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-cap-and-irm-changes-on-aave-v3-2026-11-25--26495.html</link>
+<item><title>Risk Stewards: Cap and IRM Changes on Aave V3 / 2026.11.25 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-cap-and-irm-changes-on-aave-v3-2026-11-25--26495.html</link>
 <guid isPermaLink="false">forum-aave-26495</guid><pubDate>Wed, 25 Nov 2026 07:02:52 +0000</pubDate>
 <description>LlamaRisk recommends lower supply and borrow caps on several Aave V3 assets and interest rate model changes for USDC and USDT on V3 Core.</description></item>
-<item><title>[Discussion] Aave × Supersmooth: sharing transaction based revenue with the DAO (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-discussion-aave-supersmooth-sharing-transaction-based-revenue-with-the-dao--26494.html</link>
+<item><title>[Discussion] Aave × Supersmooth: sharing transaction based revenue with the DAO (aave)</title><link>https://digest.fu.observer/p/aave-discussion-aave-supersmooth-sharing-transaction-based-revenue-with-the-dao--26494.html</link>
 <guid isPermaLink="false">forum-aave-26494</guid><pubDate>Wed, 25 Nov 2026 03:07:54 +0000</pubDate>
 <description>Supersmooth.fi asks for feedback on becoming Aave&#x27;s official partner for position management and sharing a portion of its transaction fees with the DAO.</description></item>
-<item><title>OpenUSD (OUSD) on Aave Tempo Assessments (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-openusd-ousd-on-aave-tempo-assessments--26493.html</link>
+<item><title>OpenUSD (OUSD) on Aave Tempo Assessments (aave)</title><link>https://digest.fu.observer/p/aave-openusd-ousd-on-aave-tempo-assessments--26493.html</link>
 <guid isPermaLink="false">forum-aave-26493</guid><pubDate>Tue, 24 Nov 2026 20:25:42 +0000</pubDate>
 <description>Low-information proposal: a thread that collects risk and technical assessments of OpenUSD (OUSD) on Aave Tempo.</description></item>
-<item><title>[Research] Targeted Deleveraging of rsETH and osETH Through Exchange Rate Growth Discounting (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-research-targeted-deleveraging-of-rseth-and-oseth-through-exchange-rate-gro--26490.html</link>
+<item><title>[Research] Targeted Deleveraging of rsETH and osETH Through Exchange Rate Growth Discounting (aave)</title><link>https://digest.fu.observer/p/aave-research-targeted-deleveraging-of-rseth-and-oseth-through-exchange-rate-gro--26490.html</link>
 <guid isPermaLink="false">forum-aave-26490</guid><pubDate>Tue, 24 Nov 2026 13:51:36 +0000</pubDate>
 <description>A research post by TokenLogic suggests setting the CAPO growth cap to 0% on rsETH and osETH as a more targeted alternative to raising the WETH borrow rate.</description></item>
-<item><title>Risk Stewards: Draw Cap Increases on Aave V4 / 2026.11.24 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-draw-cap-increases-on-aave-v4-2026-11-24--26486.html</link>
+<item><title>Risk Stewards: Draw Cap Increases on Aave V4 / 2026.11.24 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-draw-cap-increases-on-aave-v4-2026-11-24--26486.html</link>
 <guid isPermaLink="false">forum-aave-26486</guid><pubDate>Tue, 24 Nov 2026 12:03:48 +0000</pubDate>
 <description>LlamaRisk recommends raising four draw caps on Aave V4 Ethereum Core Hub: WETH on two spokes, USDT and USDC.</description></item>
-<item><title>Risk Stewards: Supply Cap Increases on Aave V3 / 2026.11.24 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-supply-cap-increases-on-aave-v3-2026-11-24--26485.html</link>
+<item><title>Risk Stewards: Supply Cap Increases on Aave V3 / 2026.11.24 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-supply-cap-increases-on-aave-v3-2026-11-24--26485.html</link>
 <guid isPermaLink="false">forum-aave-26485</guid><pubDate>Tue, 24 Nov 2026 11:55:28 +0000</pubDate>
 <description>LlamaRisk recommends raising the JAAA supply cap on Aave V3 Horizon from 60M to 80M.</description></item>
-<item><title>[ARFC] Collateral Factor Update for Coinbase Tokenized Equities on Base (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-arfc-collateral-factor-update-for-coinbase-tokenized-equities-on-base--26482.html</link>
+<item><title>[ARFC] Collateral Factor Update for Coinbase Tokenized Equities on Base (aave)</title><link>https://digest.fu.observer/p/aave-arfc-collateral-factor-update-for-coinbase-tokenized-equities-on-base--26482.html</link>
 <guid isPermaLink="false">forum-aave-26482</guid><pubDate>Mon, 23 Nov 2026 15:00:21 +0000</pubDate>
 <description>An ARFC proposes lowering collateral factors for six of eight Coinbase tokenized equities on the Aave V4 Equities Hub on Base, citing higher stock volatility.</description></item>
-<item><title>Risk Stewards: Add Cap Increases on Aave V4 / 2026.11.23 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-add-cap-increases-on-aave-v4-2026-11-23--26481.html</link>
+<item><title>Risk Stewards: Add Cap Increases on Aave V4 / 2026.11.23 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-add-cap-increases-on-aave-v4-2026-11-23--26481.html</link>
 <guid isPermaLink="false">forum-aave-26481</guid><pubDate>Mon, 23 Nov 2026 14:47:16 +0000</pubDate>
 <description>LlamaRisk recommends raising two Aave V4 add caps: cbBTC from 500 to 1,000 and cirBTC from 1,600 to 2,000.</description></item>
-<item><title>[Discussion] Onboard cBTC (tacBTC) to Aave V3 Core and Aave V4 Core (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-discussion-onboard-cbtc-tacbtc-to-aave-v3-core-and-aave-v4-core--26480.html</link>
+<item><title>[Discussion] Onboard cBTC (tacBTC) to Aave V3 Core and Aave V4 Core (aave)</title><link>https://digest.fu.observer/p/aave-discussion-onboard-cbtc-tacbtc-to-aave-v3-core-and-aave-v4-core--26480.html</link>
 <guid isPermaLink="false">forum-aave-26480</guid><pubDate>Mon, 23 Nov 2026 14:33:22 +0000</pubDate>
 <description>A forum post asks whether Aave should onboard tacBTC, the ERC-20 form of the cBTC token, to the V3 Core instance, the V4 Core Hub, or both.</description></item>
-<item><title>Risk Stewards: Supply Cap Changes on Aave V3 / 2026.11.23 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-supply-cap-changes-on-aave-v3-2026-11-23--26479.html</link>
+<item><title>Risk Stewards: Supply Cap Changes on Aave V3 / 2026.11.23 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-supply-cap-changes-on-aave-v3-2026-11-23--26479.html</link>
 <guid isPermaLink="false">forum-aave-26479</guid><pubDate>Mon, 23 Nov 2026 14:25:48 +0000</pubDate>
 <description>LlamaRisk recommends raising the USDe supply cap on Aave V3 Core to 1.2B, cutting the sUSDe cap to 230M, and raising a cap on Aave V3 Arbitrum to 100M.</description></item>
-<item><title>Risk Stewards: Borrow Cap Increases on Aave V3 / 2026.11.21 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-borrow-cap-increases-on-aave-v3-2026-11-21--26470.html</link>
+<item><title>Risk Stewards: Borrow Cap Increases on Aave V3 / 2026.11.21 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-borrow-cap-increases-on-aave-v3-2026-11-21--26470.html</link>
 <guid isPermaLink="false">forum-aave-26470</guid><pubDate>Sat, 21 Nov 2026 10:26:35 +0000</pubDate>
 <description>A risk-service forum post recommends raising borrow caps for WETH, cbBTC and WBTC on Aave V3 Core.</description></item>
-<item><title>[ARFC] - Enable LiquidityBufferController Sweeps via Circle Gateway on Aave V4 Ethereum Core Hub (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-arfc-enable-liquiditybuffercontroller-sweeps-via-circle-gateway-on-aave-v4---26469.html</link>
+<item><title>[ARFC] - Enable LiquidityBufferController Sweeps via Circle Gateway on Aave V4 Ethereum Core Hub (aave)</title><link>https://digest.fu.observer/p/aave-arfc-enable-liquiditybuffercontroller-sweeps-via-circle-gateway-on-aave-v4---26469.html</link>
 <guid isPermaLink="false">forum-aave-26469</guid><pubDate>Fri, 20 Nov 2026 22:32:21 +0000</pubDate>
 <description>A proposal would let Aave V4 move idle USDC from the Ethereum Core Hub into Circle Gateway to earn yield.</description></item>
-<item><title>Coinbase Wrapped BTC (cbBTC) on Aave Tempo Assessments (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-coinbase-wrapped-btc-cbbtc-on-aave-tempo-assessments--26468.html</link>
+<item><title>Coinbase Wrapped BTC (cbBTC) on Aave Tempo Assessments (aave)</title><link>https://digest.fu.observer/p/aave-coinbase-wrapped-btc-cbbtc-on-aave-tempo-assessments--26468.html</link>
 <guid isPermaLink="false">forum-aave-26468</guid><pubDate>Fri, 20 Nov 2026 20:59:30 +0000</pubDate>
 <description>Low-information post: a thread collecting risk assessments for cbBTC on Aave Tempo.</description></item>
-<item><title>[Direct-To-AIP] Umbrella Reward Renewal and Parameter Update on Aave V3 Core (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-direct-to-aip-umbrella-reward-renewal-and-parameter-update-on-aave-v3-core--26462.html</link>
+<item><title>[Direct-To-AIP] Umbrella Reward Renewal and Parameter Update on Aave V3 Core (aave)</title><link>https://digest.fu.observer/p/aave-direct-to-aip-umbrella-reward-renewal-and-parameter-update-on-aave-v3-core--26462.html</link>
 <guid isPermaLink="false">forum-aave-26462</guid><pubDate>Fri, 20 Nov 2026 18:01:08 +0000</pubDate>
 <description>A direct-to-AIP proposal would extend Aave V3 Umbrella rewards to April 2, 2027 and raise stablecoin target liquidity.</description></item>
-<item><title>Risk Stewards: Cap Changes on Aave V4 / 2026.11.20 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-cap-changes-on-aave-v4-2026-11-20--26458.html</link>
+<item><title>Risk Stewards: Cap Changes on Aave V4 / 2026.11.20 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-cap-changes-on-aave-v4-2026-11-20--26458.html</link>
 <guid isPermaLink="false">forum-aave-26458</guid><pubDate>Fri, 20 Nov 2026 14:01:31 +0000</pubDate>
 <description>A risk-service forum post recommends raising several supply and borrow caps on Aave V4 and lowering the LBTC cap.</description></item>
-<item><title>Risk Stewards: Supply and Borrow Cap and IRM Changes on Aave V3 / 2026.11.20 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-supply-and-borrow-cap-and-irm-changes-on-aave-v3-2026-11-20--26457.html</link>
+<item><title>Risk Stewards: Supply and Borrow Cap and IRM Changes on Aave V3 / 2026.11.20 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-supply-and-borrow-cap-and-irm-changes-on-aave-v3-2026-11-20--26457.html</link>
 <guid isPermaLink="false">forum-aave-26457</guid><pubDate>Fri, 20 Nov 2026 11:08:13 +0000</pubDate>
 <description>LlamaRisk recommends raising Aave V3 Core caps (USDC borrow to 4B, USDe, sUSDe, WBTC), cutting many caps across other instances, and setting rsETH-family supply caps to 1.</description></item>
-<item><title>Aave V3.8 for integrators: what the reentrancy guard covers and what it leaves open (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-aave-v3-8-for-integrators-what-the-reentrancy-guard-covers-and-what-it-leav--26456.html</link>
+<item><title>Aave V3.8 for integrators: what the reentrancy guard covers and what it leaves open (aave)</title><link>https://digest.fu.observer/p/aave-aave-v3-8-for-integrators-what-the-reentrancy-guard-covers-and-what-it-leav--26456.html</link>
 <guid isPermaLink="false">forum-aave-26456</guid><pubDate>Fri, 20 Nov 2026 10:57:45 +0000</pubDate>
 <description>A technical forum post reviews Aave V3.8&#x27;s new reentrancy lock: most Pool actions are now guarded, but flash loan callbacks stay open, as in V3.7.</description></item>
-<item><title>Risk Stewards: Supply and Borrow Cap and IRM Changes on Aave V3 / 2026.11.19 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-supply-and-borrow-cap-and-irm-changes-on-aave-v3-2026-11-19--26447.html</link>
+<item><title>Risk Stewards: Supply and Borrow Cap and IRM Changes on Aave V3 / 2026.11.19 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-supply-and-borrow-cap-and-irm-changes-on-aave-v3-2026-11-19--26447.html</link>
 <guid isPermaLink="false">forum-aave-26447</guid><pubDate>Thu, 19 Nov 2026 15:28:05 +0000</pubDate>
 <description>LlamaRisk recommends raising several Aave V3 Core supply caps (USDC to 5B, WETH, wstETH, cbBTC, weETH) and cutting caps on Plasma, Mantle, Monad, Optimism, Polygon and Gnosis.</description></item>
-<item><title>[ARFC] Expand Coinbase Tokenized Equities on Base (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-arfc-expand-coinbase-tokenized-equities-on-base--26441.html</link>
+<item><title>[ARFC] Expand Coinbase Tokenized Equities on Base (aave)</title><link>https://digest.fu.observer/p/aave-arfc-expand-coinbase-tokenized-equities-on-base--26441.html</link>
 <guid isPermaLink="false">forum-aave-26441</guid><pubDate>Wed, 18 Nov 2026 20:58:51 +0000</pubDate>
 <description>An ARFC proposes adding six Coinbase tokenized equities (Netflix, Oracle, Palantir, AMD, ServiceNow, Strategy) as collateral-only reserves on the Aave V4 Equities Hub on Base.</description></item>
-<item><title>Risk Stewards: Cap and IRM Changes on Aave V4 / 2026.11.18 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-cap-and-irm-changes-on-aave-v4-2026-11-18--26440.html</link>
+<item><title>Risk Stewards: Cap and IRM Changes on Aave V4 / 2026.11.18 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-cap-and-irm-changes-on-aave-v4-2026-11-18--26440.html</link>
 <guid isPermaLink="false">forum-aave-26440</guid><pubDate>Wed, 18 Nov 2026 20:57:45 +0000</pubDate>
 <description>LlamaRisk recommends small Slope 1 rate increases on five Aave V4 stablecoin hub reserves and higher add caps for the NVDAc and METAc tokenized equities on the Base Equities Hub.</description></item>
-<item><title>Risk Stewards: Cap and IRM Changes on Aave V3 / 2026.11.18 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-cap-and-irm-changes-on-aave-v3-2026-11-18--26439.html</link>
+<item><title>Risk Stewards: Cap and IRM Changes on Aave V3 / 2026.11.18 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-cap-and-irm-changes-on-aave-v3-2026-11-18--26439.html</link>
 <guid isPermaLink="false">forum-aave-26439</guid><pubDate>Wed, 18 Nov 2026 20:55:32 +0000</pubDate>
 <description>LlamaRisk recommends Aave V3 cap changes (WBTC supply cap up, USDT borrow cap up, USDC borrow cap down, two Horizon caps down) and a set of stablecoin interest-rate tweaks across several instances.</description></item>
-<item><title>[Direct-to-AIP] Asset Listing - USDC Plasma (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-direct-to-aip-asset-listing-usdc-plasma--26438.html</link>
+<item><title>[Direct-to-AIP] Asset Listing - USDC Plasma (aave)</title><link>https://digest.fu.observer/p/aave-direct-to-aip-asset-listing-usdc-plasma--26438.html</link>
 <guid isPermaLink="false">forum-aave-26438</guid><pubDate>Wed, 18 Nov 2026 16:18:15 +0000</pubDate>
 <description>TokenLogic proposes listing Circle&#x27;s native USDC on the Aave V3 Plasma instance, configured in line with USDT0, and adding it as a borrowable asset to eight eMode categories.</description></item>
-<item><title>Risk Stewards: Supply and Borrow Cap Changes on Aave V3 / 2026.11.17 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-supply-and-borrow-cap-changes-on-aave-v3-2026-11-17--26415.html</link>
+<item><title>Risk Stewards: Supply and Borrow Cap Changes on Aave V3 / 2026.11.17 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-supply-and-borrow-cap-changes-on-aave-v3-2026-11-17--26415.html</link>
 <guid isPermaLink="false">forum-aave-26415</guid><pubDate>Tue, 17 Nov 2026 19:04:56 +0000</pubDate>
 <description>LlamaRisk recommends changing supply and borrow caps on Aave V3 Mantle, Monad, BNB and Core, mostly reductions, with increases for mUSD on Monad and BTCB on BNB.</description></item>
-<item><title>[Risk Stewards] November 2026 - Stablecoin Interest Rate Adjustments (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-november-2026-stablecoin-interest-rate-adjustments--26414.html</link>
+<item><title>[Risk Stewards] November 2026 - Stablecoin Interest Rate Adjustments (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-november-2026-stablecoin-interest-rate-adjustments--26414.html</link>
 <guid isPermaLink="false">forum-aave-26414</guid><pubDate>Tue, 17 Nov 2026 15:56:48 +0000</pubDate>
 <description>TokenLogic proposes interest-rate changes on 17 stablecoin reserves across Aave V3 and V4: higher Slope 1 on 16, lower on Base EURC, and Base USDC UOptimal from 90% to 92%.</description></item>
-<item><title>Risk Stewards: Supply and Borrow Cap Increases on Aave V3 / 2026.11.15 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-supply-and-borrow-cap-increases-on-aave-v3-2026-11-15--26376.html</link>
+<item><title>Risk Stewards: Supply and Borrow Cap Increases on Aave V3 / 2026.11.15 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-supply-and-borrow-cap-increases-on-aave-v3-2026-11-15--26376.html</link>
 <guid isPermaLink="false">forum-aave-26376</guid><pubDate>Sun, 15 Nov 2026 15:37:21 +0000</pubDate>
 <description>LlamaRisk recommends raising supply or borrow caps on four Aave V3 reserves (wstETH, mUSD, AAVE, EURe) across Core, Monad, Arbitrum and Gnosis, to be applied through the Risk Steward process.</description></item>
-<item><title>Aave Labs 180 Day Report (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-aave-labs-180-day-report--26342.html</link>
+<item><title>Aave Labs 180 Day Report (aave)</title><link>https://digest.fu.observer/p/aave-aave-labs-180-day-report--26342.html</link>
 <guid isPermaLink="false">forum-aave-26342</guid><pubDate>Fri, 13 Nov 2026 23:00:44 +0000</pubDate>
 <description>Aave Labs reports on its first 180 days as DAO service provider: about 97 team members, 6,096 tracked issues closed, 36 projects, and Aave V4 deposits growing to over 1.3 billion USD.</description></item>
-<item><title>Risk Stewards: Supply and Borrow Cap Changes on Aave V3 / 2026.11.13 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-supply-and-borrow-cap-changes-on-aave-v3-2026-11-13--26317.html</link>
+<item><title>Risk Stewards: Supply and Borrow Cap Changes on Aave V3 / 2026.11.13 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-supply-and-borrow-cap-changes-on-aave-v3-2026-11-13--26317.html</link>
 <guid isPermaLink="false">forum-aave-26317</guid><pubDate>Fri, 13 Nov 2026 15:42:33 +0000</pubDate>
 <description>LlamaRisk recommends one cap increase (cbBTC) and several cuts on Aave V3 Core and Mantle, including USDT0 supply cap 312.5M to 150M.</description></item>
-<item><title>Risk Stewards: Cap Increases on Aave V4 / 2026.11.13 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-cap-increases-on-aave-v4-2026-11-13--26316.html</link>
+<item><title>Risk Stewards: Cap Increases on Aave V4 / 2026.11.13 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-cap-increases-on-aave-v4-2026-11-13--26316.html</link>
 <guid isPermaLink="false">forum-aave-26316</guid><pubDate>Fri, 13 Nov 2026 15:41:06 +0000</pubDate>
 <description>LlamaRisk recommends raising eight supply and borrow caps on Aave V4 (Ethereum and Avalanche), including USDC add cap 75M to 85M and USDt add cap 110M to 150M.</description></item>
-<item><title>Aave Labs. Request for Bounty Payout - November 2026 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-aave-labs-request-for-bounty-payout-november-2026--26313.html</link>
+<item><title>Aave Labs. Request for Bounty Payout - November 2026 (aave)</title><link>https://digest.fu.observer/p/aave-aave-labs-request-for-bounty-payout-november-2026--26313.html</link>
 <guid isPermaLink="false">forum-aave-26313</guid><pubDate>Fri, 13 Nov 2026 15:16:18 +0000</pubDate>
 <description>Aave Labs asks for release of a 1,000 USD bounty for one valid bug bounty submission, plus a 100 USD Immunefi fee, 1,100 USD in total.</description></item>
-<item><title>[Direct-to-AIP] November 2026 - Funding Update (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-direct-to-aip-november-2026-funding-update--26312.html</link>
+<item><title>[Direct-to-AIP] November 2026 - Funding Update (aave)</title><link>https://digest.fu.observer/p/aave-direct-to-aip-november-2026-funding-update--26312.html</link>
 <guid isPermaLink="false">forum-aave-26312</guid><pubDate>Fri, 13 Nov 2026 14:05:46 +0000</pubDate>
 <description>TokenLogic posts the November funding update: acquire GHO to extend runway, consolidate cross-network assets onto Ethereum, deposit idle ETH, and fund a bug bounty and incentives.</description></item>
-<item><title>[Direct-to-AIP] Ethena E-Mode Consolidation on Aave V3 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-direct-to-aip-ethena-e-mode-consolidation-on-aave-v3--26304.html</link>
+<item><title>[Direct-to-AIP] Ethena E-Mode Consolidation on Aave V3 (aave)</title><link>https://digest.fu.observer/p/aave-direct-to-aip-ethena-e-mode-consolidation-on-aave-v3--26304.html</link>
 <guid isPermaLink="false">forum-aave-26304</guid><pubDate>Fri, 13 Nov 2026 12:19:38 +0000</pubDate>
 <description>TokenLogic proposes common reference e-modes for Ethena collateral (USDe, sUSDe) on five Aave V3 markets and retiring legacy e-modes whose Pendle tokens have matured.</description></item>
-<item><title>Technical Maintenance Proposals (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-technical-maintenance-proposals--26300.html</link>
+<item><title>Technical Maintenance Proposals (aave)</title><link>https://digest.fu.observer/p/aave-technical-maintenance-proposals--26300.html</link>
 <guid isPermaLink="false">forum-aave-26300</guid><pubDate>Fri, 13 Nov 2026 10:58:38 +0000</pubDate>
 <description>Aave Labs opens a single thread for technical maintenance updates across Aave deployments from November 2026, such as oracle feed updates and permission cleanups.</description></item>
-<item><title>Should Equities Hub carry a custodian-level exposure limit? Every reserve on it is custodied at Alpaca (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-should-equities-hub-carry-a-custodian-level-exposure-limit-every-reserve-on--26267.html</link>
+<item><title>Should Equities Hub carry a custodian-level exposure limit? Every reserve on it is custodied at Alpaca (aave)</title><link>https://digest.fu.observer/p/aave-should-equities-hub-carry-a-custodian-level-exposure-limit-every-reserve-on--26267.html</link>
 <guid isPermaLink="false">forum-aave-26267</guid><pubDate>Thu, 12 Nov 2026 16:45:47 +0000</pubDate>
 <description>A forum post asks whether the Aave V4 Base Equities hub should have a combined exposure limit per custodian, since all eight of its reserves are custodied at one broker-dealer.</description></item>
-<item><title>[Direct-to-AIP] Reserve Factor Updates Across Aave V3 and V2 Markets (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-direct-to-aip-reserve-factor-updates-across-aave-v3-and-v2-markets--26249.html</link>
+<item><title>[Direct-to-AIP] Reserve Factor Updates Across Aave V3 and V2 Markets (aave)</title><link>https://digest.fu.observer/p/aave-direct-to-aip-reserve-factor-updates-across-aave-v3-and-v2-markets--26249.html</link>
 <guid isPermaLink="false">forum-aave-26249</guid><pubDate>Thu, 12 Nov 2026 05:48:15 +0000</pubDate>
 <description>TokenLogic proposes raising Reserve Factors on 54 reserves across 12 Aave V3 instances and Aave V2 Ethereum, which the post says adds about $3.5M a year of DAO revenue and lifts the blended factor from 12.0% to 12.7%.</description></item>
-<item><title>Risk Stewards: Borrow Cap Increases on Aave V3 / 2026.11.12 (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-risk-stewards-borrow-cap-increases-on-aave-v3-2026-11-12--26233.html</link>
+<item><title>Risk Stewards: Borrow Cap Increases on Aave V3 / 2026.11.12 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-borrow-cap-increases-on-aave-v3-2026-11-12--26233.html</link>
 <guid isPermaLink="false">forum-aave-26233</guid><pubDate>Wed, 11 Nov 2026 21:50:04 +0000</pubDate>
 <description>LlamaRisk recommends raising the USDC borrow cap on Aave V3 Core from 2.75B to 2.95B, after the reserve reached 99.0% of its current cap.</description></item>
-<item><title>[ARFC] Dynamic Caps Oracle: Rate Limiter (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-arfc-dynamic-caps-oracle-rate-limiter--26219.html</link>
+<item><title>[ARFC] Dynamic Caps Oracle: Rate Limiter (aave)</title><link>https://digest.fu.observer/p/aave-arfc-dynamic-caps-oracle-rate-limiter--26219.html</link>
 <guid isPermaLink="false">forum-aave-26219</guid><pubDate>Wed, 11 Nov 2026 17:00:38 +0000</pubDate>
 <description>LlamaRisk proposes LlamaGuard Caps, a borrow rate limiter for Aave V3 that gives each reserve limited borrowing room which refills automatically, so large draws have to wait and the Protocol Guardian has time to react.</description></item>
-<item><title>[ARFC] Repositioning Aave V3 Core Around Established &amp; Liquid Collateral (aave)</title><link>https://estejosh.github.io/feraltrek/p/aave-arfc-repositioning-aave-v3-core-around-established-liquid-collateral--26191.html</link>
-<guid isPermaLink="false">forum-aave-26191</guid><pubDate>Tue, 10 Nov 2026 19:33:53 +0000</pubDate>
-<description>LlamaRisk proposes to freeze rsETH, osETH, LBTC, tBTC, rETH and some smaller reserves on Aave V3 Core, which together held $1.33B of collateral backing $1.03B of debt as of 9 November 2026.</description></item>
 </channel></rss>

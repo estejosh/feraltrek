@@ -1,0 +1,16 @@
+{
+  "id": "forum-compound-8316",
+  "space": "compound",
+  "title": "Compound x Immunefi Year 3 Renewal",
+  "url": "https://www.comp.xyz/t/compound-x-immunefi-year-3-renewal/8316",
+  "headline": "Immunefi proposes renewing Compound's bug bounty and triage program for one year at a fixed $60,375 fee, with Compound V4 added to scope once deployed.",
+  "summary": "Immunefi proposes a one-year renewal of Compound's bug bounty program for Nov 25, 2026 to Nov 24, 2027. The fee is a fixed $60,375 paid in USDC on Ethereum mainnet, streamed over the term and funded from TMC-administered funds after Snapshot ratification. The program includes 24/7 managed triage, emergency Safe Harbor response and a bounty specialist; researcher identity verification (list price $3,000) and the platform fee for one V4 audit competition (list price $15,000) are included at no cost. The competition's reward pool, from $100,000, would need a separate proposal, and bounty payouts are paid separately in COMP. The post says the Year 2 term ended Nov 24 and the program has stayed live; Year 3 is backdated to Nov 25 with no extra payment. Over two years Compound paid $115,000 in platform fees and about $8,000 in bounties; 70 researchers submitted 107 reports and 17 reached Compound's team. Over the last 12 months there were 38 reports. A Snapshot vote is intended the week of December 7, 2026, with a community call on December 9.",
+  "risk_flags": [
+    "fee of $60,375 in USDC",
+    "backdated to Nov 25, 2026",
+    "separate proposal needed for V4 audit competition reward pool",
+    "submitted by the vendor itself"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-03"
+}

@@ -189,6 +189,7 @@ def unlock_block():
 front = f"""<h1>Token unlocks and DAO governance</h1>
 <div class="meta">What DAOs are proposing and discussing, in plain English. Updated daily.
 &middot; <a href="unlocks/">Token unlocks, next 30 days</a>
+&middot; <a href="unlocks/largest/">Largest unlocks by share of supply</a>
 &middot; <a href="rss.xml">RSS (all)</a> &middot; by DAO: {feeds}</div>
 {unlock_block()}
 {soon_html}

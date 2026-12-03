@@ -1,0 +1,15 @@
+{
+  "id": "forum-sky-28568",
+  "space": "sky",
+  "title": "Post-Mortem for Immunefi bug report #85721",
+  "url": "https://forum.sky.money/t/post-mortem-for-immunefi-bug-report-85721/28568",
+  "headline": "A post-mortem on a July 2026 report that the Sky Governance Portal could miscount a voter's SKY weight in polls; the team says no past poll outcome was affected and no funds were at risk.",
+  "summary": "On July 21, 2026 a report came in through the Immunefi bug bounty about the Sky Governance Portal. The portal chose a voter's SKY weight at the end of a poll by the latest Chief balance change ordered only by block timestamp. Because a Lock and a Free in one transaction share a timestamp, the choice was undefined and could return an intermediate balance. The report described locking, voting and freeing in one transaction so the same SKY could count for several voters, potentially changing an active poll. Binding executive votes are counted onchain by Chief and were not affected, and no funds were at risk. The team confirmed the ordering problem against the production indexer, though the proof of concept did not show the attack end to end. A review found 344 groups of same-timestamp changes across 19 delegates; only 3 aligned with a poll window, for one delegate, at no more than 0.024% of that delegate's weight on uncontested polls. No prior poll outcome was affected and there is no sign the attack was carried out. Two later reports of the same cause were closed as duplicates. Lookups now order by timestamp, block number and log index, deployed mid-September 2026. A regression test and indexer-side default ordering are planned.",
+  "risk_flags": [
+    "security post-mortem",
+    "no past poll outcome affected per the post",
+    "fix deployed mid-September 2026"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-03"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "forum-safe-7230",
+  "space": "safe",
+  "title": "Safenet Aegis Rewards Distribution - Period 3",
+  "url": "https://forum.safe.global/t/safenet-aegis-rewards-distribution-period-3/7230",
+  "headline": "Safenet Aegis rewards for period 3 (Nov 10 to Nov 24, 2026) were distributed on December 2, 2026 through the permissionless approval process under SEP-56.",
+  "summary": "This is a routine notice that Safenet Aegis rewards for period 3, covering November 10 to November 24, 2026 (UTC), were distributed on December 2, 2026. The distribution followed the permissionless Reality.eth approval process defined in SEP-56, and the methodology is described in the Safenet rewards documentation. The post links the distribution package and Merkle proofs, the Reality.eth question, the execution transaction and the distributor contract. Eligible recipients can claim directly from the distributor contract or through third-party interfaces listed in the post. After each biweekly rewards period ends, anyone can start the permissionless distribution process as set out in SEP-56. The post asks for no vote or decision and involves no new spending proposal; it is an administrative record of a completed distribution. The amount distributed is not stated in the post text.",
+  "risk_flags": [
+    "routine distribution notice",
+    "no vote requested",
+    "amount not stated in post"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-03"
+}

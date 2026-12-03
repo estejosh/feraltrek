@@ -1,0 +1,16 @@
+{
+  "id": "forum-sky-28563",
+  "space": "sky",
+  "title": "SAEP-27: Update SubProxy Management to fund stSPK staking rewards from SPK buybacks",
+  "url": "https://forum.sky.money/t/saep-27-update-subproxy-management-to-fund-stspk-staking-rewards-from-spk-buybacks/28563",
+  "headline": "A Spark proposal would split SPK bought back each month 30% burned and 70% paid as staking rewards to stSPK holders, and would burn 203.8M SPK already bought back.",
+  "summary": "Submitted by Phoenix Labs as a nested contributor, SAEP-27 proposes amendments to the Spark Artifact's SubProxy Management section. It defines a Buyback Recipient (the Spark Operations Multisig, a 3-of-5 Safe that already acts as Buyback Executor) and requires SPK bought back to be sent there after each purchase instead of to the Spark SubProxy after the TWAP period. A new SPK Disposition Policy would split each month's purchased SPK 30% burned and 70% distributed as stSPK staking rewards through Merkl, with a 300-day claim period after which unclaimed rewards fund later distributions. Spark would also burn, once, the 203,814,464.43 SPK already bought back and held in the SubProxy. The Staking document of the Agent Token Primitive would be updated to point to the new policy, and the multisig would be defined as controlled by the Spark Foundation. The post states it does not change buyback rates, the Enhanced Buyback Threshold, the 90-day TWAP, vesting, or any onchain contract or permission. It cites earlier SAEP-06, -09 and -23, and notes SPK total supply of 10 billion with 1 SPK burned so far and 644.5M stSPK outstanding. Merkl charges a 3% fee on each campaign.",
+  "risk_flags": [
+    "amends Spark Artifact governance text",
+    "one-time burn of 203.8M SPK",
+    "70% of monthly buybacks to staking rewards",
+    "staking vault has a slasher configured"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-03"
+}

@@ -1,154 +1,154 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: sky</title><link>https://estejosh.github.io/feraltrek/</link>
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: sky</title><link>https://digest.fu.observer/</link>
 <description>Token unlock calendar and new DAO governance proposals, summarized in plain English. Data only, not advice.</description>
-<lastBuildDate>Wed, 02 Dec 2026 12:55:44 +0000</lastBuildDate>
-<item><title>Risk Month in Review: November 2026 (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-risk-month-in-review-november-2026--28557.html</link>
+<lastBuildDate>Thu, 03 Dec 2026 13:00:09 +0000</lastBuildDate>
+<item><title>Post-Mortem for Immunefi bug report #91504 (sky)</title><link>https://digest.fu.observer/p/sky-post-mortem-for-immunefi-bug-report-91504--28570.html</link>
+<guid isPermaLink="false">forum-sky-28570</guid><pubDate>Thu, 03 Dec 2026 03:41:33 +0000</pubDate>
+<description>A post-mortem on a September 2026 report that Sky&#x27;s indexer could attribute staking balances to the zero address, overstating one delegate&#x27;s total by about 31.8 million SKY; fixed in late September.</description></item>
+<item><title>Post-Mortem for Immunefi bug report #90100 (sky)</title><link>https://digest.fu.observer/p/sky-post-mortem-for-immunefi-bug-report-90100--28569.html</link>
+<guid isPermaLink="false">forum-sky-28569</guid><pubDate>Thu, 03 Dec 2026 03:40:03 +0000</pubDate>
+<description>A post-mortem on an August 2026 report that Sky portal queries silently capped results at 1,000 rows, which could skew poll tallies; the post says no published result was affected.</description></item>
+<item><title>Post-Mortem for Immunefi bug report #85721 (sky)</title><link>https://digest.fu.observer/p/sky-post-mortem-for-immunefi-bug-report-85721--28568.html</link>
+<guid isPermaLink="false">forum-sky-28568</guid><pubDate>Thu, 03 Dec 2026 03:38:14 +0000</pubDate>
+<description>A post-mortem on a July 2026 report that the Sky Governance Portal could miscount a voter&#x27;s SKY weight in polls; the team says no past poll outcome was affected and no funds were at risk.</description></item>
+<item><title>GROVE Purchase Plan: Monthly Reports (sky)</title><link>https://digest.fu.observer/p/sky-grove-purchase-plan-monthly-reports--28567.html</link>
+<guid isPermaLink="false">forum-sky-28567</guid><pubDate>Wed, 02 Dec 2026 18:22:19 +0000</pubDate>
+<description>A thread where Grove will post monthly reports on its GROVE Purchase Plan, a two-tranche buying plan approved by GROVE holders on November 12, 2026.</description></item>
+<item><title>[December 17, 2026] - Proposed Changes to Grove for Upcoming Spell (sky)</title><link>https://digest.fu.observer/p/sky-december-17-2026-proposed-changes-to-grove-for-upcoming-spell--28566.html</link>
+<guid isPermaLink="false">forum-sky-28566</guid><pubDate>Wed, 02 Dec 2026 18:02:15 +0000</pubDate>
+<description>The December 17 Grove spell would send 800,000 USDS to the Grove Foundation as its December grant and lower the daily swap rate limit on a Uniswap v3 AUSD/USDC pool from 100M to 10M.</description></item>
+<item><title>SAEP-27: Update SubProxy Management to fund stSPK staking rewards from SPK buybacks (sky)</title><link>https://digest.fu.observer/p/sky-saep-27-update-subproxy-management-to-fund-stspk-staking-rewards-from-spk-bu--28563.html</link>
+<guid isPermaLink="false">forum-sky-28563</guid><pubDate>Wed, 02 Dec 2026 13:52:37 +0000</pubDate>
+<description>A Spark proposal would split SPK bought back each month 30% burned and 70% paid as staking rewards to stSPK holders, and would burn 203.8M SPK already bought back.</description></item>
+<item><title>Risk Month in Review: November 2026 (sky)</title><link>https://digest.fu.observer/p/sky-risk-month-in-review-november-2026--28557.html</link>
 <guid isPermaLink="false">forum-sky-28557</guid><pubDate>Tue, 01 Dec 2026 19:33:26 +0000</pubDate>
 <description>BA Labs&#x27; November review covers stUSDS keeper and rate changes, including borrowing being closed to new debt on December 1.</description></item>
-<item><title>Bootstrapping Governance Poll - December 1, 2026 - Temporary Use of Genesis Capital by Grove (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-bootstrapping-governance-poll-december-1-2026-temporary-use-of-genesis-capit--28555.html</link>
+<item><title>Bootstrapping Governance Poll - December 1, 2026 - Temporary Use of Genesis Capital by Grove (sky)</title><link>https://digest.fu.observer/p/sky-bootstrapping-governance-poll-december-1-2026-temporary-use-of-genesis-capit--28555.html</link>
 <guid isPermaLink="false">forum-sky-28555</guid><pubDate>Tue, 01 Dec 2026 17:32:53 +0000</pubDate>
 <description>Sky Core announces an out-of-schedule Bootstrapping Governance Poll on Atlas edits letting Grove temporarily use part of its Genesis Capital for a strategic SKY investment.</description></item>
-<item><title>Grove Artifact Edit Proposal: Strategic Investment in SKY Tokens (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-grove-artifact-edit-proposal-strategic-investment-in-sky-tokens--28552.html</link>
+<item><title>Grove Artifact Edit Proposal: Strategic Investment in SKY Tokens (sky)</title><link>https://digest.fu.observer/p/sky-grove-artifact-edit-proposal-strategic-investment-in-sky-tokens--28552.html</link>
 <guid isPermaLink="false">forum-sky-28552</guid><pubDate>Tue, 01 Dec 2026 16:54:31 +0000</pubDate>
 <description>Grove proposes adding a Strategic Investments section to its Artifact and recording a forward purchase of SKY tokens, funded with 5.25M USD, as its first one.</description></item>
-<item><title>Technical scope for Test Halo cBEAM activation (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-technical-scope-for-test-halo-cbeam-activation--28544.html</link>
+<item><title>Technical scope for Test Halo cBEAM activation (sky)</title><link>https://digest.fu.observer/p/sky-technical-scope-for-test-halo-cbeam-activation--28544.html</link>
 <guid isPermaLink="false">forum-sky-28544</guid><pubDate>Mon, 30 Nov 2026 15:40:58 +0000</pubDate>
 <description>A technical scope post describes authorizing the Test Halo cBEAM to adjust the Test NFAT Facility&#x27;s rate limits through the PAS Configurator.</description></item>
-<item><title>Technical Scope for the Test Halo Launch and NFAT Facility initialization (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-technical-scope-for-the-test-halo-launch-and-nfat-facility-initialization--28543.html</link>
+<item><title>Technical Scope for the Test Halo Launch and NFAT Facility initialization (sky)</title><link>https://digest.fu.observer/p/sky-technical-scope-for-the-test-halo-launch-and-nfat-facility-initialization--28543.html</link>
 <guid isPermaLink="false">forum-sky-28543</guid><pubDate>Mon, 30 Nov 2026 15:37:10 +0000</pubDate>
 <description>A technical scope post describes the spell that would initialize the Test NFAT Facility for the Test Halo pilot on Ethereum mainnet.</description></item>
-<item><title>SAEP-26: Strategic investment in SKY tokens (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-saep-26-strategic-investment-in-sky-tokens--28542.html</link>
+<item><title>SAEP-26: Strategic investment in SKY tokens (sky)</title><link>https://digest.fu.observer/p/sky-saep-26-strategic-investment-in-sky-tokens--28542.html</link>
 <guid isPermaLink="false">forum-sky-28542</guid><pubDate>Mon, 30 Nov 2026 15:20:24 +0000</pubDate>
 <description>SAEP-26 proposes that Spark add SKY as a strategic investment through a 5 million USDS forward purchase from Galaxy Trading Asia, delivered in six monthly parts from September 2027.</description></item>
-<item><title>Sky Frontier Foundation Announces Galaxy Digital-Led Investor Group Has Signed Agreement to Acquire ~3.2 Billion SKY Tokens to Enable Repayment of Largest stUSDS Borrowing Position (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-sky-frontier-foundation-announces-galaxy-digital-led-investor-group-has-sign--28541.html</link>
+<item><title>Sky Frontier Foundation Announces Galaxy Digital-Led Investor Group Has Signed Agreement to Acquire ~3.2 Billion SKY Tokens to Enable Repayment of Largest stUSDS Borrowing Position (sky)</title><link>https://digest.fu.observer/p/sky-sky-frontier-foundation-announces-galaxy-digital-led-investor-group-has-sign--28541.html</link>
 <guid isPermaLink="false">forum-sky-28541</guid><pubDate>Mon, 30 Nov 2026 14:30:06 +0000</pubDate>
 <description>Sky Frontier Foundation announces that a Galaxy Digital-led investor group signed an agreement to acquire about 3.2 billion SKY tokens for about $103 million.</description></item>
-<item><title>Urgent: Out-of-Schedule Spell (SFF Transfer - Nov 26) Still Stalled After 4 Days (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-urgent-out-of-schedule-spell-sff-transfer-nov-26-still-stalled-after-4-days--28538.html</link>
+<item><title>Urgent: Out-of-Schedule Spell (SFF Transfer - Nov 26) Still Stalled After 4 Days (sky)</title><link>https://digest.fu.observer/p/sky-urgent-out-of-schedule-spell-sff-transfer-nov-26-still-stalled-after-4-days--28538.html</link>
 <guid isPermaLink="false">forum-sky-28538</guid><pubDate>Sun, 29 Nov 2026 23:25:06 +0000</pubDate>
 <description>A forum post says the November 26 out-of-schedule spell for a 25M USDS transfer to SFF had not reached its vote threshold four days after going live.</description></item>
-<item><title>Delayed Migration Penalty Update - December 3rd Spell (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-delayed-migration-penalty-update-december-3rd-spell--28537.html</link>
+<item><title>Delayed Migration Penalty Update - December 3rd Spell (sky)</title><link>https://digest.fu.observer/p/sky-delayed-migration-penalty-update-december-3rd-spell--28537.html</link>
 <guid isPermaLink="false">forum-sky-28537</guid><pubDate>Sun, 29 Nov 2026 23:05:09 +0000</pubDate>
 <description>The December 3rd spell is planned to raise the MKR to SKY Delayed Upgrade Penalty by 1 percentage point, from 5% to 6%.</description></item>
-<item><title>Proposal: Sustainable stUSDS Liquidity Recovery and Protocol Capital Preservation (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-proposal-sustainable-stusds-liquidity-recovery-and-protocol-capital-preserva--28535.html</link>
+<item><title>Proposal: Sustainable stUSDS Liquidity Recovery and Protocol Capital Preservation (sky)</title><link>https://digest.fu.observer/p/sky-proposal-sustainable-stusds-liquidity-recovery-and-protocol-capital-preserva--28535.html</link>
 <guid isPermaLink="false">forum-sky-28535</guid><pubDate>Sun, 29 Nov 2026 22:50:13 +0000</pubDate>
 <description>A community member suggests that any financial support to related-party borrowers be structured as repayable loans, and asks whether the 25 million USDS allocation to SFF could include a capital recovery mechanism.</description></item>
-<item><title>Atlas Edit Weekly Cycle Proposal - Week Of 2026-11-30 (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-atlas-edit-weekly-cycle-proposal-week-of-2026-11-30--28530.html</link>
+<item><title>Atlas Edit Weekly Cycle Proposal - Week Of 2026-11-30 (sky)</title><link>https://digest.fu.observer/p/sky-atlas-edit-weekly-cycle-proposal-week-of-2026-11-30--28530.html</link>
 <guid isPermaLink="false">forum-sky-28530</guid><pubDate>Sun, 29 Nov 2026 15:44:32 +0000</pubDate>
 <description>Core GovOps proposes this week&#x27;s batch of edits to the Sky Atlas, including raising the Galaxy Warehouse maximum exposure from 500,000,000 to 1,000,000,000 USD.</description></item>
-<item><title>[Proposal] Let Rune (and Other Borrowers) Repay stUSDS Creditors Directly with Discounted, Locked SKY (Opt-In &amp; MEV-Free) (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-proposal-let-rune-and-other-borrowers-repay-stusds-creditors-directly-with-d--28528.html</link>
+<item><title>[Proposal] Let Rune (and Other Borrowers) Repay stUSDS Creditors Directly with Discounted, Locked SKY (Opt-In &amp; MEV-Free) (sky)</title><link>https://digest.fu.observer/p/sky-proposal-let-rune-and-other-borrowers-repay-stusds-creditors-directly-with-d--28528.html</link>
 <guid isPermaLink="false">forum-sky-28528</guid><pubDate>Sun, 29 Nov 2026 11:49:53 +0000</pubDate>
 <description>A forum post proposes an opt-in smart-contract facility letting large stUSDS borrowers repay stUSDS holders directly, with holders receiving discounted SKY locked in a 6 to 12 month vesting contract.</description></item>
-<item><title>Technical Scope: X Layer Spark Blue Chip USDC Morpho Vault Allocator Addition (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-technical-scope-x-layer-spark-blue-chip-usdc-morpho-vault-allocator-addition--28525.html</link>
+<item><title>Technical Scope: X Layer Spark Blue Chip USDC Morpho Vault Allocator Addition (sky)</title><link>https://digest.fu.observer/p/sky-technical-scope-x-layer-spark-blue-chip-usdc-morpho-vault-allocator-addition--28525.html</link>
 <guid isPermaLink="false">forum-sky-28525</guid><pubDate>Sat, 28 Nov 2026 22:09:18 +0000</pubDate>
 <description>Spark proposes adding the spUSDC PAU Administered Agent as a second allocator on its Blue Chip USDC Morpho vault on X Layer; the existing ALM Relayer Multisig stays an allocator.</description></item>
-<item><title>Technical Scope: X-Layer spUSDG Savings Vault Deployment (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-technical-scope-x-layer-spusdg-savings-vault-deployment--28523.html</link>
+<item><title>Technical Scope: X-Layer spUSDG Savings Vault Deployment (sky)</title><link>https://digest.fu.observer/p/sky-technical-scope-x-layer-spusdg-savings-vault-deployment--28523.html</link>
 <guid isPermaLink="false">forum-sky-28523</guid><pubDate>Sat, 28 Nov 2026 21:15:09 +0000</pubDate>
 <description>A technical scope proposes deploying Spark Savings USDG (spUSDG) on X-Layer in its own segregated Diamond PAU, with no Sky capital involved and a 0% vault savings rate at launch.</description></item>
-<item><title>Technical scope to register SwapAssetFacet and Spark&#x27;s SLL DPAU cBEAM activation (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-technical-scope-to-register-swapassetfacet-and-spark-s-sll-dpau-cbeam-activa--28517.html</link>
+<item><title>Technical scope to register SwapAssetFacet and Spark&#x27;s SLL DPAU cBEAM activation (sky)</title><link>https://digest.fu.observer/p/sky-technical-scope-to-register-swapassetfacet-and-spark-s-sll-dpau-cbeam-activa--28517.html</link>
 <guid isPermaLink="false">forum-sky-28517</guid><pubDate>Fri, 27 Nov 2026 15:25:25 +0000</pubDate>
 <description>A technical scope proposes registering SwapAssetFacet on the Core Beacon and adding Spark&#x27;s new Ethereum SLL DPAU to the PAS Configurator, planned for the 2026-12-03 spell.</description></item>
-<item><title>Technical scope for whitelisting new NFAT facets (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-technical-scope-for-whitelisting-new-nfat-facets--28516.html</link>
+<item><title>Technical scope for whitelisting new NFAT facets (sky)</title><link>https://digest.fu.observer/p/sky-technical-scope-for-whitelisting-new-nfat-facets--28516.html</link>
 <guid isPermaLink="false">forum-sky-28516</guid><pubDate>Fri, 27 Nov 2026 15:21:42 +0000</pubDate>
 <description>A technical scope proposes whitelisting the NFAT Halo and NFAT Prime facets on the core-owned DPAU Beacon so the new Test Halo and Osero can add them, planned for the 2026-12-03 spell.</description></item>
-<item><title>Spark cBEAM Configuration on Base (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-spark-cbeam-configuration-on-base--28506.html</link>
+<item><title>Spark cBEAM Configuration on Base (sky)</title><link>https://digest.fu.observer/p/sky-spark-cbeam-configuration-on-base--28506.html</link>
 <guid isPermaLink="false">forum-sky-28506</guid><pubDate>Thu, 26 Nov 2026 15:49:17 +0000</pubDate>
 <description>Sky posts the public communication thread for the Spark Configurator Bounded External Access Module (cBEAM) on Base, which can adjust rate limits within governance-set bounds without a Spell.</description></item>
-<item><title>[December 3, 2026] WBTC-A, WBTC-B, WBTC-C Kick Incentive Changes (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-december-3-2026-wbtc-a-wbtc-b-wbtc-c-kick-incentive-changes--28503.html</link>
+<item><title>[December 3, 2026] WBTC-A, WBTC-B, WBTC-C Kick Incentive Changes (sky)</title><link>https://digest.fu.observer/p/sky-december-3-2026-wbtc-a-wbtc-b-wbtc-c-kick-incentive-changes--28503.html</link>
 <guid isPermaLink="false">forum-sky-28503</guid><pubDate>Thu, 26 Nov 2026 12:10:22 +0000</pubDate>
 <description>BA Labs proposes setting the auction kick incentives on the three WBTC vault types to zero, for the December 3, 2026 Executive Vote.</description></item>
-<item><title>Declaration of Out-of-Schedule Executive Vote – Sky Frontier Foundation Genesis Capital (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-declaration-of-out-of-schedule-executive-vote-sky-frontier-foundation-genesi--28499.html</link>
+<item><title>Declaration of Out-of-Schedule Executive Vote – Sky Frontier Foundation Genesis Capital (sky)</title><link>https://digest.fu.observer/p/sky-declaration-of-out-of-schedule-executive-vote-sky-frontier-foundation-genesi--28499.html</link>
 <guid isPermaLink="false">forum-sky-28499</guid><pubDate>Wed, 25 Nov 2026 22:48:35 +0000</pubDate>
 <description>The Core Facilitator proposes an out-of-schedule Executive Vote this week to move 25 million USDS of Genesis Capital to the Sky Frontier Foundation to pay down debt.</description></item>
-<item><title>Proposal to Resolve the stUSDS Liquidity Crisis Immediately: $40–50M Atomic OTC Debt-for-SKY Buyback (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-proposal-to-resolve-the-stusds-liquidity-crisis-immediately-40-50m-atomic-ot--28473.html</link>
+<item><title>Proposal to Resolve the stUSDS Liquidity Crisis Immediately: $40–50M Atomic OTC Debt-for-SKY Buyback (sky)</title><link>https://digest.fu.observer/p/sky-proposal-to-resolve-the-stusds-liquidity-crisis-immediately-40-50m-atomic-ot--28473.html</link>
 <guid isPermaLink="false">forum-sky-28473</guid><pubDate>Mon, 23 Nov 2026 19:44:17 +0000</pubDate>
 <description>A forum post proposes using $40-50M from Sky&#x27;s surplus buffer or treasury for an atomic OTC buyback of SKY from stUSDS borrowers, with proceeds used to repay debt.</description></item>
-<item><title>[December 3, 2026] Proposed Changes to Spark for Upcoming Spell (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-december-3-2026-proposed-changes-to-spark-for-upcoming-spell--28472.html</link>
+<item><title>[December 3, 2026] Proposed Changes to Spark for Upcoming Spell (sky)</title><link>https://digest.fu.observer/p/sky-december-3-2026-proposed-changes-to-spark-for-upcoming-spell--28472.html</link>
 <guid isPermaLink="false">forum-sky-28472</guid><pubDate>Mon, 23 Nov 2026 17:36:50 +0000</pubDate>
 <description>Proposed December 3, 2026 Spark spell with seven items across Ethereum, Arbitrum, X Layer and Base, including moving spUSDT onto its own contracts.</description></item>
-<item><title>Proposed stUSDS liquidity and protection plan (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-proposed-stusds-liquidity-and-protection-plan--28465.html</link>
+<item><title>Proposed stUSDS liquidity and protection plan (sky)</title><link>https://digest.fu.observer/p/sky-proposed-stusds-liquidity-and-protection-plan--28465.html</link>
 <guid isPermaLink="false">forum-sky-28465</guid><pubDate>Mon, 23 Nov 2026 15:36:45 +0000</pubDate>
 <description>A forum post proposes locking the stUSDS rate at 10% APR, lowering the minimum from $30k to $10k, disabling new stUSDS borrows against Sky, and funding stUSDS buybacks from monthly Step 2 capital.</description></item>
-<item><title>Request for a clear stUSDS withdrawal and liquidity plan (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-request-for-a-clear-stusds-withdrawal-and-liquidity-plan--28450.html</link>
+<item><title>Request for a clear stUSDS withdrawal and liquidity plan (sky)</title><link>https://digest.fu.observer/p/sky-request-for-a-clear-stusds-withdrawal-and-liquidity-plan--28450.html</link>
 <guid isPermaLink="false">forum-sky-28450</guid><pubDate>Mon, 23 Nov 2026 10:26:44 +0000</pubDate>
 <description>A forum post from an stUSDS holder asks Sky governance for a public plan to restore withdrawals, which the post says have been blocked for over a week.</description></item>
-<item><title>Atlas Edit Weekly Cycle Proposal - Week Of 2026-11-23 (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-atlas-edit-weekly-cycle-proposal-week-of-2026-11-23--28446.html</link>
+<item><title>Atlas Edit Weekly Cycle Proposal - Week Of 2026-11-23 (sky)</title><link>https://digest.fu.observer/p/sky-atlas-edit-weekly-cycle-proposal-week-of-2026-11-23--28446.html</link>
 <guid isPermaLink="false">forum-sky-28446</guid><pubDate>Sat, 21 Nov 2026 15:43:44 +0000</pubDate>
 <description>Core GovOps submits this week&#x27;s Atlas edits for Sky: NFAT pilot definitions, a Swap Asset Facet, higher Osero rate limits and housekeeping fixes. Discussion stage.</description></item>
-<item><title>stUSDS liquidation ratio (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-stusds-liquidation-ratio--28443.html</link>
+<item><title>stUSDS liquidation ratio (sky)</title><link>https://digest.fu.observer/p/sky-stusds-liquidation-ratio--28443.html</link>
 <guid isPermaLink="false">forum-sky-28443</guid><pubDate>Sat, 21 Nov 2026 00:34:05 +0000</pubDate>
 <description>A forum post alleges Sky governance never restored the stUSDS liquidation ratio to 145% after lowering it to 120%.</description></item>
-<item><title>Immediate one-off SKY buyback (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-immediate-one-off-sky-buyback--28439.html</link>
+<item><title>Immediate one-off SKY buyback (sky)</title><link>https://digest.fu.observer/p/sky-immediate-one-off-sky-buyback--28439.html</link>
 <guid isPermaLink="false">forum-sky-28439</guid><pubDate>Thu, 19 Nov 2026 19:28:10 +0000</pubDate>
 <description>The Core Council announces a one-off buyback of SKY: 750k USDS a day for 7 days (5.25M USDS total), with the SKY burned.</description></item>
-<item><title>Temporary measures to stabilize Sky token price (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-temporary-measures-to-stabilize-sky-token-price--28435.html</link>
+<item><title>Temporary measures to stabilize Sky token price (sky)</title><link>https://digest.fu.observer/p/sky-temporary-measures-to-stabilize-sky-token-price--28435.html</link>
 <guid isPermaLink="false">forum-sky-28435</guid><pubDate>Thu, 19 Nov 2026 14:27:59 +0000</pubDate>
 <description>A forum post proposes redirecting staking emissions toward SKY-SKY staking and temporarily cutting ABC Step 2 to 25% to increase buybacks.</description></item>
-<item><title>[December 3, 2026] Proposed changes to Osero for upcoming Spell (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-december-3-2026-proposed-changes-to-osero-for-upcoming-spell--28433.html</link>
+<item><title>[December 3, 2026] Proposed changes to Osero for upcoming Spell (sky)</title><link>https://digest.fu.observer/p/sky-december-3-2026-proposed-changes-to-osero-for-upcoming-spell--28433.html</link>
 <guid isPermaLink="false">forum-sky-28433</guid><pubDate>Thu, 19 Nov 2026 10:18:06 +0000</pubDate>
 <description>Proposed changes for the Dec 3, 2026 spells would let Osero send USDS to and subscribe USDS in a Test NFAT Facility for the NFAT Pilot, and raise Osero&#x27;s allocator vault debt ceiling from 100M to 500M USDS.</description></item>
-<item><title>[November 23, 2026] Grove Governance Proposals: Grove Artifact Edit Proposal (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-november-23-2026-grove-governance-proposals-grove-artifact-edit-proposal--28430.html</link>
+<item><title>[November 23, 2026] Grove Governance Proposals: Grove Artifact Edit Proposal (sky)</title><link>https://digest.fu.observer/p/sky-november-23-2026-grove-governance-proposals-grove-artifact-edit-proposal--28430.html</link>
 <guid isPermaLink="false">forum-sky-28430</guid><pubDate>Wed, 18 Nov 2026 17:30:20 +0000</pubDate>
 <description>Grove Labs proposes adding Steakhouse Financial&#x27;s new SteakhouseOperator contract as an Allocator on seven Grove x Steakhouse Morpho vaults, to be decided in a Grove poll opening Nov 23.</description></item>
-<item><title>DAO Resolution - TACO Foundation Supervisor Changes (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-dao-resolution-taco-foundation-supervisor-changes--28429.html</link>
+<item><title>DAO Resolution - TACO Foundation Supervisor Changes (sky)</title><link>https://digest.fu.observer/p/sky-dao-resolution-taco-foundation-supervisor-changes--28429.html</link>
 <guid isPermaLink="false">forum-sky-28429</guid><pubDate>Tue, 17 Nov 2026 23:08:39 +0000</pubDate>
 <description>A DAO resolution would direct the directors of TACO Foundation to appoint Fortification Foundation as its supervisor, replacing the existing one.</description></item>
-<item><title>Technical scope of the DssExecLib v0.1.0 upgrade (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-technical-scope-of-the-dssexeclib-v0-1-0-upgrade--28428.html</link>
+<item><title>Technical scope of the DssExecLib v0.1.0 upgrade (sky)</title><link>https://digest.fu.observer/p/sky-technical-scope-of-the-dssexeclib-v0-1-0-upgrade--28428.html</link>
 <guid isPermaLink="false">forum-sky-28428</guid><pubDate>Tue, 17 Nov 2026 15:44:20 +0000</pubDate>
 <description>A forum post scopes the adoption of DssExecLib v0.1.0, the library all Sky Core Spells link against, which is already deployed and audited and moves the compiler from 0.6.x to 0.8.16.</description></item>
-<item><title>Technical scope for the new Test Halo agent setup (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-technical-scope-for-the-new-test-halo-agent-setup--28418.html</link>
+<item><title>Technical scope for the new Test Halo agent setup (sky)</title><link>https://digest.fu.observer/p/sky-technical-scope-for-the-new-test-halo-agent-setup--28418.html</link>
 <guid isPermaLink="false">forum-sky-28418</guid><pubDate>Mon, 16 Nov 2026 13:40:31 +0000</pubDate>
 <description>A technical post describes the onchain setup for a new Sky agent called Test Halo, a dedicated SubProxy and StarGuard, planned for a core spell on 2026-11-19.</description></item>
-<item><title>PSM-USDC-A housekeeping (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-psm-usdc-a-housekeeping--28417.html</link>
+<item><title>PSM-USDC-A housekeeping (sky)</title><link>https://digest.fu.observer/p/sky-psm-usdc-a-housekeeping--28417.html</link>
 <guid isPermaLink="false">forum-sky-28417</guid><pubDate>Mon, 16 Nov 2026 13:32:03 +0000</pubDate>
 <description>A technical post proposes fully offboarding the inactive legacy PSM-USDC-A vault type in Sky, removing its registry entries and permissions, with a core spell planned for 2026-11-19.</description></item>
-<item><title>Technical Scope of the Core L2 Spell on Base assisting Osero&#x27;s DPAU launch (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-technical-scope-of-the-core-l2-spell-on-base-assisting-osero-s-dpau-launch--28413.html</link>
+<item><title>Technical Scope of the Core L2 Spell on Base assisting Osero&#x27;s DPAU launch (sky)</title><link>https://digest.fu.observer/p/sky-technical-scope-of-the-core-l2-spell-on-base-assisting-osero-s-dpau-launch--28413.html</link>
 <guid isPermaLink="false">forum-sky-28413</guid><pubDate>Mon, 16 Nov 2026 08:52:00 +0000</pubDate>
 <description>Sidestream describes a Sky Core spell for Base that adds an ERC4626 facet to the Beacon and adjusts the PAS module to support Osero&#x27;s DPAU launch, planned for the 2026-11-19 Sky Core spell.</description></item>
-<item><title>Atlas Edit Weekly Cycle Proposal - Week Of 2026-11-16 (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-atlas-edit-weekly-cycle-proposal-week-of-2026-11-16--28410.html</link>
+<item><title>Atlas Edit Weekly Cycle Proposal - Week Of 2026-11-16 (sky)</title><link>https://digest.fu.observer/p/sky-atlas-edit-weekly-cycle-proposal-week-of-2026-11-16--28410.html</link>
 <guid isPermaLink="false">forum-sky-28410</guid><pubDate>Sun, 15 Nov 2026 01:00:08 +0000</pubDate>
 <description>Core GovOps submits the weekly Atlas Edit batch for the week of 2026-11-16: five edits including a definition of Halo Agents and Sky Core Halos, new rate bounds for the Osero Diamond PAU on Base, and updated reference links.</description></item>
-<item><title>MSC #14 - Settlement Summary (October 2026) (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-msc-14-settlement-summary-october-2026--28406.html</link>
+<item><title>MSC #14 - Settlement Summary (October 2026) (sky)</title><link>https://digest.fu.observer/p/sky-msc-14-settlement-summary-october-2026--28406.html</link>
 <guid isPermaLink="false">forum-sky-28406</guid><pubDate>Fri, 13 Nov 2026 18:49:53 +0000</pubDate>
 <description>The October 2026 settlement summary for Spark, Grove and Keel, published by Soter Labs for the Amatsu executor agent, includes Reconciliation IV once and says no payment has been executed.</description></item>
-<item><title>MSC Reconciliation IV - MSC #5-#13 (January-September 2026) (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-msc-reconciliation-iv-msc-5-13-january-september-2026--28405.html</link>
+<item><title>MSC Reconciliation IV - MSC #5-#13 (January-September 2026) (sky)</title><link>https://digest.fu.observer/p/sky-msc-reconciliation-iv-msc-5-13-january-september-2026--28405.html</link>
 <guid isPermaLink="false">forum-sky-28405</guid><pubDate>Fri, 13 Nov 2026 18:49:26 +0000</pubDate>
 <description>A reconciliation report proposes corrections to earlier monthly settlements for Spark, Grove, Osero and Obex, from a +536,094 USDS Sky-share adjustment for Spark to a -273,509 USDS supply-side adjustment for Obex.</description></item>
-<item><title>Independent BUIDL flow record across all chains (open data) (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-independent-buidl-flow-record-across-all-chains-open-data--28403.html</link>
+<item><title>Independent BUIDL flow record across all chains (open data) (sky)</title><link>https://digest.fu.observer/p/sky-independent-buidl-flow-record-across-all-chains-open-data--28403.html</link>
 <guid isPermaLink="false">forum-sky-28403</guid><pubDate>Fri, 13 Nov 2026 15:28:40 +0000</pubDate>
 <description>A forum poster shares an open-source nightly record of tokenized-fund flows, including BlackRock BUIDL mints and redemptions, and asks what alerts would be useful.</description></item>
-<item><title>Core Vaults parameter changes - Set DC-IAM line to 0 on ETH-A, ETH-B, ETH-C, WSTETH-A, and WSTETH-B (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-core-vaults-parameter-changes-set-dc-iam-line-to-0-on-eth-a-eth-b-eth-c-wste--28399.html</link>
+<item><title>Core Vaults parameter changes - Set DC-IAM line to 0 on ETH-A, ETH-B, ETH-C, WSTETH-A, and WSTETH-B (sky)</title><link>https://digest.fu.observer/p/sky-core-vaults-parameter-changes-set-dc-iam-line-to-0-on-eth-a-eth-b-eth-c-wste--28399.html</link>
 <guid isPermaLink="false">forum-sky-28399</guid><pubDate>Thu, 12 Nov 2026 18:19:07 +0000</pubDate>
 <description>BA Labs, acting as Core Council Risk Advisor, recommends setting the debt ceilings of five Sky Core vault types to 0, which would stop new USDS minting through them while leaving existing vaults usable.</description></item>
-<item><title>SAEP-25: Update the Allocation System Primitive (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-saep-25-update-the-allocation-system-primitive--28391.html</link>
+<item><title>SAEP-25: Update the Allocation System Primitive (sky)</title><link>https://digest.fu.observer/p/sky-saep-25-update-the-allocation-system-primitive--28391.html</link>
 <guid isPermaLink="false">forum-sky-28391</guid><pubDate>Mon, 09 Nov 2026 04:14:32 +0000</pubDate>
 <description>Phoenix Labs proposes SAEP-25 to update the Allocation System Primitive section of the Spark Artifact, recording wound-down instances, rate limit IDs and current controllers.</description></item>
-<item><title>[November 19, 2026] Proposed Changes to Spark for Upcoming Spell (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-november-19-2026-proposed-changes-to-spark-for-upcoming-spell--28390.html</link>
+<item><title>[November 19, 2026] Proposed Changes to Spark for Upcoming Spell (sky)</title><link>https://digest.fu.observer/p/sky-november-19-2026-proposed-changes-to-spark-for-upcoming-spell--28390.html</link>
 <guid isPermaLink="false">forum-sky-28390</guid><pubDate>Mon, 09 Nov 2026 03:10:09 +0000</pubDate>
 <description>Proposed changes for the Spark spell of November 19, 2026: seven changes across Ethereum, OP Mainnet, Unichain, Avalanche and X-Layer, including deprecating Spark Liquidity Layer on OP Mainnet, Unichain and Avalanche, and December grants of 865,000 USDS and 45,000 USDS.</description></item>
-<item><title>Atlas Edit Weekly Cycle Proposal - Week Of 2026-11-09 (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-atlas-edit-weekly-cycle-proposal-week-of-2026-11-09--28389.html</link>
+<item><title>Atlas Edit Weekly Cycle Proposal - Week Of 2026-11-09 (sky)</title><link>https://digest.fu.observer/p/sky-atlas-edit-weekly-cycle-proposal-week-of-2026-11-09--28389.html</link>
 <guid isPermaLink="false">forum-sky-28389</guid><pubDate>Sat, 07 Nov 2026 19:29:43 +0000</pubDate>
 <description>Core GovOps submits the weekly Atlas Edit proposal for the week of 2026-11-09: edits include adding weETH as Morpho vault collateral with a 60,000 weETH cap, new Morpho vault governance rules, and monthly grants to the Spark and Grove foundations.</description></item>
-<item><title>PSM-GUSD-A and PSM-PAX-A housekeeping (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-psm-gusd-a-and-psm-pax-a-housekeeping--28373.html</link>
+<item><title>PSM-GUSD-A and PSM-PAX-A housekeeping (sky)</title><link>https://digest.fu.observer/p/sky-psm-gusd-a-and-psm-pax-a-housekeeping--28373.html</link>
 <guid isPermaLink="false">forum-sky-28373</guid><pubDate>Mon, 02 Nov 2026 17:12:36 +0000</pubDate>
 <description>Sidestream proposes a core spell to fully offboard two inactive legacy PSM collateral types (PSM-GUSD-A and PSM-PAX-A) from Sky&#x27;s on-chain records.</description></item>
-<item><title>Risk Month in Review: October 2026 (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-risk-month-in-review-october-2026--28372.html</link>
+<item><title>Risk Month in Review: October 2026 (sky)</title><link>https://digest.fu.observer/p/sky-risk-month-in-review-october-2026--28372.html</link>
 <guid isPermaLink="false">forum-sky-28372</guid><pubDate>Mon, 02 Nov 2026 13:22:41 +0000</pubDate>
 <description>BA Labs&#x27; October report covers a Stability Scope parameter change, stUSDS keeper rate settings and Treasury Management Function figures for the Sky Ecosystem.</description></item>
-<item><title>Atlas Edit Weekly Cycle Proposal - Week Of 2026-11-02 (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-atlas-edit-weekly-cycle-proposal-week-of-2026-11-02--28368.html</link>
-<guid isPermaLink="false">forum-sky-28368</guid><pubDate>Fri, 30 Oct 2026 21:22:33 +0000</pubDate>
-<description>Core GovOps submits this week&#x27;s Atlas edits, including temporary capital ratio requirements and a larger exposure limit for Osero&#x27;s Gauntlet USDC vault instance.</description></item>
-<item><title>Sky Ecosystem Q3 2026 Quarterly Report (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-sky-ecosystem-q3-2026-quarterly-report--28363.html</link>
-<guid isPermaLink="false">forum-sky-28363</guid><pubDate>Thu, 29 Oct 2026 13:21:12 +0000</pubDate>
-<description>Sky Frontier Foundation published the Sky Ecosystem Q3 2026 Quarterly Report, citing net revenue of $37.19 million, up 11.8% quarter on quarter.</description></item>
-<item><title>Osero cBEAM Configuration (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-osero-cbeam-configuration--28362.html</link>
-<guid isPermaLink="false">forum-sky-28362</guid><pubDate>Thu, 29 Oct 2026 09:11:22 +0000</pubDate>
-<description>A Sky forum thread sets up public reporting for the Osero Configurator Bounded External Access Module (cBEAM), which can adjust rate limits for the Osero Diamond PAU within governance-set bounds.</description></item>
-<item><title>Reduce ABC Step 2 to 25%, increase Staking emissions 50% (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-reduce-abc-step-2-to-25-increase-staking-emissions-50--28361.html</link>
-<guid isPermaLink="false">forum-sky-28361</guid><pubDate>Wed, 28 Oct 2026 21:53:01 +0000</pubDate>
-<description>A forum post proposes cutting the share of Step 2 capital retained for the Aggregate Backstop Capital from 50% to 25%, which would raise Step 3 staking rewards and buybacks by 50%.</description></item>
-<item><title>[November 5, 2026] - Skybase Foundation Grant: 900,000 USDS SubProxy Transfer (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-november-5-2026-skybase-foundation-grant-900-000-usds-subproxy-transfer--28359.html</link>
-<guid isPermaLink="false">forum-sky-28359</guid><pubDate>Wed, 28 Oct 2026 09:06:25 +0000</pubDate>
-<description>Skybase requests a 900,000 USDS transfer from its SubProxy to the Skybase Foundation Operational Multisig, via the November 5, 2026 Executive Vote, to cover operating costs and partner payouts through the end of 2026.</description></item>
-<item><title>Technical scope of the Beacon and Configurator launch on Base (sky)</title><link>https://estejosh.github.io/feraltrek/p/sky-technical-scope-of-the-beacon-and-configurator-launch-on-base--28358.html</link>
-<guid isPermaLink="false">forum-sky-28358</guid><pubDate>Wed, 28 Oct 2026 08:55:47 +0000</pubDate>
-<description>Proposes launching the PAS/Configurator module on Base so trusted operator groups can adjust rate limits and remove facets on Spark&#x27;s Diamond PAU without a spell, with the Timelock initially paused.</description></item>
 </channel></rss>

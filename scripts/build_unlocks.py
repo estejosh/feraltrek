@@ -118,6 +118,28 @@ def build(shell, site, docs, now):
               f"{t['name']} next unlock {nx['date']}: {n(nx['tokens'])} tokens. Full schedule table.", body, "../../", u, ld)
         urls.append(u)
 
+    # month pages and largest-by-share page (data only; share of max supply does not depend on price)
+    fut = [(e["ts"], t, e) for t in toks for e in t["events"] if e.get("tokens", 0) > 0 and e["ts"] >= day0]
+    months = {}
+    for r in fut:
+        months.setdefault(dt.datetime.fromtimestamp(r[0], dt.timezone.utc).strftime("%Y-%m"), []).append(r)
+    mnav = lambda rel: nav.format(r=rel) + f'<p class="meta"><a href="{rel}unlocks/largest/">Largest unlocks by share of max supply</a></p>'
+    for ym in sorted(months):
+        rows = sorted(months[ym], key=lambda r: (r[0], r[1]["name"]))
+        u = site + f"unlocks/{ym}/"
+        write(out / ym / "index.html", f"Token unlocks in {ym}: scheduled events by date",
+              f"{len(rows)} scheduled token unlock events in {ym}, with dates, amounts and share of max supply.",
+              mnav("../../") + f"<h1>Token unlocks in {ym}</h1>{expl}<p class='meta'>{len(rows)} scheduled events across {len({t['slug'] for _, t, _ in rows})} tokens.</p>"
+              + table(rows, "../../") + note, "../../", u)
+        urls.append(u)
+    big = sorted([r for r in fut if isinstance(r[2].get("pct_of_max"), (int, float))], key=lambda r: -r[2]["pct_of_max"])[:50]
+    u = site + "unlocks/largest/"
+    write(out / "largest" / "index.html", "Largest token unlocks by share of max supply",
+          "The 50 largest upcoming token unlock events ranked by share of the token's maximum supply, with dates and amounts.",
+          mnav("../../") + f"<h1>Largest upcoming token unlocks by share of max supply</h1>{expl}<p class='meta'>Ranked by % of the token's maximum supply (not circulating supply). Top {len(big)} scheduled events from today. Month pages: "
+          + " &middot; ".join(f'<a href="../{ym}/">{ym}</a>' for ym in sorted(months)) + "</p>" + table(big, "../../") + note, "../../", u)
+    urls.append(u)
+
     items = "".join(f"<item><title>{E(t['name'])} unlock {E(e['date'])}: {n(e['tokens'])} tokens ({usd(e.get('usd', ''))})</title><link>{site}unlocks/{E(t['slug'])}/</link>"
                     f"<guid isPermaLink=\"false\">{E(t['slug'])}-{e['ts']}</guid><pubDate>{format_datetime(now)}</pubDate>"
                     f"<description>Scheduled {E(e['date'])} UTC: {n(e['tokens'])} tokens, {pct(e.get('pct_of_max', ''))} of max supply.</description></item>" for _, t, e in r30[:100])

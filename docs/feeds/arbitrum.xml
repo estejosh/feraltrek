@@ -1,55 +1,58 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: arbitrum</title><link>https://estejosh.github.io/feraltrek/</link>
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: arbitrum</title><link>https://digest.fu.observer/</link>
 <description>Token unlock calendar and new DAO governance proposals, summarized in plain English. Data only, not advice.</description>
-<lastBuildDate>Wed, 02 Dec 2026 12:55:44 +0000</lastBuildDate>
-<item><title>Rewarding Active Delegates - November 2026 Results (arbitrum)</title><link>https://estejosh.github.io/feraltrek/p/arbitrum-rewarding-active-delegates-november-2026-results--31798.html</link>
+<lastBuildDate>Thu, 03 Dec 2026 13:00:09 +0000</lastBuildDate>
+<item><title>OpCo Update November 2026 (arbitrum)</title><link>https://digest.fu.observer/p/arbitrum-opco-update-november-2026--31799.html</link>
+<guid isPermaLink="false">forum-arbitrum-31799</guid><pubDate>Tue, 01 Dec 2026 19:52:41 +0000</pubDate>
+<description>Arbitrum&#x27;s operating company reports November progress: a passed USDG initiative, 1,800 ETH moved to treasury managers, and the rewards program for delegates continuing into 2027.</description></item>
+<item><title>Rewarding Active Delegates - November 2026 Results (arbitrum)</title><link>https://digest.fu.observer/p/arbitrum-rewarding-active-delegates-november-2026-results--31798.html</link>
 <guid isPermaLink="false">forum-arbitrum-31798</guid><pubDate>Tue, 01 Dec 2026 15:30:45 +0000</pubDate>
 <description>The OpCo says the Arbitrum delegate rewards program (RAD) will continue in 2027 but stop paying for off-chain temperature-check votes, and reports November results.</description></item>
-<item><title>23 November, 2026 - Roundup of Active/Upcoming Votes (arbitrum)</title><link>https://estejosh.github.io/feraltrek/p/arbitrum-23-november-2026-roundup-of-active-upcoming-votes--31781.html</link>
+<item><title>23 November, 2026 - Roundup of Active/Upcoming Votes (arbitrum)</title><link>https://digest.fu.observer/p/arbitrum-23-november-2026-roundup-of-active-upcoming-votes--31781.html</link>
 <guid isPermaLink="false">forum-arbitrum-31781</guid><pubDate>Mon, 23 Nov 2026 08:36:18 +0000</pubDate>
 <description>Arbitrum&#x27;s roundup lists an on-chain Constitutional AIP in which Binance asks the DAO to release frozen ETH and ARB; voting ends December 4.</description></item>
-<item><title>Deprecation Notice: eth_sendRawTransactionConditional (arbitrum)</title><link>https://estejosh.github.io/feraltrek/p/arbitrum-deprecation-notice-eth-sendrawtransactionconditional--31775.html</link>
+<item><title>Deprecation Notice: eth_sendRawTransactionConditional (arbitrum)</title><link>https://digest.fu.observer/p/arbitrum-deprecation-notice-eth-sendrawtransactionconditional--31775.html</link>
 <guid isPermaLink="false">forum-arbitrum-31775</guid><pubDate>Wed, 18 Nov 2026 20:02:54 +0000</pubDate>
 <description>Offchain Labs gives notice it intends to disable the eth_sendRawTransactionConditional RPC method on Arbitrum One and Nova by Jan 17, 2027, after a 30-day comment period and 30-day grace period.</description></item>
-<item><title>11 November, 2026 - Roundup of Active/Upcoming Votes (arbitrum)</title><link>https://estejosh.github.io/feraltrek/p/arbitrum-11-november-2026-roundup-of-active-upcoming-votes--31691.html</link>
+<item><title>11 November, 2026 - Roundup of Active/Upcoming Votes (arbitrum)</title><link>https://digest.fu.observer/p/arbitrum-11-november-2026-roundup-of-active-upcoming-votes--31691.html</link>
 <guid isPermaLink="false">forum-arbitrum-31691</guid><pubDate>Tue, 10 Nov 2026 15:52:20 +0000</pubDate>
 <description>The 11 November roundup lists three on-chain Arbitrum proposals with voting ending November 12, including 100M ARB more for a USDG program and a 1,800 ETH treasury transfer, plus a temperature check on releasing frozen funds.</description></item>
-<item><title>Security Council Membership Rotation - November 2026 (arbitrum)</title><link>https://estejosh.github.io/feraltrek/p/arbitrum-security-council-membership-rotation-november-2026--31682.html</link>
+<item><title>Security Council Membership Rotation - November 2026 (arbitrum)</title><link>https://digest.fu.observer/p/arbitrum-security-council-membership-rotation-november-2026--31682.html</link>
 <guid isPermaLink="false">forum-arbitrum-31682</guid><pubDate>Tue, 10 Nov 2026 02:34:34 +0000</pubDate>
 <description>An announcement says Immunefi&#x27;s representative on the Arbitrum Security Council, who left Immunefi, will keep serving in a personal capacity after 9 of 12 members voted to allow it.</description></item>
-<item><title>Arbitrum Audit Program: Q4 &amp; Final Transparency Report (arbitrum)</title><link>https://estejosh.github.io/feraltrek/p/arbitrum-arbitrum-audit-program-q4-final-transparency-report--31681.html</link>
+<item><title>Arbitrum Audit Program: Q4 &amp; Final Transparency Report (arbitrum)</title><link>https://digest.fu.observer/p/arbitrum-arbitrum-audit-program-q4-final-transparency-report--31681.html</link>
 <guid isPermaLink="false">forum-arbitrum-31681</guid><pubDate>Mon, 09 Nov 2026 17:24:40 +0000</pubDate>
 <description>The final report on the DAO-approved Arbitrum Audit Program says 367 applications led to 25 audits for 22 projects, at a total audit expenditure of $1,477,810.</description></item>
-<item><title>[Constitutional] AIP: Approve Release of Frozen ETH and ARB (arbitrum)</title><link>https://estejosh.github.io/feraltrek/p/arbitrum-constitutional-aip-approve-release-of-frozen-eth-and-arb-441e17.html</link>
+<item><title>[Constitutional] AIP: Approve Release of Frozen ETH and ARB (arbitrum)</title><link>https://digest.fu.observer/p/arbitrum-constitutional-aip-approve-release-of-frozen-eth-and-arb-441e17.html</link>
 <guid isPermaLink="false">0x83774601c51c3d35a5247d19dcef0651cde49aafa72e5eaf6f3f263411441e17</guid><pubDate>Mon, 09 Nov 2026 14:10:50 +0000</pubDate>
 <description>Binance asks ArbitrumDAO to approve releasing 8,425.997 ETH and 74,559,805.2 ARB, frozen by the Arbitrum Security Council on 29 October 2026, back to a Binance recovery address.</description></item>
-<item><title>OpCo Update October 2026 (arbitrum)</title><link>https://estejosh.github.io/feraltrek/p/arbitrum-opco-update-october-2026--31665.html</link>
+<item><title>OpCo Update October 2026 (arbitrum)</title><link>https://digest.fu.observer/p/arbitrum-opco-update-october-2026--31665.html</link>
 <guid isPermaLink="false">forum-arbitrum-31665</guid><pubDate>Fri, 06 Nov 2026 21:54:23 +0000</pubDate>
 <description>OpCo reports on October 2026 for Arbitrum DAO, covering the Oversight and Transparency Committee, USDG coordination, a negotiation over a 10M ARB set-aside, and cross-organization work.</description></item>
-<item><title>Entropy Advisors Monthly Update: October 2026 (arbitrum)</title><link>https://estejosh.github.io/feraltrek/p/arbitrum-entropy-advisors-monthly-update-october-2026--31664.html</link>
+<item><title>Entropy Advisors Monthly Update: October 2026 (arbitrum)</title><link>https://digest.fu.observer/p/arbitrum-entropy-advisors-monthly-update-october-2026--31664.html</link>
 <guid isPermaLink="false">forum-arbitrum-31664</guid><pubDate>Fri, 06 Nov 2026 16:16:27 +0000</pubDate>
 <description>Entropy Advisors reports on October 2026 for Arbitrum DAO: USDG supply on Arbitrum One reached $61.32M, treasury stablecoins moved toward USDG, and two onchain votes close November 12.</description></item>
-<item><title>[Final Report] zkArb SDK - Dev Tooling on One and Stylus (D.A.O. Season 3) (arbitrum)</title><link>https://estejosh.github.io/feraltrek/p/arbitrum-final-report-zkarb-sdk-dev-tooling-on-one-and-stylus-d-a-o-season-3--31634.html</link>
+<item><title>[Final Report] zkArb SDK - Dev Tooling on One and Stylus (D.A.O. Season 3) (arbitrum)</title><link>https://digest.fu.observer/p/arbitrum-final-report-zkarb-sdk-dev-tooling-on-one-and-stylus-d-a-o-season-3--31634.html</link>
 <guid isPermaLink="false">forum-arbitrum-31634</guid><pubDate>Tue, 03 Nov 2026 11:47:02 +0000</pubDate>
 <description>The zkArb SDK grantee reports all seven milestones delivered under a $13,000 Arbitrum D.A.O. Season 3 grant.</description></item>
-<item><title>Rewarding Active Delegates - October 2026 Results (arbitrum)</title><link>https://estejosh.github.io/feraltrek/p/arbitrum-rewarding-active-delegates-october-2026-results--31633.html</link>
+<item><title>Rewarding Active Delegates - October 2026 Results (arbitrum)</title><link>https://digest.fu.observer/p/arbitrum-rewarding-active-delegates-october-2026-results--31633.html</link>
 <guid isPermaLink="false">forum-arbitrum-31633</guid><pubDate>Mon, 02 Nov 2026 15:34:45 +0000</pubDate>
 <description>Arbitrum&#x27;s October 2026 delegate rewards: 28 of 32 enrolled delegates qualified and $12,000 was distributed, with 86.72% aggregate participation.</description></item>
-<item><title>November 3, 2026 - Open Discussion of Proposals Governance Call (arbitrum)</title><link>https://estejosh.github.io/feraltrek/p/arbitrum-november-3-2026-open-discussion-of-proposals-governance-call--31632.html</link>
+<item><title>November 3, 2026 - Open Discussion of Proposals Governance Call (arbitrum)</title><link>https://digest.fu.observer/p/arbitrum-november-3-2026-open-discussion-of-proposals-governance-call--31632.html</link>
 <guid isPermaLink="false">forum-arbitrum-31632</guid><pubDate>Mon, 02 Nov 2026 14:44:35 +0000</pubDate>
 <description>Arbitrum&#x27;s governance call on November 3, 16:00-17:00 UTC, will cover three on-chain AIPs, an off-chain Stylus Activation Contract AIP, and a Security Council emergency action.</description></item>
-<item><title>2 November, 2026 - Roundup of Active/Upcoming Votes (arbitrum)</title><link>https://estejosh.github.io/feraltrek/p/arbitrum-2-november-2026-roundup-of-active-upcoming-votes--31631.html</link>
+<item><title>2 November, 2026 - Roundup of Active/Upcoming Votes (arbitrum)</title><link>https://digest.fu.observer/p/arbitrum-2-november-2026-roundup-of-active-upcoming-votes--31631.html</link>
 <guid isPermaLink="false">forum-arbitrum-31631</guid><pubDate>Mon, 02 Nov 2026 13:46:03 +0000</pubDate>
 <description>Arbitrum&#x27;s roundup lists on-chain votes including a 100M ARB addition to the DRIP budget for USDG adoption and a 1,800 ETH treasury transfer.</description></item>
-<item><title>Security Council Emergency Action – 30/10/2026 (arbitrum)</title><link>https://estejosh.github.io/feraltrek/p/arbitrum-security-council-emergency-action-30-10-2026--31625.html</link>
+<item><title>Security Council Emergency Action – 30/10/2026 (arbitrum)</title><link>https://digest.fu.observer/p/arbitrum-security-council-emergency-action-30-10-2026--31625.html</link>
 <guid isPermaLink="false">forum-arbitrum-31625</guid><pubDate>Fri, 30 Oct 2026 01:22:18 +0000</pubDate>
 <description>The Arbitrum Security Council executed an emergency action on 30 October 2026 to freeze 8,425 ETH and 74,559,805.2 ARB on Arbitrum One held by an address identified with a Binance exploit.</description></item>
-<item><title>[Constitutional] AIP: Stylus Activation Contract (arbitrum)</title><link>https://estejosh.github.io/feraltrek/p/arbitrum-constitutional-aip-stylus-activation-contract-c6a8b6.html</link>
+<item><title>[Constitutional] AIP: Stylus Activation Contract (arbitrum)</title><link>https://digest.fu.observer/p/arbitrum-constitutional-aip-stylus-activation-contract-c6a8b6.html</link>
 <guid isPermaLink="false">0xbb3a36f5149d731c9fd11c150634b9bf90f95e73b8ec85e88cd5541149c6a8b6</guid><pubDate>Thu, 29 Oct 2026 20:30:11 +0000</pubDate>
 <description>A Constitutional AIP would resume Stylus contract activations on Arbitrum One with a new activation contract, delegating activation signatures to an Arbitrum Foundation multisig for contracts that pass a limited security audit.</description></item>
-<item><title>27 October, 2026 - Roundup of Active/Upcoming Votes (arbitrum)</title><link>https://estejosh.github.io/feraltrek/p/arbitrum-27-october-2026-roundup-of-active-upcoming-votes--31622.html</link>
+<item><title>27 October, 2026 - Roundup of Active/Upcoming Votes (arbitrum)</title><link>https://digest.fu.observer/p/arbitrum-27-october-2026-roundup-of-active-upcoming-votes--31622.html</link>
 <guid isPermaLink="false">forum-arbitrum-31622</guid><pubDate>Tue, 27 Oct 2026 13:49:28 +0000</pubDate>
 <description>Roundup lists three upcoming Arbitrum on-chain proposals, all with voting starting October 29: a USDG initiative with 100M ARB for DRIP, a 1,800 ETH treasury transfer, and L1-pricing parameter updates for Glamsterdam.</description></item>
-<item><title>Atomic Launchpad: a token launchpad going live on Arbitrum One (arbitrum)</title><link>https://estejosh.github.io/feraltrek/p/arbitrum-atomic-launchpad-a-token-launchpad-going-live-on-arbitrum-one--31619.html</link>
+<item><title>Atomic Launchpad: a token launchpad going live on Arbitrum One (arbitrum)</title><link>https://digest.fu.observer/p/arbitrum-atomic-launchpad-a-token-launchpad-going-live-on-arbitrum-one--31619.html</link>
 <guid isPermaLink="false">forum-arbitrum-31619</guid><pubDate>Mon, 26 Oct 2026 14:02:53 +0000</pubDate>
 <description>Timeus Lab introduces Atomic Launchpad, a bonding-curve token launchpad it planned to deploy on Arbitrum One on the night of October 26-27, and asks delegates what support they would consider. No funding is requested.</description></item>
 </channel></rss>

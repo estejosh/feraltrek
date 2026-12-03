@@ -1,70 +1,70 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: lido</title><link>https://estejosh.github.io/feraltrek/</link>
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: lido</title><link>https://digest.fu.observer/</link>
 <description>Token unlock calendar and new DAO governance proposals, summarized in plain English. Data only, not advice.</description>
-<lastBuildDate>Wed, 02 Dec 2026 12:55:44 +0000</lastBuildDate>
-<item><title>LEGO Grant Proposal: DVTEE (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-lego-grant-proposal-dvtee--12251.html</link>
+<lastBuildDate>Thu, 03 Dec 2026 13:00:09 +0000</lastBuildDate>
+<item><title>LEGO Grant Proposal: DVTEE (lido)</title><link>https://digest.fu.observer/p/lido-lego-grant-proposal-dvtee--12251.html</link>
 <guid isPermaLink="false">forum-lido-12251</guid><pubDate>Tue, 01 Dec 2026 22:07:36 +0000</pubDate>
 <description>Obol proposes a LEGO grant for DVTEE, a remote signer for distributed validators that keeps key shares inside AMD SEV-SNP hardware enclaves.</description></item>
-<item><title>Lido Automation Owner Multisig: Scope and Signers (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-lido-automation-owner-multisig-scope-and-signers--12250.html</link>
+<item><title>Lido Automation Owner Multisig: Scope and Signers (lido)</title><link>https://digest.fu.observer/p/lido-lido-automation-owner-multisig-scope-and-signers--12250.html</link>
 <guid isPermaLink="false">forum-lido-12250</guid><pubDate>Tue, 01 Dec 2026 12:41:45 +0000</pubDate>
 <description>A forum post discloses the Lido Automation Owner multisig, a 3-of-5 signer group that manages the automated cross-chain staking sync for CCIP Direct Staking.</description></item>
-<item><title>Active Treasury Management Mandate (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-active-treasury-management-mandate--12238.html</link>
+<item><title>Active Treasury Management Mandate (lido)</title><link>https://digest.fu.observer/p/lido-active-treasury-management-mandate--12238.html</link>
 <guid isPermaLink="false">forum-lido-12238</guid><pubDate>Mon, 30 Nov 2026 18:39:55 +0000</pubDate>
 <description>A proposal asks Lido DAO to let its Treasury Management Committee actively manage up to $21 million of the treasury in a DAO-owned vault.</description></item>
-<item><title>2027 Ecosystem Grant Request (EGG) of $35M Baseline: Executing GOOSE-4 (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-2027-ecosystem-grant-request-egg-of-35m-baseline-executing-goose-4--12237.html</link>
+<item><title>2027 Ecosystem Grant Request (EGG) of $35M Baseline: Executing GOOSE-4 (lido)</title><link>https://digest.fu.observer/p/lido-2027-ecosystem-grant-request-egg-of-35m-baseline-executing-goose-4--12237.html</link>
 <guid isPermaLink="false">forum-lido-12237</guid><pubDate>Mon, 30 Nov 2026 18:25:38 +0000</pubDate>
 <description>The 2027 Ecosystem Grant Request asks for a $35M baseline to fund the Lido Foundations in delivering the GOOSE-4 goals.</description></item>
-<item><title>GOOSE-4: Lido DAO Goals for 2027 (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-goose-4-lido-dao-goals-for-2027--12236.html</link>
+<item><title>GOOSE-4: Lido DAO Goals for 2027 (lido)</title><link>https://digest.fu.observer/p/lido-goose-4-lido-dao-goals-for-2027--12236.html</link>
 <guid isPermaLink="false">forum-lido-12236</guid><pubDate>Mon, 30 Nov 2026 17:28:29 +0000</pubDate>
 <description>GOOSE-4 sets Lido DAO&#x27;s goals for 2027: scale its product portfolio and keep staking lean and resilient through upcoming Ethereum changes.</description></item>
-<item><title>LEGO Grant Proposal: RoundBeat for Lido community stakers (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-lego-grant-proposal-roundbeat-for-lido-community-stakers--12231.html</link>
+<item><title>LEGO Grant Proposal: RoundBeat for Lido community stakers (lido)</title><link>https://digest.fu.observer/p/lido-lego-grant-proposal-roundbeat-for-lido-community-stakers--12231.html</link>
 <guid isPermaLink="false">forum-lido-12231</guid><pubDate>Thu, 26 Nov 2026 11:20:50 +0000</pubDate>
 <description>A LEGO grant request of $9,950 for 12 months to give small Lido CSM operators free access to a validator monitoring and alert service, plus two new views.</description></item>
-<item><title>LEGO Grant Proposal: eth-hw-signer (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-lego-grant-proposal-eth-hw-signer--12227.html</link>
+<item><title>LEGO Grant Proposal: eth-hw-signer (lido)</title><link>https://digest.fu.observer/p/lido-lego-grant-proposal-eth-hw-signer--12227.html</link>
 <guid isPermaLink="false">forum-lido-12227</guid><pubDate>Tue, 24 Nov 2026 17:24:11 +0000</pubDate>
 <description>A $40,000 grant request to build open firmware and a host service that keep Ethereum validator keys on dedicated microcontroller boards.</description></item>
-<item><title>[Proposal] A new purpose, vision, and mission for the Lido DAO (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-proposal-a-new-purpose-vision-and-mission-for-the-lido-dao--12224.html</link>
+<item><title>[Proposal] A new purpose, vision, and mission for the Lido DAO (lido)</title><link>https://digest.fu.observer/p/lido-proposal-a-new-purpose-vision-and-mission-for-the-lido-dao--12224.html</link>
 <guid isPermaLink="false">forum-lido-12224</guid><pubDate>Tue, 24 Nov 2026 13:10:46 +0000</pubDate>
 <description>Proposes a new Lido DAO purpose, &#x27;Build the foundations for onchain finance&#x27;, and a new mission, &#x27;Make onchain finance simple, secure, and accessible&#x27;.</description></item>
-<item><title>LEGO Grant Proposal: eth-dvt-signer (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-lego-grant-proposal-eth-dvt-signer--12211.html</link>
+<item><title>LEGO Grant Proposal: eth-dvt-signer (lido)</title><link>https://digest.fu.observer/p/lido-lego-grant-proposal-eth-dvt-signer--12211.html</link>
 <guid isPermaLink="false">forum-lido-12211</guid><pubDate>Thu, 19 Nov 2026 10:22:18 +0000</pubDate>
 <description>A one-person project asks for a $37,000 LEGO grant to build eth-dvt-signer, a threshold validator signer for on-prem AMD SEV-SNP hardware, in response to the Lido signer RFP.</description></item>
-<item><title>RFP: open Ethereum validator signers for on-prem and isolated hardware (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-rfp-open-ethereum-validator-signers-for-on-prem-and-isolated-hardware--12209.html</link>
+<item><title>RFP: open Ethereum validator signers for on-prem and isolated hardware (lido)</title><link>https://digest.fu.observer/p/lido-rfp-open-ethereum-validator-signers-for-on-prem-and-isolated-hardware--12209.html</link>
 <guid isPermaLink="false">forum-lido-12209</guid><pubDate>Wed, 18 Nov 2026 19:34:20 +0000</pubDate>
 <description>A Lido RFP invites proposals for open-source validator signers that keep keys inside hardware the operator controls, with grants expected well below $50k.</description></item>
-<item><title>LEGO Grant Proposal: NOC Engine, Base L2 wstETH Peg-Defense Routing and Execution Telemetry (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-lego-grant-proposal-noc-engine-base-l2-wsteth-peg-defense-routing-and-execu--12203.html</link>
+<item><title>LEGO Grant Proposal: NOC Engine, Base L2 wstETH Peg-Defense Routing and Execution Telemetry (lido)</title><link>https://digest.fu.observer/p/lido-lego-grant-proposal-noc-engine-base-l2-wsteth-peg-defense-routing-and-execu--12203.html</link>
 <guid isPermaLink="false">forum-lido-12203</guid><pubDate>Mon, 16 Nov 2026 16:42:01 +0000</pubDate>
 <description>A team asks for a $10,000 LEGO Pebble Grant to build a wstETH peg-defense routing adapter on Base and a public telemetry dashboard.</description></item>
-<item><title>Final Proposal (Version 2): Comprehensive Reporting and Audit Standards, Strategic Communications, and Budget Optimization for EGG 2027 (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-final-proposal-version-2-comprehensive-reporting-and-audit-standards-strate-66b818.html</link>
+<item><title>Final Proposal (Version 2): Comprehensive Reporting and Audit Standards, Strategic Communications, and Budget Optimization for EGG 2027 (lido)</title><link>https://digest.fu.observer/p/lido-final-proposal-version-2-comprehensive-reporting-and-audit-standards-strate-66b818.html</link>
 <guid isPermaLink="false">0x3aabbd8287d143d0a6f695de0c209be7de59bb72faf5b9d2ed86078d0166b818</guid><pubDate>Mon, 16 Nov 2026 16:11:52 +0000</pubDate>
 <description>A Lido vote would mandate more detailed financial reporting and audits, and ask for 10-15% cuts to Lido Labs 2027 operating budget; early tally is heavily Against.</description></item>
-<item><title>Final Proposal (Version 2): Comprehensive Reporting &amp; Audit Standards, Strategic Communications, and Budget Optimization for EGG 2027 (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-final-proposal-version-2-comprehensive-reporting-audit-standards-strategic---12200.html</link>
+<item><title>Final Proposal (Version 2): Comprehensive Reporting &amp; Audit Standards, Strategic Communications, and Budget Optimization for EGG 2027 (lido)</title><link>https://digest.fu.observer/p/lido-final-proposal-version-2-comprehensive-reporting-audit-standards-strategic---12200.html</link>
 <guid isPermaLink="false">forum-lido-12200</guid><pubDate>Mon, 16 Nov 2026 10:51:36 +0000</pubDate>
 <description>A Lido forum proposal asks Lido Labs and the Finance Workgroup to publish fully itemised financial reports and audits and to build budget cuts into the EGG 2027 plan, instead of paying outside contractors now.</description></item>
-<item><title>Expand the CSMC Mandate to Cover Additional Penalty Cases (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-expand-the-csmc-mandate-to-cover-additional-penalty-cases-8e415c.html</link>
+<item><title>Expand the CSMC Mandate to Cover Additional Penalty Cases (lido)</title><link>https://digest.fu.observer/p/lido-expand-the-csmc-mandate-to-cover-additional-penalty-cases-8e415c.html</link>
 <guid isPermaLink="false">0x2abd5c6c05b74a847f64967ca553f55a96bfe6ce01a34e6bd7887b98538e415c</guid><pubDate>Fri, 13 Nov 2026 13:10:04 +0000</pubDate>
 <description>Proposes letting the Community Staking Module Committee use the existing General Delayed Penalty mechanism for validator slashing and other protocol-harming incidents, not only MEV stealing.</description></item>
-<item><title>Node Operator Admission: Galaxy Digital as stVault Professional Operator (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-node-operator-admission-galaxy-digital-as-stvault-professional-operator--12190.html</link>
+<item><title>Node Operator Admission: Galaxy Digital as stVault Professional Operator (lido)</title><link>https://digest.fu.observer/p/lido-node-operator-admission-galaxy-digital-as-stvault-professional-operator--12190.html</link>
 <guid isPermaLink="false">forum-lido-12190</guid><pubDate>Mon, 09 Nov 2026 21:29:18 +0000</pubDate>
 <description>Galaxy Digital applies to join Lido as an stVaults Professional Operator, citing existing client requests and a first stVault targeted for end of 2026 or early Q1 2027.</description></item>
-<item><title>LEGO Grant Proposal: Preventing Theft in Mainstream Wallets with Vaults (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-lego-grant-proposal-preventing-theft-in-mainstream-wallets-with-vaults--12163.html</link>
+<item><title>LEGO Grant Proposal: Preventing Theft in Mainstream Wallets with Vaults (lido)</title><link>https://digest.fu.observer/p/lido-lego-grant-proposal-preventing-theft-in-mainstream-wallets-with-vaults--12163.html</link>
 <guid isPermaLink="false">forum-lido-12163</guid><pubDate>Tue, 27 Oct 2026 10:55:05 +0000</pubDate>
 <description>Asks Lido&#x27;s LEGO to pledge $30,000 toward a $240,000 effort to get mainstream wallets to ship spending-limited savings vaults that limit losses from stolen seed phrases.</description></item>
-<item><title>LEGO Grant Proposal: Production-Ready Local-First Safe UI (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-lego-grant-proposal-production-ready-local-first-safe-ui--12162.html</link>
+<item><title>LEGO Grant Proposal: Production-Ready Local-First Safe UI (lido)</title><link>https://digest.fu.observer/p/lido-lego-grant-proposal-production-ready-local-first-safe-ui--12162.html</link>
 <guid isPermaLink="false">forum-lido-12162</guid><pubDate>Tue, 27 Oct 2026 10:54:01 +0000</pubDate>
 <description>Asks Lido&#x27;s LEGO to fund part of a $120,000 open RFP for a self-hosted, open-source Safe multisig interface, so teams are not tied to the hosted Safe{Wallet} frontend.</description></item>
-<item><title>LEGO Grant Proposal: Decentralized, Privacy-Preserving EDR (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-lego-grant-proposal-decentralized-privacy-preserving-edr--12161.html</link>
+<item><title>LEGO Grant Proposal: Decentralized, Privacy-Preserving EDR (lido)</title><link>https://digest.fu.observer/p/lido-lego-grant-proposal-decentralized-privacy-preserving-edr--12161.html</link>
 <guid isPermaLink="false">forum-lido-12161</guid><pubDate>Tue, 27 Oct 2026 10:52:07 +0000</pubDate>
 <description>Asks Lido&#x27;s LEGO for $30,000 toward a $300,000 open-source endpoint detection tool (EDR) for crypto teams, built by Auditware.</description></item>
-<item><title>LEGO Grant Proposal: Assertions for Safes, Enforced on Every Transaction (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-lego-grant-proposal-assertions-for-safes-enforced-on-every-transaction--12160.html</link>
+<item><title>LEGO Grant Proposal: Assertions for Safes, Enforced on Every Transaction (lido)</title><link>https://digest.fu.observer/p/lido-lego-grant-proposal-assertions-for-safes-enforced-on-every-transaction--12160.html</link>
 <guid isPermaLink="false">forum-lido-12160</guid><pubDate>Tue, 27 Oct 2026 10:50:26 +0000</pubDate>
 <description>Asks Lido&#x27;s LEGO to put $10,000 toward a $75,000 Blossom Labs project that adds transaction-checking rules (assertions) directly to Safe multisigs.</description></item>
-<item><title>LEGO Grant Proposal: Fixing Shared Problems Before They Turn Into Lost Funds (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-lego-grant-proposal-fixing-shared-problems-before-they-turn-into-lost-funds--12159.html</link>
+<item><title>LEGO Grant Proposal: Fixing Shared Problems Before They Turn Into Lost Funds (lido)</title><link>https://digest.fu.observer/p/lido-lego-grant-proposal-fixing-shared-problems-before-they-turn-into-lost-funds--12159.html</link>
 <guid isPermaLink="false">forum-lido-12159</guid><pubDate>Tue, 27 Oct 2026 10:47:07 +0000</pubDate>
 <description>TheDAO Security Fund asks Lido&#x27;s LEGO grants program to back four Ethereum security projects with $95,000 total, either sent now or pledged until each project is fully funded.</description></item>
-<item><title>Funding and Mandating an Independent Web3 Financial Audit &amp; R&amp;D Expenditures (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-funding-and-mandating-an-independent-web3-financial-audit-r-d-expenditures--12154.html</link>
+<item><title>Funding and Mandating an Independent Web3 Financial Audit &amp; R&amp;D Expenditures (lido)</title><link>https://digest.fu.observer/p/lido-funding-and-mandating-an-independent-web3-financial-audit-r-d-expenditures--12154.html</link>
 <guid isPermaLink="false">forum-lido-12154</guid><pubDate>Tue, 27 Oct 2026 04:14:45 +0000</pubDate>
 <description>A community proposal asks Lido DAO to fund an external financial audit of 2024-2026 R&amp;D, payroll and product spending, with a target budget of $150,000 and a hard cap of $400,000.</description></item>
-<item><title>Mitigating Correlated Risk: Framework for Hybrid CSM Deployments and Provider Diversity Scoring (lido)</title><link>https://estejosh.github.io/feraltrek/p/lido-mitigating-correlated-risk-framework-for-hybrid-csm-deployments-and-provide--12140.html</link>
+<item><title>Mitigating Correlated Risk: Framework for Hybrid CSM Deployments and Provider Diversity Scoring (lido)</title><link>https://digest.fu.observer/p/lido-mitigating-correlated-risk-framework-for-hybrid-csm-deployments-and-provide--12140.html</link>
 <guid isPermaLink="false">forum-lido-12140</guid><pubDate>Mon, 26 Oct 2026 00:45:17 +0000</pubDate>
 <description>A Lido research post proposes a blueprint for Community Staking Module operators to run hybrid home and cloud setups, plus a provider diversity score, to cut correlated outage and slashing risk.</description></item>
 </channel></rss>

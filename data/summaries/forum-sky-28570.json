@@ -1,0 +1,15 @@
+{
+  "id": "forum-sky-28570",
+  "space": "sky",
+  "title": "Post-Mortem for Immunefi bug report #91504",
+  "url": "https://forum.sky.money/t/post-mortem-for-immunefi-bug-report-91504/28570",
+  "headline": "A post-mortem on a September 2026 report that Sky's indexer could attribute staking balances to the zero address, overstating one delegate's total by about 31.8 million SKY; fixed in late September.",
+  "summary": "On September 2, 2026 a report arrived through the Immunefi bug bounty about delegate voting power data shown on app.sky.money and vote.sky.money. Most Staking Engine events identify a position by owner and index, and the indexer resolved the position address with a contract read at the latest block. When the RPC node lagged, the read returned the zero address and the result was cached, so unrelated positions were written into one shared record whose balance was credited to the selected delegate. On production one delegate's published total exceeded its onchain Chief deposits by about 31.8 million SKY. Executive voting weight is read from Chief and was not affected, and no funds were at risk. The team found 103 lock records pointing to the zero address and 70 of 361 positions opened since July 1 affected, and also found that an active staking position could appear inactive in the app overview while funds stayed locked. The indexer now records each position's address from its Open event, pins fallback reads to the event block and retries, and no longer allows a position at the zero address. Fixes shipped in late September 2026 with a full resync. Planned: automated checks that totals match Chief. The report was classified Medium with an agreed bounty of USD 2,500.",
+  "risk_flags": [
+    "security post-mortem",
+    "one delegate total overstated by about 31.8M SKY",
+    "agreed bounty of USD 2,500"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-03"
+}

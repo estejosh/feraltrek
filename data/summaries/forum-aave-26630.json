@@ -1,0 +1,15 @@
+{
+  "id": "forum-aave-26630",
+  "space": "aave",
+  "title": "LlamaRisk Mid-Term Update: Epoch 4",
+  "url": "https://governance.aave.com/t/llamarisk-mid-term-update-epoch-4/26630",
+  "headline": "LlamaRisk reports on the first half of its Epoch 4 term as Aave's risk service provider, covering its LlamaGuard risk oracles, 402 Risk Steward updates and incident response.",
+  "summary": "LlamaRisk reports on May 27 to November 27, 2026, the first half of its Epoch 4 term as risk service provider to the Aave DAO. It says its LlamaGuard system has covered up to $390.9M of Aave collateral at peak. The LlamaGuard PT oracle went live on September 1 on four Aave V3 markets, covering $175.5M of PT collateral with 3,580 onchain updates; 3,514 were hourly rate readings and 66 were parameter updates. LlamaGuard NAV protects tokenized-fund collateral on Aave Horizon, and LlamaGuard Caps passed a Snapshot vote on November 20 with no votes against and is being activated on Aave V3 Arbitrum. Risk Stewards executed 402 updates carrying 1,021 parameter changes across 22 markets and 17 chains. The report lists 283 forum posts, 20 ARFC or Direct-to-AIP proposals authored since April, an Aave Risk Framework approved on Snapshot that led to offboarding 49 low-adoption reserves and six markets, evaluations of 32 assets, and incident response including 338 parameter changes during the rsETH incident. Team size is 20 contributors with about 16,000 hours on Aave work. The figures are self-reported by LlamaRisk.",
+  "risk_flags": [
+    "self-reported progress report",
+    "not a proposal or vote",
+    "describes reserve offboardings"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-03"
+}
