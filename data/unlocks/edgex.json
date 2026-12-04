@@ -12,7 +12,7 @@
       "tokens": 4166666.67,
       "groups": "ecosystem, noncirculating",
       "type": "cliff",
-      "usd": 1078995.44,
+      "usd": 880416.67,
       "pct_of_max": 0.417
     },
     {
@@ -21,7 +21,7 @@
       "tokens": 4166666.67,
       "groups": "ecosystem, noncirculating",
       "type": "cliff",
-      "usd": 1078995.44,
+      "usd": 880416.67,
       "pct_of_max": 0.417
     },
     {
@@ -30,7 +30,7 @@
       "tokens": 4166666.67,
       "groups": "ecosystem, noncirculating",
       "type": "cliff",
-      "usd": 1078995.44,
+      "usd": 880416.67,
       "pct_of_max": 0.417
     },
     {
@@ -39,7 +39,7 @@
       "tokens": 4166666.67,
       "groups": "ecosystem, noncirculating",
       "type": "cliff",
-      "usd": 1078995.44,
+      "usd": 880416.67,
       "pct_of_max": 0.417
     },
     {
@@ -48,7 +48,7 @@
       "tokens": 4166666.67,
       "groups": "ecosystem, noncirculating",
       "type": "cliff",
-      "usd": 1078995.44,
+      "usd": 880416.67,
       "pct_of_max": 0.417
     },
     {
@@ -57,7 +57,7 @@
       "tokens": 4166666.67,
       "groups": "ecosystem, noncirculating",
       "type": "cliff",
-      "usd": 1078995.44,
+      "usd": 880416.67,
       "pct_of_max": 0.417
     },
     {
@@ -66,7 +66,7 @@
       "tokens": 16666666.67,
       "groups": "ecosystem, noncirculating",
       "type": "cliff",
-      "usd": 4315981.74,
+      "usd": 3521666.67,
       "pct_of_max": 1.667
     },
     {
@@ -75,7 +75,7 @@
       "tokens": 16666666.67,
       "groups": "ecosystem, noncirculating",
       "type": "cliff",
-      "usd": 4315981.74,
+      "usd": 3521666.67,
       "pct_of_max": 1.667
     },
     {
@@ -84,7 +84,7 @@
       "tokens": 16666666.67,
       "groups": "ecosystem, noncirculating",
       "type": "cliff",
-      "usd": 4315981.74,
+      "usd": 3521666.67,
       "pct_of_max": 1.667
     },
     {
@@ -93,10 +93,10 @@
       "tokens": 16666666.67,
       "groups": "ecosystem, noncirculating",
       "type": "cliff",
-      "usd": 4315981.74,
+      "usd": 3521666.67,
       "pct_of_max": 1.667
     }
   ],
-  "price_usd": 0.2589589045820721,
-  "fetched": "2026-12-02"
+  "price_usd": 0.2113,
+  "fetched": "2026-12-04"
 }

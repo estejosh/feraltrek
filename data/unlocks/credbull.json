@@ -239,8 +239,26 @@
       "type": "cliff",
       "usd": "",
       "pct_of_max": 0.519
+    },
+    {
+      "ts": 1830903834,
+      "date": "2028-01-08",
+      "tokens": 7250000.0,
+      "groups": "farming, noncirculating",
+      "type": "cliff",
+      "usd": "",
+      "pct_of_max": 0.774
+    },
+    {
+      "ts": 1830903844,
+      "date": "2028-01-08",
+      "tokens": 4861111.11,
+      "groups": "insiders",
+      "type": "cliff",
+      "usd": "",
+      "pct_of_max": 0.519
     }
   ],
   "price_usd": "",
-  "fetched": "2026-12-02"
+  "fetched": "2026-12-04"
 }

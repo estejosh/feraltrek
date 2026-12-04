@@ -1,0 +1,16 @@
+{
+  "id": "forum-aave-26642",
+  "space": "aave",
+  "title": "Risk Stewards: Cap Changes on Aave V4 / 2026.12.03",
+  "headline": "LlamaRisk says it will cut the WBTC and cbBTC draw caps on the Lombard BTC Spoke to zero and raise USDt and USDe caps on two Avalanche spokes, through the Risk Steward process.",
+  "summary": "LlamaRisk's review of Aave V4 reserves recommends: on Ethereum, draw caps for WBTC (5 to 0) and cbBTC (3 to 0) on the Core Hub Lombard BTC Spoke; on Avalanche, the USDt add cap on the Main Spoke from 150M to 200M, the USDe add cap on the Ethena Ecosystem Spoke from 150M to 225M, and the USDt draw cap on that spoke from 140M to 185M. The post says the Lombard spoke was configured before LBTC migrated to the Bitwise Strategy sleeve and new parameters are being evaluated, so draw caps are reduced meanwhile. As of December 3, 2026 WBTC debt on the spoke is about 3.87 and cbBTC about 0.01; a zero draw cap blocks new borrowing while existing debt stays repayable. On Avalanche the USDe add cap is 80.6% utilized and the USDt draw cap 78.5%, with post-change utilization of about 53.7% and 59.4%; the Main Spoke USDt add cap is 81.3% utilized, going to about 61.0%. The post notes USDe supply on the Ethena spoke sits almost entirely in one position with a health factor of about 1.02, and that Ethena supplies about 91% of USDt on the Main Spoke. LlamaRisk states it will implement via the Risk Steward process and discloses partial Aave DAO funding.",
+  "risk_flags": [
+    "new WBTC/cbBTC borrowing blocked on Lombard spoke",
+    "concentrated USDe position, health factor about 1.02",
+    "Ethena supplies about 91% of USDt on Main Spoke",
+    "implemented via Risk Stewards, no DAO vote"
+  ],
+  "url": "https://governance.aave.com/t/risk-stewards-cap-changes-on-aave-v4-2026-12-03/26642",
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-04"
+}

@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Token unlock calendar and DAO governance</title><link>https://digest.fu.observer/</link>
 <description>Token unlock calendar and new DAO governance proposals, summarized in plain English. Data only, not advice.</description>
-<lastBuildDate>Thu, 03 Dec 2026 13:00:09 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 12:58:27 +0000</lastBuildDate>
+<item><title>Community Multi-sig Update Thread (compound)</title><link>https://digest.fu.observer/p/compound-community-multi-sig-update-thread-d-8320.html</link>
+<guid isPermaLink="false">forum-compound-8320</guid><pubDate>Thu, 03 Dec 2026 21:37:56 +0000</pubDate>
+<description>The Compound Community Multi-sig completed a signer update on all 11 chains, adding two signers and moving to a 5-of-11 threshold structure.</description></item>
+<item><title>Revitalizing Sky as a DAO and making it a profit machine (sky)</title><link>https://digest.fu.observer/p/sky-revitalizing-sky-as-a-dao-and-making-it-a-profit-machine--28575.html</link>
+<guid isPermaLink="false">forum-sky-28575</guid><pubDate>Thu, 03 Dec 2026 17:42:23 +0000</pubDate>
+<description>A community member proposes leadership, communication, transparency and financial-policy changes for Sky, including Speaker roles, a buyback reserve, lower backstop capital targets and more income-focused direction for the Stars.</description></item>
+<item><title>Executive Spell Delay - Anticipated Publication December 4 (sky)</title><link>https://digest.fu.observer/p/sky-executive-spell-delay-anticipated-publication-december-4--28573.html</link>
+<guid isPermaLink="false">forum-sky-28573</guid><pubDate>Thu, 03 Dec 2026 16:28:14 +0000</pubDate>
+<description>The December 3 Sky Executive Vote has been postponed and is expected to be published on Friday, December 4.</description></item>
+<item><title>Decouple Optimism stETH rate updates from Accounting Oracle report execution (lido)</title><link>https://digest.fu.observer/p/lido-decouple-optimism-steth-rate-updates-from-accounting-oracle-report-executio--12257.html</link>
+<guid isPermaLink="false">forum-lido-12257</guid><pubDate>Thu, 03 Dec 2026 15:44:34 +0000</pubDate>
+<description>A post proposes moving Optimism&#x27;s stETH rate updates to a separate automated workflow instead of sending them with every Lido Accounting Oracle report.</description></item>
+<item><title>No Drama DAO: Optimistic Off-Chain Governance Framework (lido)</title><link>https://digest.fu.observer/p/lido-no-drama-dao-optimistic-off-chain-governance-framework--12255.html</link>
+<guid isPermaLink="false">forum-lido-12255</guid><pubDate>Thu, 03 Dec 2026 13:44:14 +0000</pubDate>
+<description>A proposal would let the Lido DAO give committees a standing mandate to make routine, low-risk decisions, with a forum period and a 3-day off-chain objection vote that blocks a decision only if 5M LDO objects.</description></item>
+<item><title>Everyday UNI holders and delegation: what they don&#x27;t realize, from the wallet-support side (uniswap)</title><link>https://digest.fu.observer/p/uniswap-everyday-uni-holders-and-delegation-what-they-don-t-realize-from-the-wal--26377.html</link>
+<guid isPermaLink="false">forum-uniswap-26377</guid><pubDate>Thu, 03 Dec 2026 11:58:28 +0000</pubDate>
+<description>A wallet-support employee describes why everyday UNI holders often do not vote, citing confusion about delegation, gas cost and exchange-held tokens, and asks governance how wallets should point holders to voting guidance.</description></item>
+<item><title>Risk Stewards: Cap Changes on Aave V4 / 2026.12.03 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-cap-changes-on-aave-v4-2026-12-03--26642.html</link>
+<guid isPermaLink="false">forum-aave-26642</guid><pubDate>Thu, 03 Dec 2026 11:32:48 +0000</pubDate>
+<description>LlamaRisk says it will cut the WBTC and cbBTC draw caps on the Lombard BTC Spoke to zero and raise USDt and USDe caps on two Avalanche spokes, through the Risk Steward process.</description></item>
+<item><title>Risk Stewards: Cap and IRM Changes on Aave V3 / 2026.12.03 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-cap-and-irm-changes-on-aave-v3-2026-12-03--26641.html</link>
+<guid isPermaLink="false">forum-aave-26641</guid><pubDate>Thu, 03 Dec 2026 11:30:56 +0000</pubDate>
+<description>LlamaRisk says it will lower borrow caps for USDC and USDT and the supply cap for sUSDe on Aave V3 Core, and raise the optimal usage ratio for mUSD on Aave V3 Monad, through the Risk Steward process.</description></item>
 <item><title>Post-Mortem for Immunefi bug report #91504 (sky)</title><link>https://digest.fu.observer/p/sky-post-mortem-for-immunefi-bug-report-91504--28570.html</link>
 <guid isPermaLink="false">forum-sky-28570</guid><pubDate>Thu, 03 Dec 2026 03:41:33 +0000</pubDate>
 <description>A post-mortem on a September 2026 report that Sky&#x27;s indexer could attribute staking balances to the zero address, overstating one delegate&#x27;s total by about 31.8 million SKY; fixed in late September.</description></item>
@@ -127,28 +151,4 @@
 <item><title>Technical scope for whitelisting new NFAT facets (sky)</title><link>https://digest.fu.observer/p/sky-technical-scope-for-whitelisting-new-nfat-facets--28516.html</link>
 <guid isPermaLink="false">forum-sky-28516</guid><pubDate>Fri, 27 Nov 2026 15:21:42 +0000</pubDate>
 <description>A technical scope proposes whitelisting the NFAT Halo and NFAT Prime facets on the core-owned DPAU Beacon so the new Test Halo and Osero can add them, planned for the 2026-12-03 spell.</description></item>
-<item><title>Risk Stewards: Cap and IRM Changes on Aave V3 / 2026.11.27 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-cap-and-irm-changes-on-aave-v3-2026-11-27--26529.html</link>
-<guid isPermaLink="false">forum-aave-26529</guid><pubDate>Fri, 27 Nov 2026 14:35:12 +0000</pubDate>
-<description>LlamaRisk recommends lowering supply or borrow caps for WBTC, LINK and USDe (Mantle) and trimming the USDC optimal usage ratio from 91% to 90% on Aave V3.</description></item>
-<item><title>Reserves withdrawal from deprecated Comet markets (compound)</title><link>https://digest.fu.observer/p/compound-reserves-withdrawal-from-deprecated-comet-markets-d-8307.html</link>
-<guid isPermaLink="false">forum-compound-8307</guid><pubDate>Fri, 27 Nov 2026 14:26:57 +0000</pubDate>
-<description>A forum report says a series of Compound v3 proposals pulled base-asset reserves out of deprecated L2 markets and sent about 895,500 USD in stablecoins plus about 171.39 ETH/WETH to the Mainnet Timelock.</description></item>
-<item><title>Syrup USDC (syrupUSDC) on Aave X Layer Assessments (aave)</title><link>https://digest.fu.observer/p/aave-syrup-usdc-syrupusdc-on-aave-x-layer-assessments--26521.html</link>
-<guid isPermaLink="false">forum-aave-26521</guid><pubDate>Thu, 26 Nov 2026 21:02:09 +0000</pubDate>
-<description>A single thread collecting risk and technical assessments of syrupUSDC on Aave X Layer.</description></item>
-<item><title>Spark cBEAM Configuration on Base (sky)</title><link>https://digest.fu.observer/p/sky-spark-cbeam-configuration-on-base--28506.html</link>
-<guid isPermaLink="false">forum-sky-28506</guid><pubDate>Thu, 26 Nov 2026 15:49:17 +0000</pubDate>
-<description>Sky posts the public communication thread for the Spark Configurator Bounded External Access Module (cBEAM) on Base, which can adjust rate limits within governance-set bounds without a Spell.</description></item>
-<item><title>Risk Stewards: IRM Changes on Aave V3 / 2026.11.26 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-irm-changes-on-aave-v3-2026-11-26--26515.html</link>
-<guid isPermaLink="false">forum-aave-26515</guid><pubDate>Thu, 26 Nov 2026 13:08:34 +0000</pubDate>
-<description>LlamaRisk recommends raising the base borrow-rate slope (Slope 1) by about 10-15 BPS on several stablecoin reserves across Aave V3 instances, plus changes to USDC on Arbitrum and mUSD on Monad.</description></item>
-<item><title>[December 3, 2026] WBTC-A, WBTC-B, WBTC-C Kick Incentive Changes (sky)</title><link>https://digest.fu.observer/p/sky-december-3-2026-wbtc-a-wbtc-b-wbtc-c-kick-incentive-changes--28503.html</link>
-<guid isPermaLink="false">forum-sky-28503</guid><pubDate>Thu, 26 Nov 2026 12:10:22 +0000</pubDate>
-<description>BA Labs proposes setting the auction kick incentives on the three WBTC vault types to zero, for the December 3, 2026 Executive Vote.</description></item>
-<item><title>LEGO Grant Proposal: RoundBeat for Lido community stakers (lido)</title><link>https://digest.fu.observer/p/lido-lego-grant-proposal-roundbeat-for-lido-community-stakers--12231.html</link>
-<guid isPermaLink="false">forum-lido-12231</guid><pubDate>Thu, 26 Nov 2026 11:20:50 +0000</pubDate>
-<description>A LEGO grant request of $9,950 for 12 months to give small Lido CSM operators free access to a validator monitoring and alert service, plus two new views.</description></item>
-<item><title>[ARFC] Sentora Externally Curated Hub &amp; Spoke Framework on Aave V4: Tempo OUSD Instance (aave)</title><link>https://digest.fu.observer/p/aave-arfc-sentora-externally-curated-hub-spoke-framework-on-aave-v4-tempo-ousd-i--26510.html</link>
-<guid isPermaLink="false">forum-aave-26510</guid><pubDate>Wed, 25 Nov 2026 23:19:54 +0000</pubDate>
-<description>An ARFC proposes a Sentora-curated Aave V4 Hub on the Tempo network where OUSD is the only borrowable asset, with BTC wrappers and PRIME as launch collateral.</description></item>
 </channel></rss>

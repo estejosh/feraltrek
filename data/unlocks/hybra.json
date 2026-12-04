@@ -2,7 +2,7 @@
   "slug": "hybra",
   "name": "Hybra",
   "price_id": "hyperliquid:0x067b0c72aa4c6bd3bfefff443c536dcd6a25a9c8",
-  "max_supply": 2256500757.64567,
+  "max_supply": 2273935750.069214,
   "link": "https://defillama.com/unlocks/hybra",
   "source": "https://defillama-datasets.llama.fi/emissions/hybra",
   "events": [
@@ -12,10 +12,10 @@
       "tokens": 180000000.0,
       "groups": "Uncategorized",
       "type": "cliff",
-      "usd": 36163.85,
-      "pct_of_max": 7.977
+      "usd": 32051.73,
+      "pct_of_max": 7.916
     }
   ],
-  "price_usd": 0.00020091025274522178,
-  "fetched": "2026-12-02"
+  "price_usd": 0.00017806516859153067,
+  "fetched": "2026-12-04"
 }

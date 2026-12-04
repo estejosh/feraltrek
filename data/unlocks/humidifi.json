@@ -7,21 +7,12 @@
   "source": "https://defillama-datasets.llama.fi/emissions/humidifi",
   "events": [
     {
-      "ts": 1796276916,
-      "date": "2026-12-03",
-      "tokens": 192500000.0,
-      "groups": "insiders, ecosystem",
-      "type": "cliff",
-      "usd": 6994260.77,
-      "pct_of_max": 19.25
-    },
-    {
       "ts": 1812055374,
       "date": "2027-06-03",
       "tokens": 192500000.0,
       "groups": "insiders, ecosystem",
       "type": "cliff",
-      "usd": 6994260.77,
+      "usd": 6842583.44,
       "pct_of_max": 19.25
     },
     {
@@ -30,10 +21,10 @@
       "tokens": 192500000.0,
       "groups": "insiders, ecosystem",
       "type": "cliff",
-      "usd": 6994260.77,
+      "usd": 6842583.44,
       "pct_of_max": 19.25
     }
   ],
-  "price_usd": 0.0363338222,
-  "fetched": "2026-12-02"
+  "price_usd": 0.035545888,
+  "fetched": "2026-12-04"
 }

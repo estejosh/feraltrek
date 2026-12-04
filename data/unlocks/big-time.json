@@ -7,21 +7,12 @@
   "source": "https://defillama-datasets.llama.fi/emissions/big-time",
   "events": [
     {
-      "ts": 1796256000,
-      "date": "2026-12-03",
-      "tokens": 600000000.0,
-      "groups": "farming, noncirculating",
-      "type": "cliff",
-      "usd": 2433639.53,
-      "pct_of_max": 12.0
-    },
-    {
       "ts": 1803808719,
       "date": "2027-02-28",
       "tokens": 20000000.0,
       "groups": "farming",
       "type": "cliff",
-      "usd": 81121.32,
+      "usd": 104191.39,
       "pct_of_max": 0.4
     },
     {
@@ -30,7 +21,7 @@
       "tokens": 20000000.0,
       "groups": "farming",
       "type": "cliff",
-      "usd": 81121.32,
+      "usd": 104191.39,
       "pct_of_max": 0.4
     },
     {
@@ -39,7 +30,7 @@
       "tokens": 20000000.0,
       "groups": "farming",
       "type": "cliff",
-      "usd": 81121.32,
+      "usd": 104191.39,
       "pct_of_max": 0.4
     },
     {
@@ -48,10 +39,10 @@
       "tokens": 20000000.0,
       "groups": "farming",
       "type": "cliff",
-      "usd": 81121.32,
+      "usd": 104191.39,
       "pct_of_max": 0.4
     }
   ],
-  "price_usd": 0.0040560658850000006,
-  "fetched": "2026-12-02"
+  "price_usd": 0.005209569400000001,
+  "fetched": "2026-12-04"
 }

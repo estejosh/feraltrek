@@ -1,0 +1,16 @@
+{
+  "id": "forum-aave-26641",
+  "space": "aave",
+  "title": "Risk Stewards: Cap and IRM Changes on Aave V3 / 2026.12.03",
+  "headline": "LlamaRisk says it will lower borrow caps for USDC and USDT and the supply cap for sUSDe on Aave V3 Core, and raise the optimal usage ratio for mUSD on Aave V3 Monad, through the Risk Steward process.",
+  "summary": "LlamaRisk's latest review of Aave V3 reserves recommends these changes: on Aave V3 Core, the USDC borrow cap goes from 3.7B to 3.5B, the USDT borrow cap from 2.8B to 2.7B, and the sUSDe supply cap from 230M to 215M. On Aave V3 Monad, the mUSD optimal usage ratio goes from 89% to 90%, with base rate and slopes unchanged. The post gives current utilization: USDC borrows are about 3.16B against the cap (85.4%), USDT about 2.30B (82.1%), and sUSDe supply 214.4M against 230M (93.2%). After the change, cap utilization would be roughly 90.3% for USDC, 85.2% for USDT and 99.7% for sUSDe. For mUSD, supply is about 61.5M against 51.3M of debt (83.4% utilization); the post says the variable borrow rate at current utilization would move from 4.68% to 4.63% APR and the supply rate from 3.51% to 3.48%, while withdrawal buffer at the optimal point falls by about 0.6M. It notes about 99.9% of mUSD supply is held by the mUSD Vault. LlamaRisk states it will implement the updates via the Risk Steward process, so this is a notice rather than a vote. It discloses it is funded in part by the Aave DAO.",
+  "risk_flags": [
+    "cap reductions on USDC, USDT, sUSDe",
+    "sUSDe supply cap would be about 99.7% utilized",
+    "mUSD supply concentrated in one vault (~99.9%)",
+    "implemented via Risk Stewards, no DAO vote"
+  ],
+  "url": "https://governance.aave.com/t/risk-stewards-cap-and-irm-changes-on-aave-v3-2026-12-03/26641",
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-04"
+}

@@ -7,15 +7,6 @@
   "source": "https://defillama-datasets.llama.fi/emissions/equilibre",
   "events": [
     {
-      "ts": 1796263005,
-      "date": "2026-12-03",
-      "tokens": 241200.0,
-      "groups": "Uncategorized",
-      "type": "linear",
-      "usd": "",
-      "pct_of_max": 0.12
-    },
-    {
       "ts": 1796867805,
       "date": "2026-12-10",
       "tokens": 238800.0,
@@ -530,5 +521,5 @@
     }
   ],
   "price_usd": "",
-  "fetched": "2026-12-02"
+  "fetched": "2026-12-04"
 }

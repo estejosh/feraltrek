@@ -1,0 +1,16 @@
+{
+  "id": "forum-sky-28575",
+  "space": "sky",
+  "title": "Revitalizing Sky as a DAO and making it a profit machine",
+  "headline": "A community member proposes leadership, communication, transparency and financial-policy changes for Sky, including Speaker roles, a buyback reserve, lower backstop capital targets and more income-focused direction for the Stars.",
+  "summary": "The author argues Sky is nearing the end of the Laniakea plan and sets out four areas of change. Leadership: elect a Central Speaker and Vice-Speaker, give Sky a more active role in governing the Stars, and rebuild the website to show USDS deposit products up front. Communication: resume monthly stakeholder meetings, appoint a community manager, create channels for ranked delegates, and require that no major holder control more than one of the 6 Ranked Delegates. Transparency: track capital lent through large token holders and affiliates and publish loans above $1M, publish an organization chart, and review each Star, reclaiming funds from ones that have failed. Financial policy: send half of the Step 2 Allocation (about $2.9M total, $1.45M per month by the post's figures) to a separate buyback reserve triggered by a fall of more than 10% in 24 hours; lower the share of deposits held in USDC at Coinbase from over 40% to about 20% and publish estimated withdrawal times; and lower the Aggregate Backstop Capital phase-out start from $125M to $100M and floor from $150M to $125M, noting the current figure is $96.3M. The post also discusses staking allocation. Open questions include how the Stars' non-public agreements affect reviews and how the proposed targets would be enforced.",
+  "risk_flags": [
+    "changes backstop capital targets",
+    "reserves treasury allocation for buybacks",
+    "proposes governance role changes",
+    "community proposal, not yet a formal vote"
+  ],
+  "url": "https://forum.sky.money/t/revitalizing-sky-as-a-dao-and-making-it-a-profit-machine/28575",
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-04"
+}

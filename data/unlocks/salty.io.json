@@ -7,24 +7,6 @@
   "source": "https://defillama-datasets.llama.fi/emissions/salty.io",
   "events": [
     {
-      "ts": 1796299139,
-      "date": "2026-12-03",
-      "tokens": 316.8,
-      "groups": "liquidity",
-      "type": "linear",
-      "usd": 0.03,
-      "pct_of_max": 0.0
-    },
-    {
-      "ts": 1796385539,
-      "date": "2026-12-04",
-      "tokens": 314.5,
-      "groups": "liquidity",
-      "type": "linear",
-      "usd": 0.03,
-      "pct_of_max": 0.0
-    },
-    {
       "ts": 1796471939,
       "date": "2026-12-05",
       "tokens": 312.2,
@@ -228,7 +210,7 @@
       "tokens": 137364.49,
       "groups": "farming, liquidity",
       "type": "linear",
-      "usd": 12.43,
+      "usd": 12.42,
       "pct_of_max": 0.137
     },
     {
@@ -545,8 +527,26 @@
       "type": "linear",
       "usd": 12.11,
       "pct_of_max": 0.134
+    },
+    {
+      "ts": 1801483139,
+      "date": "2027-02-01",
+      "tokens": 201.74,
+      "groups": "liquidity",
+      "type": "linear",
+      "usd": 0.02,
+      "pct_of_max": 0.0
+    },
+    {
+      "ts": 1801569539,
+      "date": "2027-02-02",
+      "tokens": 200.17,
+      "groups": "liquidity",
+      "type": "linear",
+      "usd": 0.02,
+      "pct_of_max": 0.0
     }
   ],
-  "price_usd": 9.0456150522994e-05,
-  "fetched": "2026-12-02"
+  "price_usd": 9.0446742417783e-05,
+  "fetched": "2026-12-04"
 }

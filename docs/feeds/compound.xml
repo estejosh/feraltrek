@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: compound</title><link>https://digest.fu.observer/</link>
 <description>Token unlock calendar and new DAO governance proposals, summarized in plain English. Data only, not advice.</description>
-<lastBuildDate>Thu, 03 Dec 2026 13:00:09 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 12:58:27 +0000</lastBuildDate>
+<item><title>Community Multi-sig Update Thread (compound)</title><link>https://digest.fu.observer/p/compound-community-multi-sig-update-thread-d-8320.html</link>
+<guid isPermaLink="false">forum-compound-8320</guid><pubDate>Thu, 03 Dec 2026 21:37:56 +0000</pubDate>
+<description>The Compound Community Multi-sig completed a signer update on all 11 chains, adding two signers and moving to a 5-of-11 threshold structure.</description></item>
 <item><title>Compound x Immunefi Year 3 Renewal (compound)</title><link>https://digest.fu.observer/p/compound-compound-x-immunefi-year-3-renewal-d-8316.html</link>
 <guid isPermaLink="false">forum-compound-8316</guid><pubDate>Wed, 02 Dec 2026 18:02:14 +0000</pubDate>
 <description>Immunefi proposes renewing Compound&#x27;s bug bounty and triage program for one year at a fixed $60,375 fee, with Compound V4 added to scope once deployed.</description></item>

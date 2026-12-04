@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: lido</title><link>https://digest.fu.observer/</link>
 <description>Token unlock calendar and new DAO governance proposals, summarized in plain English. Data only, not advice.</description>
-<lastBuildDate>Thu, 03 Dec 2026 13:00:09 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 12:58:27 +0000</lastBuildDate>
+<item><title>Decouple Optimism stETH rate updates from Accounting Oracle report execution (lido)</title><link>https://digest.fu.observer/p/lido-decouple-optimism-steth-rate-updates-from-accounting-oracle-report-executio--12257.html</link>
+<guid isPermaLink="false">forum-lido-12257</guid><pubDate>Thu, 03 Dec 2026 15:44:34 +0000</pubDate>
+<description>A post proposes moving Optimism&#x27;s stETH rate updates to a separate automated workflow instead of sending them with every Lido Accounting Oracle report.</description></item>
+<item><title>No Drama DAO: Optimistic Off-Chain Governance Framework (lido)</title><link>https://digest.fu.observer/p/lido-no-drama-dao-optimistic-off-chain-governance-framework--12255.html</link>
+<guid isPermaLink="false">forum-lido-12255</guid><pubDate>Thu, 03 Dec 2026 13:44:14 +0000</pubDate>
+<description>A proposal would let the Lido DAO give committees a standing mandate to make routine, low-risk decisions, with a forum period and a 3-day off-chain objection vote that blocks a decision only if 5M LDO objects.</description></item>
 <item><title>LEGO Grant Proposal: DVTEE (lido)</title><link>https://digest.fu.observer/p/lido-lego-grant-proposal-dvtee--12251.html</link>
 <guid isPermaLink="false">forum-lido-12251</guid><pubDate>Tue, 01 Dec 2026 22:07:36 +0000</pubDate>
 <description>Obol proposes a LEGO grant for DVTEE, a remote signer for distributed validators that keeps key shares inside AMD SEV-SNP hardware enclaves.</description></item>

@@ -1,0 +1,14 @@
+{
+  "id": "forum-compound-8320",
+  "space": "compound",
+  "title": "Community Multi-sig Update Thread",
+  "headline": "The Compound Community Multi-sig completed a signer update on all 11 chains, adding two signers and moving to a 5-of-11 threshold structure.",
+  "summary": "The post says the Community Multi-sig, the emergency body for Compound, finished a signer update on December 2nd, 2026 across all 11 chains. Doo (Compound Foundation) and Arana Digital joined as signers, and ChainSecurity moved to a new address. The threshold stays at 5 and the multi-sig moved from 5-of-9 to 5-of-11; the post says the two signers were added to increase global availability to respond to incidents, and each new address was confirmed with a signed message. The post describes the multi-sig as a Safe holding the Pause Guardian role, which COMP token-holders assign, plus roles granted by governance: Proposal Guardian (cancel a proposal before execution, extended to February 28th, 2030 in Proposal 538), Whitelist Guardian (allow an account to submit proposals without meeting the COMP threshold, with no voting power) and Compound v2 pause and borrow-cap powers. It states the multi-sig cannot upgrade contracts, move user funds or spend from the DAO treasury. The thread lists current signers, per-chain Safe addresses and notes that several chains only have deprecated markets. Future changes to signers, threshold, roles or deployments will be posted in this thread.",
+  "risk_flags": [
+    "emergency pause and proposal-cancel powers",
+    "signer set changed"
+  ],
+  "url": "https://www.comp.xyz/t/community-multi-sig-update-thread/8320",
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-04"
+}

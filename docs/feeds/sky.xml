@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: sky</title><link>https://digest.fu.observer/</link>
 <description>Token unlock calendar and new DAO governance proposals, summarized in plain English. Data only, not advice.</description>
-<lastBuildDate>Thu, 03 Dec 2026 13:00:09 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 12:58:27 +0000</lastBuildDate>
+<item><title>Revitalizing Sky as a DAO and making it a profit machine (sky)</title><link>https://digest.fu.observer/p/sky-revitalizing-sky-as-a-dao-and-making-it-a-profit-machine--28575.html</link>
+<guid isPermaLink="false">forum-sky-28575</guid><pubDate>Thu, 03 Dec 2026 17:42:23 +0000</pubDate>
+<description>A community member proposes leadership, communication, transparency and financial-policy changes for Sky, including Speaker roles, a buyback reserve, lower backstop capital targets and more income-focused direction for the Stars.</description></item>
+<item><title>Executive Spell Delay - Anticipated Publication December 4 (sky)</title><link>https://digest.fu.observer/p/sky-executive-spell-delay-anticipated-publication-december-4--28573.html</link>
+<guid isPermaLink="false">forum-sky-28573</guid><pubDate>Thu, 03 Dec 2026 16:28:14 +0000</pubDate>
+<description>The December 3 Sky Executive Vote has been postponed and is expected to be published on Friday, December 4.</description></item>
 <item><title>Post-Mortem for Immunefi bug report #91504 (sky)</title><link>https://digest.fu.observer/p/sky-post-mortem-for-immunefi-bug-report-91504--28570.html</link>
 <guid isPermaLink="false">forum-sky-28570</guid><pubDate>Thu, 03 Dec 2026 03:41:33 +0000</pubDate>
 <description>A post-mortem on a September 2026 report that Sky&#x27;s indexer could attribute staking balances to the zero address, overstating one delegate&#x27;s total by about 31.8 million SKY; fixed in late September.</description></item>
@@ -145,10 +151,4 @@
 <item><title>Atlas Edit Weekly Cycle Proposal - Week Of 2026-11-09 (sky)</title><link>https://digest.fu.observer/p/sky-atlas-edit-weekly-cycle-proposal-week-of-2026-11-09--28389.html</link>
 <guid isPermaLink="false">forum-sky-28389</guid><pubDate>Sat, 07 Nov 2026 19:29:43 +0000</pubDate>
 <description>Core GovOps submits the weekly Atlas Edit proposal for the week of 2026-11-09: edits include adding weETH as Morpho vault collateral with a 60,000 weETH cap, new Morpho vault governance rules, and monthly grants to the Spark and Grove foundations.</description></item>
-<item><title>PSM-GUSD-A and PSM-PAX-A housekeeping (sky)</title><link>https://digest.fu.observer/p/sky-psm-gusd-a-and-psm-pax-a-housekeeping--28373.html</link>
-<guid isPermaLink="false">forum-sky-28373</guid><pubDate>Mon, 02 Nov 2026 17:12:36 +0000</pubDate>
-<description>Sidestream proposes a core spell to fully offboard two inactive legacy PSM collateral types (PSM-GUSD-A and PSM-PAX-A) from Sky&#x27;s on-chain records.</description></item>
-<item><title>Risk Month in Review: October 2026 (sky)</title><link>https://digest.fu.observer/p/sky-risk-month-in-review-october-2026--28372.html</link>
-<guid isPermaLink="false">forum-sky-28372</guid><pubDate>Mon, 02 Nov 2026 13:22:41 +0000</pubDate>
-<description>BA Labs&#x27; October report covers a Stability Scope parameter change, stUSDS keeper rate settings and Treasury Management Function figures for the Sky Ecosystem.</description></item>
 </channel></rss>

@@ -12,7 +12,7 @@
       "tokens": 9128187.0,
       "groups": "Uncategorized",
       "type": "cliff",
-      "usd": 987244.77,
+      "usd": 917811.23,
       "pct_of_max": 0.913
     },
     {
@@ -21,7 +21,7 @@
       "tokens": 9128187.0,
       "groups": "Uncategorized",
       "type": "cliff",
-      "usd": 987244.77,
+      "usd": 917811.23,
       "pct_of_max": 0.913
     },
     {
@@ -30,7 +30,7 @@
       "tokens": 66490561.0,
       "groups": "Uncategorized",
       "type": "cliff",
-      "usd": 7191182.48,
+      "usd": 6685422.18,
       "pct_of_max": 6.649
     },
     {
@@ -39,7 +39,7 @@
       "tokens": 9128187.0,
       "groups": "Uncategorized",
       "type": "cliff",
-      "usd": 987244.77,
+      "usd": 917811.23,
       "pct_of_max": 0.913
     },
     {
@@ -48,7 +48,7 @@
       "tokens": 9128187.0,
       "groups": "Uncategorized",
       "type": "cliff",
-      "usd": 987244.77,
+      "usd": 917811.23,
       "pct_of_max": 0.913
     },
     {
@@ -57,7 +57,7 @@
       "tokens": 9128187.0,
       "groups": "Uncategorized",
       "type": "cliff",
-      "usd": 987244.77,
+      "usd": 917811.23,
       "pct_of_max": 0.913
     },
     {
@@ -66,7 +66,7 @@
       "tokens": 61315432.0,
       "groups": "Uncategorized",
       "type": "cliff",
-      "usd": 6631474.51,
+      "usd": 6165078.82,
       "pct_of_max": 6.132
     },
     {
@@ -75,7 +75,7 @@
       "tokens": 19958654.0,
       "groups": "Uncategorized",
       "type": "cliff",
-      "usd": 2158596.96,
+      "usd": 2006781.51,
       "pct_of_max": 1.996
     },
     {
@@ -84,7 +84,7 @@
       "tokens": 19958654.0,
       "groups": "Uncategorized",
       "type": "cliff",
-      "usd": 2158596.96,
+      "usd": 2006781.51,
       "pct_of_max": 1.996
     },
     {
@@ -93,7 +93,7 @@
       "tokens": 19958654.0,
       "groups": "Uncategorized",
       "type": "cliff",
-      "usd": 2158596.96,
+      "usd": 2006781.51,
       "pct_of_max": 1.996
     },
     {
@@ -102,7 +102,7 @@
       "tokens": 19958654.0,
       "groups": "Uncategorized",
       "type": "cliff",
-      "usd": 2158596.96,
+      "usd": 2006781.51,
       "pct_of_max": 1.996
     },
     {
@@ -111,10 +111,10 @@
       "tokens": 19958654.0,
       "groups": "Uncategorized",
       "type": "cliff",
-      "usd": 2158596.96,
+      "usd": 2006781.51,
       "pct_of_max": 1.996
     }
   ],
-  "price_usd": 0.108153433725,
-  "fetched": "2026-12-02"
+  "price_usd": 0.100546936,
+  "fetched": "2026-12-04"
 }

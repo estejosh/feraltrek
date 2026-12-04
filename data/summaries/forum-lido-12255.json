@@ -1,0 +1,15 @@
+{
+  "id": "forum-lido-12255",
+  "space": "lido",
+  "title": "No Drama DAO: Optimistic Off-Chain Governance Framework",
+  "headline": "A proposal would let the Lido DAO give committees a standing mandate to make routine, low-risk decisions, with a forum period and a 3-day off-chain objection vote that blocks a decision only if 5M LDO objects.",
+  "summary": "The framework is meant to reduce voting fatigue and delay for recurring, low-risk decisions. First, the DAO would approve a committee mandate through a regular DAO-wide Snapshot vote, naming the committee and the scope of eligible decisions. After that, the committee would post an eligible proposal on the forum for at least 7 days, then launch an objection vote in a dedicated Snapshot subspace outside the regular cadence. The vote runs 3 days; if objecting LDO voting power reaches 5M LDO the proposal is objected to, otherwise it may proceed. If objected to, the committee may revise and relaunch or escalate to a regular Snapshot vote. Vote-creation permissions would be limited to DAO Ops operational addresses and the relevant committee multisigs, to be published before first use. Objection votes could not be used to materially expand a mandate, create new material financial obligations outside an approved budget, change DAO governance processes, or require on-chain execution unless the mandate explicitly allows it. The post compares the idea to Easy Track and cites past board appointments as examples that could have fit, noting board approval would still be required and bylaws would need to recognize the objection vote. It is not retroactive. Open questions include which committees get mandates and bylaw changes.",
+  "risk_flags": [
+    "changes how DAO decisions are approved",
+    "5M LDO objection threshold",
+    "depends on later mandate votes and bylaw changes"
+  ],
+  "url": "https://research.lido.fi/t/no-drama-dao-optimistic-off-chain-governance-framework/12255",
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-04"
+}

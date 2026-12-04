@@ -1,0 +1,14 @@
+{
+  "id": "forum-lido-12257",
+  "space": "lido",
+  "title": "Decouple Optimism stETH rate updates from Accounting Oracle report execution",
+  "headline": "A post proposes moving Optimism's stETH rate updates to a separate automated workflow instead of sending them with every Lido Accounting Oracle report.",
+  "summary": "Under LIP-22, each Accounting Oracle report triggers a cross-chain message carrying the latest stETH per wstETH rate to Optimism. The post proposes that the Network Expansion Committee support a separate automated workflow that calls pushTokenRate() independently of report execution. The source of the rate would stay the same and holders would not need to act. As motivation it says that as of 3 December 2026, 62.59 of the 14,404 wstETH bridged to Optimism (0.43%) backed rebasing stETH, and that decoupling would make oracle report execution safer by removing its dependency on the Optimism messaging path and move gas costs outside the report transaction ahead of the Glamsterdam gas repricing. For implementation, the DAO would make one Ethereum mainnet call to the TokenRateNotifier contract, removeObserver, to remove the Optimism rate pusher from the observer list. The post does not say how the separate automation would be funded.",
+  "risk_flags": [
+    "touches Accounting Oracle report path",
+    "requires an on-chain DAO call"
+  ],
+  "url": "https://research.lido.fi/t/decouple-optimism-steth-rate-updates-from-accounting-oracle-report-execution/12257",
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-04"
+}

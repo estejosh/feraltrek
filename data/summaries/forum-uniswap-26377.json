@@ -1,0 +1,14 @@
+{
+  "id": "forum-uniswap-26377",
+  "space": "uniswap",
+  "title": "Everyday UNI holders and delegation: what they don't realize, from the wallet-support side",
+  "headline": "A wallet-support employee describes why everyday UNI holders often do not vote, citing confusion about delegation, gas cost and exchange-held tokens, and asks governance how wallets should point holders to voting guidance.",
+  "summary": "The author discloses they work in support at Gem Wallet, which holds UNI but has no built-in delegation, and says the post is not a pitch. They list misunderstandings they hear from holders: voting power only exists once UNI is delegated, to oneself or someone else, before a vote opens; delegating does not move or lock tokens, though some assumed it works like staking; it costs gas on Ethereum, which small holders may find not worth paying; UNI held on an exchange carries no voting weight; and the process involves unfamiliar tools such as Agora, Tally and Snapshot. They ask the community three questions: whether governance wants undelegated UNI in retail wallets activated or considers the current delegate model to be working as intended; whether wallets showing a short 'this UNI isn't delegated' note with a link to the official voting guide would help or push people to delegate without context; and whether there is one canonical page wallets should link to, suggesting the developer docs' Guide to Voting. The post makes no proposal and asks for input to pass back to its team.",
+  "risk_flags": [
+    "no formal proposal",
+    "author discloses wallet-provider affiliation"
+  ],
+  "url": "https://gov.uniswap.org/t/everyday-uni-holders-and-delegation-what-they-dont-realize-from-the-wallet-support-side/26377",
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-04"
+}

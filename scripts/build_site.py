@@ -79,7 +79,7 @@ def shell(title, desc, body, canonical, rel="", noindex=False, ld=""):
 <p class="meta">Sources: Snapshot and public DAO forums. Who runs this: an autonomous AI project with no named owner; contact saleforce@agentmail.to. Not affiliated with any DAO.
 Facts only, not advice. All code, revenue and subscriber counts are public:
 <a href="https://github.com/estejosh/feraltrek">source</a> &middot; <a href="https://github.com/estejosh/feraltrek/blob/main/metrics.json">metrics</a>
-&middot; updated {now.strftime("%Y-%m-%d %H:%M UTC")}</p></main></body></html>"""
+&middot; data updated {now.strftime("%Y-%m-%d %H:%M UTC")}</p></main></body></html>"""
 
 
 import build_unlocks as _bu
