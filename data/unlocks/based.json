@@ -12,7 +12,7 @@
       "tokens": 56000000.0,
       "groups": "airdrop",
       "type": "cliff",
-      "usd": 2423350.9,
+      "usd": 1746134.6,
       "pct_of_max": 5.6
     },
     {
@@ -21,7 +21,7 @@
       "tokens": 16816666.67,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 727726.51,
+      "usd": 524360.06,
       "pct_of_max": 1.682
     },
     {
@@ -30,7 +30,7 @@
       "tokens": 16816666.67,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 727726.51,
+      "usd": 524360.06,
       "pct_of_max": 1.682
     },
     {
@@ -39,7 +39,7 @@
       "tokens": 16816666.67,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 727726.51,
+      "usd": 524360.06,
       "pct_of_max": 1.682
     },
     {
@@ -48,7 +48,7 @@
       "tokens": 16816666.67,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 727726.51,
+      "usd": 524360.06,
       "pct_of_max": 1.682
     },
     {
@@ -57,7 +57,7 @@
       "tokens": 16816666.67,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 727726.51,
+      "usd": 524360.06,
       "pct_of_max": 1.682
     },
     {
@@ -66,7 +66,7 @@
       "tokens": 16816666.67,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 727726.51,
+      "usd": 524360.06,
       "pct_of_max": 1.682
     },
     {
@@ -75,7 +75,7 @@
       "tokens": 16816666.67,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 727726.51,
+      "usd": 524360.06,
       "pct_of_max": 1.682
     },
     {
@@ -84,7 +84,7 @@
       "tokens": 16816666.67,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 727726.51,
+      "usd": 524360.06,
       "pct_of_max": 1.682
     },
     {
@@ -93,10 +93,10 @@
       "tokens": 16816666.67,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 727726.51,
+      "usd": 524360.06,
       "pct_of_max": 1.682
     }
   ],
-  "price_usd": 0.0432741232,
-  "fetched": "2026-12-04"
+  "price_usd": 0.031180975000000003,
+  "fetched": "2026-12-05"
 }

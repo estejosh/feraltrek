@@ -2,7 +2,7 @@
   "slug": "eigencloud",
   "name": "EigenCloud",
   "price_id": "ethereum:0xec53bF9167f50cDEB3Ae105f56099aaaB9061F83",
-  "max_supply": 1590754304.6721053,
+  "max_supply": 1590824297.586121,
   "link": "https://defillama.com/unlocks/eigencloud",
   "source": "https://defillama-datasets.llama.fi/emissions/eigencloud",
   "events": [
@@ -12,7 +12,7 @@
       "tokens": 36820227.0,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 3190104.47,
+      "usd": 2347657.67,
       "pct_of_max": 2.315
     },
     {
@@ -21,7 +21,7 @@
       "tokens": 36820227.0,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 3190104.47,
+      "usd": 2347657.67,
       "pct_of_max": 2.315
     },
     {
@@ -30,7 +30,7 @@
       "tokens": 36820227.0,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 3190104.47,
+      "usd": 2347657.67,
       "pct_of_max": 2.315
     },
     {
@@ -39,7 +39,7 @@
       "tokens": 36820227.0,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 3190104.47,
+      "usd": 2347657.67,
       "pct_of_max": 2.315
     },
     {
@@ -48,7 +48,7 @@
       "tokens": 36820227.0,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 3190104.47,
+      "usd": 2347657.67,
       "pct_of_max": 2.315
     },
     {
@@ -57,7 +57,7 @@
       "tokens": 36820227.0,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 3190104.47,
+      "usd": 2347657.67,
       "pct_of_max": 2.315
     },
     {
@@ -66,7 +66,7 @@
       "tokens": 36820227.0,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 3190104.47,
+      "usd": 2347657.67,
       "pct_of_max": 2.315
     },
     {
@@ -75,10 +75,10 @@
       "tokens": 36820227.0,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 3190104.47,
+      "usd": 2347657.67,
       "pct_of_max": 2.315
     }
   ],
-  "price_usd": 0.08664,
-  "fetched": "2026-12-04"
+  "price_usd": 0.06376,
+  "fetched": "2026-12-05"
 }

@@ -1,0 +1,14 @@
+{
+  "id": "forum-lido-12260",
+  "space": "lido",
+  "title": "Raising the consolidation sanity limit",
+  "url": "https://research.lido.fi/t/raising-the-consolidation-sanity-limit/12260",
+  "headline": "A proposal to raise Lido's daily validator-consolidation sanity limit from 93,375 ETH to 148,275 ETH so a correct Accounting Oracle report is not rejected.",
+  "summary": "The post explains that a safety check in the OracleReportSanityChecker caps how much ETH the daily Accounting Oracle report may attribute to validator consolidations. The current value of 93,375 ETH per day was sized for 44 million ETH of total active stake. The post says active stake is now about 44.38 million ETH, so the network consolidation limit of 94,725 ETH per day is above Lido's cap, and if consolidations used the full network limit in one accounting frame the report would fail the check and could not be submitted until the DAO raises it. It proposes 148,275 ETH per day, the figure for 60 million ETH of active stake, and shows the arithmetic. No contract code changes are involved. The vote item would grant the role that sets the limit to the Aragon Agent, call the setter with 148275, and revoke the role. The post says consolidation speed is unchanged, the other report checks stay as they are, and the exited-validators bound widens from 301,950 to 411,750 ETH per day. It notes the limit is expected to be re-sized again with the Glamsterdam release. Open questions: none stated.",
+  "risk_flags": [
+    "changes an oracle sanity-check parameter",
+    "on-chain vote item with role grant and revoke"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-05"
+}

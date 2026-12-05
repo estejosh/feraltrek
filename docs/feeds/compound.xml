@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: compound</title><link>https://digest.fu.observer/</link>
 <description>Token unlock calendar and new DAO governance proposals, summarized in plain English. Data only, not advice.</description>
-<lastBuildDate>Fri, 04 Dec 2026 12:58:27 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 12:56:19 +0000</lastBuildDate>
+<item><title>Comet V3 Service Patch #2 (v1.2.2) (compound)</title><link>https://digest.fu.observer/p/compound-comet-v3-service-patch-2-v1-2-2-d-8326.html</link>
+<guid isPermaLink="false">forum-compound-8326</guid><pubDate>Fri, 04 Dec 2026 14:58:56 +0000</pubDate>
+<description>The Woof team describes Service Patch #2 for Compound&#x27;s Comet markets, which fixes a rare interest-index overflow risk and makes collateral lists upgradable to cut proposal gas costs.</description></item>
 <item><title>Community Multi-sig Update Thread (compound)</title><link>https://digest.fu.observer/p/compound-community-multi-sig-update-thread-d-8320.html</link>
 <guid isPermaLink="false">forum-compound-8320</guid><pubDate>Thu, 03 Dec 2026 21:37:56 +0000</pubDate>
 <description>The Compound Community Multi-sig completed a signer update on all 11 chains, adding two signers and moving to a 5-of-11 threshold structure.</description></item>

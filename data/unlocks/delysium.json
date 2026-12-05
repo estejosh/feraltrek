@@ -12,7 +12,7 @@
       "tokens": 34375000.0,
       "groups": "noncirculating",
       "type": "cliff",
-      "usd": 89185.69,
+      "usd": 76865.93,
       "pct_of_max": 1.146
     },
     {
@@ -21,7 +21,7 @@
       "tokens": 25000000.0,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 64862.32,
+      "usd": 55902.49,
       "pct_of_max": 0.833
     },
     {
@@ -30,7 +30,7 @@
       "tokens": 34375000.0,
       "groups": "noncirculating",
       "type": "cliff",
-      "usd": 89185.69,
+      "usd": 76865.93,
       "pct_of_max": 1.146
     },
     {
@@ -39,7 +39,7 @@
       "tokens": 25000000.0,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 64862.32,
+      "usd": 55902.49,
       "pct_of_max": 0.833
     },
     {
@@ -48,7 +48,7 @@
       "tokens": 34375000.0,
       "groups": "noncirculating",
       "type": "cliff",
-      "usd": 89185.69,
+      "usd": 76865.93,
       "pct_of_max": 1.146
     },
     {
@@ -57,7 +57,7 @@
       "tokens": 25000000.0,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 64862.32,
+      "usd": 55902.49,
       "pct_of_max": 0.833
     },
     {
@@ -66,7 +66,7 @@
       "tokens": 34375000.0,
       "groups": "noncirculating",
       "type": "cliff",
-      "usd": 89185.69,
+      "usd": 76865.93,
       "pct_of_max": 1.146
     },
     {
@@ -75,7 +75,7 @@
       "tokens": 25000000.0,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 64862.32,
+      "usd": 55902.49,
       "pct_of_max": 0.833
     },
     {
@@ -84,7 +84,7 @@
       "tokens": 34375000.0,
       "groups": "noncirculating",
       "type": "cliff",
-      "usd": 89185.69,
+      "usd": 76865.93,
       "pct_of_max": 1.146
     },
     {
@@ -93,10 +93,10 @@
       "tokens": 25000000.0,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 64862.32,
+      "usd": 55902.49,
       "pct_of_max": 0.833
     }
   ],
-  "price_usd": 0.002594492793407429,
-  "fetched": "2026-12-04"
+  "price_usd": 0.002236099672682941,
+  "fetched": "2026-12-05"
 }

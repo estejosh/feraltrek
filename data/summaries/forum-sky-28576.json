@@ -1,0 +1,15 @@
+{
+  "id": "forum-sky-28576",
+  "space": "sky",
+  "title": "AEP-13 Adjusting ABC Turbo Floor to 1.5% target to 2x staking and 2x buybacks",
+  "url": "https://forum.sky.money/t/aep-13-adjusting-abc-turbo-floor-to-1-5-target-to-2x-staking-and-2x-buybacks/28576",
+  "headline": "A proposal at request-for-comment stage to lower the Aggregate Backstop Capital turbo-fill floor from 150 million to 100 million USDS, which the author says would double staking rewards and buybacks.",
+  "summary": "The author argues that the 1.5 percent of USDS supply target for the Aggregate Backstop Capital (ABC) was set when about 10 billion USDS was in issuance and implied 150 million, while issuance is now about 6.77 billion, making 100 million the figure that matches 1.5 percent. The post says the ABC currently holds 95.8 million USDS and receives more than 7 million a month on average, so a 100 million floor would be filled by the time the edit passes. Using last month's cycle as an example, the post shows the step 3 capital rising from about 7.44 million to about 14.88 million USDS, with staking rewards and buyback distributions each rising from about 3.35 million to about 6.70 million USDS and buyback and burn from about 0.74 million to about 1.49 million USDS. The author also says this would give a foundation more income and help repay stusds loans. It proposes editing Atlas section A.3.5.3.2.2 to change the floor from 150 to 100 million USDS, says the Core Facilitator could make the adjustment instead, in which case the author would withdraw the proposal, and says the pull request of edits will be added later. Open questions: the effect of a lower backstop target on risk coverage is not discussed in the post.",
+  "risk_flags": [
+    "changes treasury allocation floor",
+    "author's projections, not verified",
+    "edit text still to be added"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-05"
+}

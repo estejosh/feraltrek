@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: lido</title><link>https://digest.fu.observer/</link>
 <description>Token unlock calendar and new DAO governance proposals, summarized in plain English. Data only, not advice.</description>
-<lastBuildDate>Fri, 04 Dec 2026 12:58:27 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 12:56:19 +0000</lastBuildDate>
+<item><title>Raising the consolidation sanity limit (lido)</title><link>https://digest.fu.observer/p/lido-raising-the-consolidation-sanity-limit--12260.html</link>
+<guid isPermaLink="false">forum-lido-12260</guid><pubDate>Fri, 04 Dec 2026 15:47:06 +0000</pubDate>
+<description>A proposal to raise Lido&#x27;s daily validator-consolidation sanity limit from 93,375 ETH to 148,275 ETH so a correct Accounting Oracle report is not rejected.</description></item>
+<item><title>LEGO Grant Proposal: ledger-validator-signer, a validator signer inside a Ledger secure element (lido)</title><link>https://digest.fu.observer/p/lido-lego-grant-proposal-ledger-validator-signer-a-validator-signer-inside-a-led--12259.html</link>
+<guid isPermaLink="false">forum-lido-12259</guid><pubDate>Thu, 03 Dec 2026 20:54:40 +0000</pubDate>
+<description>A grant request of $30,000 to build an Ethereum validator signer that runs inside a Ledger Nano S Plus secure element and refuses slashable signatures even if the host computer is compromised.</description></item>
 <item><title>Decouple Optimism stETH rate updates from Accounting Oracle report execution (lido)</title><link>https://digest.fu.observer/p/lido-decouple-optimism-steth-rate-updates-from-accounting-oracle-report-executio--12257.html</link>
 <guid isPermaLink="false">forum-lido-12257</guid><pubDate>Thu, 03 Dec 2026 15:44:34 +0000</pubDate>
 <description>A post proposes moving Optimism&#x27;s stETH rate updates to a separate automated workflow instead of sending them with every Lido Accounting Oracle report.</description></item>

@@ -12,7 +12,7 @@
       "tokens": 2250000.0,
       "groups": "staking",
       "type": "cliff",
-      "usd": 907393.66,
+      "usd": 796627.97,
       "pct_of_max": 0.028
     },
     {
@@ -21,7 +21,7 @@
       "tokens": 2250000.0,
       "groups": "staking",
       "type": "cliff",
-      "usd": 907393.66,
+      "usd": 796627.97,
       "pct_of_max": 0.028
     },
     {
@@ -30,7 +30,7 @@
       "tokens": 2250000.0,
       "groups": "staking",
       "type": "cliff",
-      "usd": 907393.66,
+      "usd": 796627.97,
       "pct_of_max": 0.028
     },
     {
@@ -39,7 +39,7 @@
       "tokens": 2250000.0,
       "groups": "staking",
       "type": "cliff",
-      "usd": 907393.66,
+      "usd": 796627.97,
       "pct_of_max": 0.028
     },
     {
@@ -48,7 +48,7 @@
       "tokens": 2250000.0,
       "groups": "staking",
       "type": "cliff",
-      "usd": 907393.66,
+      "usd": 796627.97,
       "pct_of_max": 0.028
     },
     {
@@ -57,7 +57,7 @@
       "tokens": 2250000.0,
       "groups": "staking",
       "type": "cliff",
-      "usd": 907393.66,
+      "usd": 796627.97,
       "pct_of_max": 0.028
     },
     {
@@ -66,7 +66,7 @@
       "tokens": 2250000.0,
       "groups": "staking",
       "type": "cliff",
-      "usd": 907393.66,
+      "usd": 796627.97,
       "pct_of_max": 0.028
     },
     {
@@ -75,7 +75,7 @@
       "tokens": 2250000.0,
       "groups": "staking",
       "type": "cliff",
-      "usd": 907393.66,
+      "usd": 796627.97,
       "pct_of_max": 0.028
     },
     {
@@ -84,7 +84,7 @@
       "tokens": 2250000.0,
       "groups": "staking",
       "type": "cliff",
-      "usd": 907393.66,
+      "usd": 796627.97,
       "pct_of_max": 0.028
     },
     {
@@ -93,7 +93,7 @@
       "tokens": 2250000.0,
       "groups": "staking",
       "type": "cliff",
-      "usd": 907393.66,
+      "usd": 796627.97,
       "pct_of_max": 0.028
     },
     {
@@ -102,7 +102,7 @@
       "tokens": 2250000.0,
       "groups": "staking",
       "type": "cliff",
-      "usd": 907393.66,
+      "usd": 796627.97,
       "pct_of_max": 0.028
     },
     {
@@ -111,7 +111,7 @@
       "tokens": 2250000.0,
       "groups": "staking",
       "type": "cliff",
-      "usd": 907393.66,
+      "usd": 796627.97,
       "pct_of_max": 0.028
     },
     {
@@ -120,10 +120,10 @@
       "tokens": 2250000.0,
       "groups": "staking",
       "type": "cliff",
-      "usd": 907393.66,
+      "usd": 796627.97,
       "pct_of_max": 0.028
     }
   ],
-  "price_usd": 0.403286072,
-  "fetched": "2026-12-04"
+  "price_usd": 0.354056875,
+  "fetched": "2026-12-05"
 }

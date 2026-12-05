@@ -12,7 +12,7 @@
       "tokens": 10358083.67,
       "groups": "ecosystem, noncirculating",
       "type": "cliff",
-      "usd": 305512.71,
+      "usd": 219316.88,
       "pct_of_max": 1.036
     },
     {
@@ -21,7 +21,7 @@
       "tokens": 10358083.67,
       "groups": "ecosystem, noncirculating",
       "type": "cliff",
-      "usd": 305512.71,
+      "usd": 219316.88,
       "pct_of_max": 1.036
     },
     {
@@ -30,7 +30,7 @@
       "tokens": 10358083.67,
       "groups": "ecosystem, noncirculating",
       "type": "cliff",
-      "usd": 305512.71,
+      "usd": 219316.88,
       "pct_of_max": 1.036
     },
     {
@@ -39,7 +39,7 @@
       "tokens": 19668291.44,
       "groups": "privateSale, insiders, ecosystem",
       "type": "cliff",
-      "usd": 580118.21,
+      "usd": 416446.57,
       "pct_of_max": 1.967
     },
     {
@@ -48,7 +48,7 @@
       "tokens": 9166666.67,
       "groups": "noncirculating",
       "type": "cliff",
-      "usd": 270371.74,
+      "usd": 194090.42,
       "pct_of_max": 0.917
     },
     {
@@ -57,7 +57,7 @@
       "tokens": 19668291.44,
       "groups": "privateSale, insiders, ecosystem",
       "type": "cliff",
-      "usd": 580118.21,
+      "usd": 416446.57,
       "pct_of_max": 1.967
     },
     {
@@ -66,7 +66,7 @@
       "tokens": 9166666.67,
       "groups": "noncirculating",
       "type": "cliff",
-      "usd": 270371.74,
+      "usd": 194090.42,
       "pct_of_max": 0.917
     },
     {
@@ -75,7 +75,7 @@
       "tokens": 19668291.44,
       "groups": "privateSale, insiders, ecosystem",
       "type": "cliff",
-      "usd": 580118.21,
+      "usd": 416446.57,
       "pct_of_max": 1.967
     },
     {
@@ -84,7 +84,7 @@
       "tokens": 9166666.67,
       "groups": "noncirculating",
       "type": "cliff",
-      "usd": 270371.74,
+      "usd": 194090.42,
       "pct_of_max": 0.917
     },
     {
@@ -93,7 +93,7 @@
       "tokens": 19668291.44,
       "groups": "privateSale, insiders, ecosystem",
       "type": "cliff",
-      "usd": 580118.21,
+      "usd": 416446.57,
       "pct_of_max": 1.967
     },
     {
@@ -102,7 +102,7 @@
       "tokens": 9166666.67,
       "groups": "noncirculating",
       "type": "cliff",
-      "usd": 270371.74,
+      "usd": 194090.42,
       "pct_of_max": 0.917
     },
     {
@@ -111,7 +111,7 @@
       "tokens": 19668291.44,
       "groups": "privateSale, insiders, ecosystem",
       "type": "cliff",
-      "usd": 580118.21,
+      "usd": 416446.57,
       "pct_of_max": 1.967
     },
     {
@@ -120,7 +120,7 @@
       "tokens": 9166666.67,
       "groups": "noncirculating",
       "type": "cliff",
-      "usd": 270371.74,
+      "usd": 194090.42,
       "pct_of_max": 0.917
     },
     {
@@ -129,7 +129,7 @@
       "tokens": 19668291.44,
       "groups": "privateSale, insiders, ecosystem",
       "type": "cliff",
-      "usd": 580118.21,
+      "usd": 416446.57,
       "pct_of_max": 1.967
     },
     {
@@ -138,7 +138,7 @@
       "tokens": 9166666.67,
       "groups": "noncirculating",
       "type": "cliff",
-      "usd": 270371.74,
+      "usd": 194090.42,
       "pct_of_max": 0.917
     },
     {
@@ -147,7 +147,7 @@
       "tokens": 19668291.44,
       "groups": "privateSale, insiders, ecosystem",
       "type": "cliff",
-      "usd": 580118.21,
+      "usd": 416446.57,
       "pct_of_max": 1.967
     },
     {
@@ -156,7 +156,7 @@
       "tokens": 19668291.44,
       "groups": "privateSale, insiders, ecosystem",
       "type": "cliff",
-      "usd": 580118.21,
+      "usd": 416446.57,
       "pct_of_max": 1.967
     },
     {
@@ -165,7 +165,7 @@
       "tokens": 19668291.44,
       "groups": "privateSale, insiders, ecosystem",
       "type": "cliff",
-      "usd": 580118.21,
+      "usd": 416446.57,
       "pct_of_max": 1.967
     },
     {
@@ -174,10 +174,10 @@
       "tokens": 19668291.44,
       "groups": "privateSale, insiders, ecosystem",
       "type": "cliff",
-      "usd": 580118.21,
+      "usd": 416446.57,
       "pct_of_max": 1.967
     }
   ],
-  "price_usd": 0.029495099200000003,
-  "fetched": "2026-12-04"
+  "price_usd": 0.0211735,
+  "fetched": "2026-12-05"
 }

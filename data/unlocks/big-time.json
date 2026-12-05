@@ -12,7 +12,7 @@
       "tokens": 20000000.0,
       "groups": "farming",
       "type": "cliff",
-      "usd": 104191.39,
+      "usd": 79120.97,
       "pct_of_max": 0.4
     },
     {
@@ -21,7 +21,7 @@
       "tokens": 20000000.0,
       "groups": "farming",
       "type": "cliff",
-      "usd": 104191.39,
+      "usd": 79120.97,
       "pct_of_max": 0.4
     },
     {
@@ -30,7 +30,7 @@
       "tokens": 20000000.0,
       "groups": "farming",
       "type": "cliff",
-      "usd": 104191.39,
+      "usd": 79120.97,
       "pct_of_max": 0.4
     },
     {
@@ -39,10 +39,10 @@
       "tokens": 20000000.0,
       "groups": "farming",
       "type": "cliff",
-      "usd": 104191.39,
+      "usd": 79120.97,
       "pct_of_max": 0.4
     }
   ],
-  "price_usd": 0.005209569400000001,
-  "fetched": "2026-12-04"
+  "price_usd": 0.00395604875,
+  "fetched": "2026-12-05"
 }

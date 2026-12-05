@@ -12,10 +12,10 @@
       "tokens": 2436500.0,
       "groups": "staking, noncirculating",
       "type": "linear",
-      "usd": 48657.15,
+      "usd": 43567.82,
       "pct_of_max": 0.043
     }
   ],
-  "price_usd": 0.01997009924,
-  "fetched": "2026-12-04"
+  "price_usd": 0.017881312500000003,
+  "fetched": "2026-12-05"
 }

@@ -1,0 +1,15 @@
+{
+  "id": "forum-aave-26662",
+  "space": "aave",
+  "title": "[ARFC] Restore Stablecoin Collateral Configuration on Aave V3 Arbitrum with Borrow-Velocity Safeguards",
+  "url": "https://governance.aave.com/t/arfc-restore-stablecoin-collateral-configuration-on-aave-v3-arbitrum-with-borrow-velocity-safeguards/26662",
+  "headline": "A request for comment to restore the pre-freeze collateral settings for USDC, USDT and USDT0 on Aave V3 Arbitrum, paired with new limits on how fast new collateral can be borrowed against.",
+  "summary": "The post says these stablecoin reserves have had a loan-to-value of 0 since 29 October 2026, after the Guardian froze markets following an exploit, while other keep-list assets were restored on 2 November 2026, and that stablecoins remain at 0 on every V3 market as of 4 December. It argues this blocks users from moving exposure out of ETH on Arbitrum. It says about 19,762 WETH was borrowed in roughly three minutes on 29 October, about 40 minutes before the first freeze, and that the exploiter had no position on Arbitrum. Proposed safeguards: a staged unlock of borrowing power for cumulative deposits above 10 million dollars in a rolling 7-day window (0, 25, 50, 75 then 100 percent over 96 hours); a rolling 10-minute per-reserve cap on net new borrowing enforced at pool level; and a Guardian override to pause or adjust thresholds during verified volatility. Next steps named in the post: restore stablecoin settings on Arbitrum first, then phase in other V3 markets after wallet monitoring and price feed checks; LlamaRisk to publish restoration conditions and a review date; BGD Labs to implement the controls before any on-chain proposal. Open questions: the exact thresholds and the review date are not yet fixed.",
+  "risk_flags": [
+    "collateral parameter change",
+    "new borrow-velocity controls not yet implemented",
+    "follows a recent exploit and market freeze"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-05"
+}

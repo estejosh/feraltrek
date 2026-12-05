@@ -1,0 +1,15 @@
+{
+  "id": "forum-aave-26674",
+  "space": "aave",
+  "title": "Market Report: Aave During the 4-5 December Crash",
+  "url": "https://governance.aave.com/t/market-report-aave-during-the-4-5-december-crash/26674",
+  "headline": "A report says Aave V3 and V4 processed the largest liquidation volume in Aave's history on 4-5 December, repaying $399.1M of debt with no bad debt accrued.",
+  "summary": "The report covers Aave V3 and V4 from 18:00 UTC on 4 December to 06:00 UTC on 5 December 2026, a period of sharp market stress, and sizes the event against the wider market. It says liquidators repaid $399.1M of debt, about 1.3 times the previous record from August 2024, that realized deficits totaled less than $1, and that no position that was healthy before the event became insolvent. It says Aave earned $6.3M from the liquidations, made up of $3.7M in liquidation protocol fees and $2.6M as its 65 percent share of Chainlink SVR auction proceeds. According to the report, V3 repaid $388.5M, 3.8 percent of what was borrowed on V3 before the event, and V4 repaid $10.6M. Across Aave, Morpho, Spark and Compound v3, the post says $700.5M of debt was liquidated over twelve hours, with Aave accounting for 57 percent. It says the largest liquidations sold collateral to a single market maker that pays in on-chain stablecoins, so they cleared as fast as that market maker could bring stablecoins back on-chain. It also says the report reviews Chainlink SVR and tracks pegs and exit queues. Open questions: the part summarized does not include the report's conclusions on peg and exit-queue risk.",
+  "risk_flags": [
+    "record liquidation volume",
+    "figures are the report's own, not independently verified",
+    "liquidation clearing depended on one market maker"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-05"
+}

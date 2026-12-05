@@ -1,0 +1,14 @@
+{
+  "id": "forum-ens-22569",
+  "space": "ens",
+  "title": "[Draft] [Executable] Transfer idle ETH from the DAO wallet to the Endowment",
+  "url": "https://discuss.ens.domains/t/draft-executable-transfer-idle-eth-from-the-dao-wallet-to-the-endowment/22569",
+  "headline": "A draft executable proposal to move 4,450 ETH of idle funds from the ENS DAO wallet to the ENS Endowment.",
+  "summary": "The post says the DAO wallet holds 4,499.79 ETH as of 4 December 2026, which is registrar revenue collected before the Registrar Manager went live on 16 April 2026, and that none of it is used for operations because the wallet's recurring payments are made in USDC. It says the transfer completes item (b) of the Treasury Flow Automation proposal (EP 6.39), which was in the forum draft but not in the ten transactions executed on 16 April 2026. It states the Endowment would hold the ETH in staking venues allowed by its investment policy statement, within the 30 percent single-protocol cap and 20 percent liquid staking token limit, and report it monthly; the allocation policy and stablecoin liquidity floor are unchanged. About 50 ETH would stay in the DAO wallet for small ETH payments, leaving about 49.79 ETH and the full USDC balance. The specification is a single plain ETH transfer through the ENS governor and timelock to the Endowment address. The proposal would be an executable on-chain vote with a 7-day voting period, 1 percent quorum, simple majority and a 2-day timelock. The post says KPK created the draft and will answer questions in the thread first. Open questions: none stated.",
+  "risk_flags": [
+    "treasury transfer of 4,450 ETH",
+    "draft stage, not yet on chain"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-05"
+}

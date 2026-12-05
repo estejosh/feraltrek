@@ -12,10 +12,19 @@
       "tokens": 548300.0,
       "groups": "farming",
       "type": "linear",
-      "usd": 3520.97,
+      "usd": 2781.88,
       "pct_of_max": 0.026
+    },
+    {
+      "ts": 1831007030,
+      "date": "2028-01-09",
+      "tokens": 528600.0,
+      "groups": "farming",
+      "type": "linear",
+      "usd": 2681.93,
+      "pct_of_max": 0.025
     }
   ],
-  "price_usd": 0.00642161168,
-  "fetched": "2026-12-04"
+  "price_usd": 0.005073650000000001,
+  "fetched": "2026-12-05"
 }

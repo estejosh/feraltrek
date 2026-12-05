@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: aave</title><link>https://digest.fu.observer/</link>
 <description>Token unlock calendar and new DAO governance proposals, summarized in plain English. Data only, not advice.</description>
-<lastBuildDate>Fri, 04 Dec 2026 12:58:27 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 12:56:19 +0000</lastBuildDate>
+<item><title>Market Report: Aave During the 4-5 December Crash (aave)</title><link>https://digest.fu.observer/p/aave-market-report-aave-during-the-4-5-december-crash--26674.html</link>
+<guid isPermaLink="false">forum-aave-26674</guid><pubDate>Sat, 05 Dec 2026 12:36:04 +0000</pubDate>
+<description>A report says Aave V3 and V4 processed the largest liquidation volume in Aave&#x27;s history on 4-5 December, repaying $399.1M of debt with no bad debt accrued.</description></item>
+<item><title>[ARFC] Restore Stablecoin Collateral Configuration on Aave V3 Arbitrum with Borrow-Velocity Safeguards (aave)</title><link>https://digest.fu.observer/p/aave-arfc-restore-stablecoin-collateral-configuration-on-aave-v3-arbitrum-with-b--26662.html</link>
+<guid isPermaLink="false">forum-aave-26662</guid><pubDate>Fri, 04 Dec 2026 14:41:12 +0000</pubDate>
+<description>A request for comment to restore the pre-freeze collateral settings for USDC, USDT and USDT0 on Aave V3 Arbitrum, paired with new limits on how fast new collateral can be borrowed against.</description></item>
+<item><title>Risk Stewards: Supply and Borrow Cap Changes on Aave V3 / 2026.12.04 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-supply-and-borrow-cap-changes-on-aave-v3-2026-12-04--26657.html</link>
+<guid isPermaLink="false">forum-aave-26657</guid><pubDate>Fri, 04 Dec 2026 13:34:21 +0000</pubDate>
+<description>LlamaRisk recommends raising two supply caps and lowering several other supply and borrow caps across Aave V3 Core, Base, X Layer and Mantle, to be applied through the Risk Steward process.</description></item>
 <item><title>Risk Stewards: Cap Changes on Aave V4 / 2026.12.03 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-cap-changes-on-aave-v4-2026-12-03--26642.html</link>
 <guid isPermaLink="false">forum-aave-26642</guid><pubDate>Thu, 03 Dec 2026 11:32:48 +0000</pubDate>
 <description>LlamaRisk says it will cut the WBTC and cbBTC draw caps on the Lombard BTC Spoke to zero and raise USDt and USDe caps on two Avalanche spokes, through the Risk Steward process.</description></item>
@@ -142,13 +151,4 @@
 <item><title>[Direct-to-AIP] Ethena E-Mode Consolidation on Aave V3 (aave)</title><link>https://digest.fu.observer/p/aave-direct-to-aip-ethena-e-mode-consolidation-on-aave-v3--26304.html</link>
 <guid isPermaLink="false">forum-aave-26304</guid><pubDate>Fri, 13 Nov 2026 12:19:38 +0000</pubDate>
 <description>TokenLogic proposes common reference e-modes for Ethena collateral (USDe, sUSDe) on five Aave V3 markets and retiring legacy e-modes whose Pendle tokens have matured.</description></item>
-<item><title>Technical Maintenance Proposals (aave)</title><link>https://digest.fu.observer/p/aave-technical-maintenance-proposals--26300.html</link>
-<guid isPermaLink="false">forum-aave-26300</guid><pubDate>Fri, 13 Nov 2026 10:58:38 +0000</pubDate>
-<description>Aave Labs opens a single thread for technical maintenance updates across Aave deployments from November 2026, such as oracle feed updates and permission cleanups.</description></item>
-<item><title>Should Equities Hub carry a custodian-level exposure limit? Every reserve on it is custodied at Alpaca (aave)</title><link>https://digest.fu.observer/p/aave-should-equities-hub-carry-a-custodian-level-exposure-limit-every-reserve-on--26267.html</link>
-<guid isPermaLink="false">forum-aave-26267</guid><pubDate>Thu, 12 Nov 2026 16:45:47 +0000</pubDate>
-<description>A forum post asks whether the Aave V4 Base Equities hub should have a combined exposure limit per custodian, since all eight of its reserves are custodied at one broker-dealer.</description></item>
-<item><title>[Direct-to-AIP] Reserve Factor Updates Across Aave V3 and V2 Markets (aave)</title><link>https://digest.fu.observer/p/aave-direct-to-aip-reserve-factor-updates-across-aave-v3-and-v2-markets--26249.html</link>
-<guid isPermaLink="false">forum-aave-26249</guid><pubDate>Thu, 12 Nov 2026 05:48:15 +0000</pubDate>
-<description>TokenLogic proposes raising Reserve Factors on 54 reserves across 12 Aave V3 instances and Aave V2 Ethereum, which the post says adds about $3.5M a year of DAO revenue and lifts the blended factor from 12.0% to 12.7%.</description></item>
 </channel></rss>

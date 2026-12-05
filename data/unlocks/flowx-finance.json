@@ -12,10 +12,10 @@
       "tokens": 77500.0,
       "groups": "farming",
       "type": "cliff",
-      "usd": 3748.49,
+      "usd": 3333.67,
       "pct_of_max": 0.775
     }
   ],
-  "price_usd": 0.04836759365647431,
-  "fetched": "2026-12-04"
+  "price_usd": 0.04301514025961037,
+  "fetched": "2026-12-05"
 }

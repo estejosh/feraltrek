@@ -1,9 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Token unlock calendar and DAO governance</title><link>https://digest.fu.observer/</link>
 <description>Token unlock calendar and new DAO governance proposals, summarized in plain English. Data only, not advice.</description>
-<lastBuildDate>Fri, 04 Dec 2026 12:58:27 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 12:56:19 +0000</lastBuildDate>
+<item><title>Market Report: Aave During the 4-5 December Crash (aave)</title><link>https://digest.fu.observer/p/aave-market-report-aave-during-the-4-5-december-crash--26674.html</link>
+<guid isPermaLink="false">forum-aave-26674</guid><pubDate>Sat, 05 Dec 2026 12:36:04 +0000</pubDate>
+<description>A report says Aave V3 and V4 processed the largest liquidation volume in Aave&#x27;s history on 4-5 December, repaying $399.1M of debt with no bad debt accrued.</description></item>
+<item><title>[Draft] [Executable] Transfer idle ETH from the DAO wallet to the Endowment (ens)</title><link>https://digest.fu.observer/p/ens-draft-executable-transfer-idle-eth-from-the-dao-wallet-to-the-endowment--22569.html</link>
+<guid isPermaLink="false">forum-ens-22569</guid><pubDate>Fri, 04 Dec 2026 16:41:01 +0000</pubDate>
+<description>A draft executable proposal to move 4,450 ETH of idle funds from the ENS DAO wallet to the ENS Endowment.</description></item>
+<item><title>AEP-13 Adjusting ABC Turbo Floor to 1.5% target to 2x staking and 2x buybacks (sky)</title><link>https://digest.fu.observer/p/sky-aep-13-adjusting-abc-turbo-floor-to-1-5-target-to-2x-staking-and-2x-buybacks--28576.html</link>
+<guid isPermaLink="false">forum-sky-28576</guid><pubDate>Fri, 04 Dec 2026 16:38:13 +0000</pubDate>
+<description>A proposal at request-for-comment stage to lower the Aggregate Backstop Capital turbo-fill floor from 150 million to 100 million USDS, which the author says would double staking rewards and buybacks.</description></item>
+<item><title>Raising the consolidation sanity limit (lido)</title><link>https://digest.fu.observer/p/lido-raising-the-consolidation-sanity-limit--12260.html</link>
+<guid isPermaLink="false">forum-lido-12260</guid><pubDate>Fri, 04 Dec 2026 15:47:06 +0000</pubDate>
+<description>A proposal to raise Lido&#x27;s daily validator-consolidation sanity limit from 93,375 ETH to 148,275 ETH so a correct Accounting Oracle report is not rejected.</description></item>
+<item><title>Comet V3 Service Patch #2 (v1.2.2) (compound)</title><link>https://digest.fu.observer/p/compound-comet-v3-service-patch-2-v1-2-2-d-8326.html</link>
+<guid isPermaLink="false">forum-compound-8326</guid><pubDate>Fri, 04 Dec 2026 14:58:56 +0000</pubDate>
+<description>The Woof team describes Service Patch #2 for Compound&#x27;s Comet markets, which fixes a rare interest-index overflow risk and makes collateral lists upgradable to cut proposal gas costs.</description></item>
+<item><title>[ARFC] Restore Stablecoin Collateral Configuration on Aave V3 Arbitrum with Borrow-Velocity Safeguards (aave)</title><link>https://digest.fu.observer/p/aave-arfc-restore-stablecoin-collateral-configuration-on-aave-v3-arbitrum-with-b--26662.html</link>
+<guid isPermaLink="false">forum-aave-26662</guid><pubDate>Fri, 04 Dec 2026 14:41:12 +0000</pubDate>
+<description>A request for comment to restore the pre-freeze collateral settings for USDC, USDT and USDT0 on Aave V3 Arbitrum, paired with new limits on how fast new collateral can be borrowed against.</description></item>
+<item><title>Risk Stewards: Supply and Borrow Cap Changes on Aave V3 / 2026.12.04 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-supply-and-borrow-cap-changes-on-aave-v3-2026-12-04--26657.html</link>
+<guid isPermaLink="false">forum-aave-26657</guid><pubDate>Fri, 04 Dec 2026 13:34:21 +0000</pubDate>
+<description>LlamaRisk recommends raising two supply caps and lowering several other supply and borrow caps across Aave V3 Core, Base, X Layer and Mantle, to be applied through the Risk Steward process.</description></item>
 <item><title>Community Multi-sig Update Thread (compound)</title><link>https://digest.fu.observer/p/compound-community-multi-sig-update-thread-d-8320.html</link>
 <guid isPermaLink="false">forum-compound-8320</guid><pubDate>Thu, 03 Dec 2026 21:37:56 +0000</pubDate>
 <description>The Compound Community Multi-sig completed a signer update on all 11 chains, adding two signers and moving to a 5-of-11 threshold structure.</description></item>
+<item><title>LEGO Grant Proposal: ledger-validator-signer, a validator signer inside a Ledger secure element (lido)</title><link>https://digest.fu.observer/p/lido-lego-grant-proposal-ledger-validator-signer-a-validator-signer-inside-a-led--12259.html</link>
+<guid isPermaLink="false">forum-lido-12259</guid><pubDate>Thu, 03 Dec 2026 20:54:40 +0000</pubDate>
+<description>A grant request of $30,000 to build an Ethereum validator signer that runs inside a Ledger Nano S Plus secure element and refuses slashable signatures even if the host computer is compromised.</description></item>
 <item><title>Revitalizing Sky as a DAO and making it a profit machine (sky)</title><link>https://digest.fu.observer/p/sky-revitalizing-sky-as-a-dao-and-making-it-a-profit-machine--28575.html</link>
 <guid isPermaLink="false">forum-sky-28575</guid><pubDate>Thu, 03 Dec 2026 17:42:23 +0000</pubDate>
 <description>A community member proposes leadership, communication, transparency and financial-policy changes for Sky, including Speaker roles, a buyback reserve, lower backstop capital targets and more income-focused direction for the Stars.</description></item>
@@ -127,28 +151,4 @@
 <item><title>Proposal: Sustainable stUSDS Liquidity Recovery and Protocol Capital Preservation (sky)</title><link>https://digest.fu.observer/p/sky-proposal-sustainable-stusds-liquidity-recovery-and-protocol-capital-preserva--28535.html</link>
 <guid isPermaLink="false">forum-sky-28535</guid><pubDate>Sun, 29 Nov 2026 22:50:13 +0000</pubDate>
 <description>A community member suggests that any financial support to related-party borrowers be structured as repayable loans, and asks whether the 25 million USDS allocation to SFF could include a capital recovery mechanism.</description></item>
-<item><title>Atlas Edit Weekly Cycle Proposal - Week Of 2026-11-30 (sky)</title><link>https://digest.fu.observer/p/sky-atlas-edit-weekly-cycle-proposal-week-of-2026-11-30--28530.html</link>
-<guid isPermaLink="false">forum-sky-28530</guid><pubDate>Sun, 29 Nov 2026 15:44:32 +0000</pubDate>
-<description>Core GovOps proposes this week&#x27;s batch of edits to the Sky Atlas, including raising the Galaxy Warehouse maximum exposure from 500,000,000 to 1,000,000,000 USD.</description></item>
-<item><title>[Proposal] Let Rune (and Other Borrowers) Repay stUSDS Creditors Directly with Discounted, Locked SKY (Opt-In &amp; MEV-Free) (sky)</title><link>https://digest.fu.observer/p/sky-proposal-let-rune-and-other-borrowers-repay-stusds-creditors-directly-with-d--28528.html</link>
-<guid isPermaLink="false">forum-sky-28528</guid><pubDate>Sun, 29 Nov 2026 11:49:53 +0000</pubDate>
-<description>A forum post proposes an opt-in smart-contract facility letting large stUSDS borrowers repay stUSDS holders directly, with holders receiving discounted SKY locked in a 6 to 12 month vesting contract.</description></item>
-<item><title>Technical Scope: X Layer Spark Blue Chip USDC Morpho Vault Allocator Addition (sky)</title><link>https://digest.fu.observer/p/sky-technical-scope-x-layer-spark-blue-chip-usdc-morpho-vault-allocator-addition--28525.html</link>
-<guid isPermaLink="false">forum-sky-28525</guid><pubDate>Sat, 28 Nov 2026 22:09:18 +0000</pubDate>
-<description>Spark proposes adding the spUSDC PAU Administered Agent as a second allocator on its Blue Chip USDC Morpho vault on X Layer; the existing ALM Relayer Multisig stays an allocator.</description></item>
-<item><title>Technical Scope: X-Layer spUSDG Savings Vault Deployment (sky)</title><link>https://digest.fu.observer/p/sky-technical-scope-x-layer-spusdg-savings-vault-deployment--28523.html</link>
-<guid isPermaLink="false">forum-sky-28523</guid><pubDate>Sat, 28 Nov 2026 21:15:09 +0000</pubDate>
-<description>A technical scope proposes deploying Spark Savings USDG (spUSDG) on X-Layer in its own segregated Diamond PAU, with no Sky capital involved and a 0% vault savings rate at launch.</description></item>
-<item><title>syrupUSDG on Aave Arbitrum Assessments (aave)</title><link>https://digest.fu.observer/p/aave-syrupusdg-on-aave-arbitrum-assessments--26531.html</link>
-<guid isPermaLink="false">forum-aave-26531</guid><pubDate>Fri, 27 Nov 2026 20:08:19 +0000</pubDate>
-<description>Low-information proposal</description></item>
-<item><title>Risk Stewards: Cap and IRM Changes on Aave V4 / 2026.11.27 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-cap-and-irm-changes-on-aave-v4-2026-11-27--26530.html</link>
-<guid isPermaLink="false">forum-aave-26530</guid><pubDate>Fri, 27 Nov 2026 17:12:09 +0000</pubDate>
-<description>LlamaRisk recommends raising many add and draw caps across Aave V4 hubs and spokes, plus small slope1 increases for frxUSD and USDT on the Ethereum Core Hub.</description></item>
-<item><title>Technical scope to register SwapAssetFacet and Spark&#x27;s SLL DPAU cBEAM activation (sky)</title><link>https://digest.fu.observer/p/sky-technical-scope-to-register-swapassetfacet-and-spark-s-sll-dpau-cbeam-activa--28517.html</link>
-<guid isPermaLink="false">forum-sky-28517</guid><pubDate>Fri, 27 Nov 2026 15:25:25 +0000</pubDate>
-<description>A technical scope proposes registering SwapAssetFacet on the Core Beacon and adding Spark&#x27;s new Ethereum SLL DPAU to the PAS Configurator, planned for the 2026-12-03 spell.</description></item>
-<item><title>Technical scope for whitelisting new NFAT facets (sky)</title><link>https://digest.fu.observer/p/sky-technical-scope-for-whitelisting-new-nfat-facets--28516.html</link>
-<guid isPermaLink="false">forum-sky-28516</guid><pubDate>Fri, 27 Nov 2026 15:21:42 +0000</pubDate>
-<description>A technical scope proposes whitelisting the NFAT Halo and NFAT Prime facets on the core-owned DPAU Beacon so the new Test Halo and Osero can add them, planned for the 2026-12-03 spell.</description></item>
 </channel></rss>

@@ -1,0 +1,15 @@
+{
+  "id": "forum-compound-8326",
+  "space": "compound",
+  "title": "Comet V3 Service Patch #2 (v1.2.2)",
+  "url": "https://www.comp.xyz/t/comet-v3-service-patch-2-v1-2-2/8326",
+  "headline": "The Woof team describes Service Patch #2 for Compound's Comet markets, which fixes a rare interest-index overflow risk and makes collateral lists upgradable to cut proposal gas costs.",
+  "summary": "The post says that during testing connected to the deprecated Linea cUSDCv3 market the team found that when utilization climbs very high, Comet interest indexes could overflow and halt the market irreversibly. It says this is a legacy code issue that could in theory affect any market, that security providers and risk providers reviewed all markets, deprecation strategy was updated and reserve withdrawals were proposed, and that currently no markets are at risk. The patch adds a maxSupportedUtilization setting, to be set to 200 percent for all markets at release, with safeguards that stop operations from pushing utilization past it. It also makes each AssetList an upgradable proxy deployed once, so changes to collateral factors and supply caps are written to storage without upgrading Comet, and other changes need fewer redeployments. The post links this to the Glamsterdam hardfork, which it says will raise the gas cost of deploying large contracts. Smaller items include fractional supply caps, stricter ordering checks on collateral factors, and a fix for an interest accrual bug. The post says governance flow, roles and the Compound Timelock's ownership are unchanged. Open questions: the release and proposal timing is not stated in the part summarized.",
+  "risk_flags": [
+    "contract upgrade",
+    "legacy overflow risk described",
+    "changes collateral configuration handling"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-05"
+}

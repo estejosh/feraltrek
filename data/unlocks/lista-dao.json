@@ -12,7 +12,7 @@
       "tokens": 3125000.0,
       "groups": "noncirculating",
       "type": "cliff",
-      "usd": 248059.88,
+      "usd": 239309.86,
       "pct_of_max": 0.391
     },
     {
@@ -21,7 +21,7 @@
       "tokens": 25312500.0,
       "groups": "farming, insiders",
       "type": "cliff",
-      "usd": 2009284.99,
+      "usd": 1938409.89,
       "pct_of_max": 3.164
     },
     {
@@ -30,7 +30,7 @@
       "tokens": 3125000.0,
       "groups": "noncirculating",
       "type": "cliff",
-      "usd": 248059.88,
+      "usd": 239309.86,
       "pct_of_max": 0.391
     },
     {
@@ -39,7 +39,7 @@
       "tokens": 25312500.0,
       "groups": "farming, insiders",
       "type": "cliff",
-      "usd": 2009284.99,
+      "usd": 1938409.89,
       "pct_of_max": 3.164
     },
     {
@@ -48,7 +48,7 @@
       "tokens": 3125000.0,
       "groups": "noncirculating",
       "type": "cliff",
-      "usd": 248059.88,
+      "usd": 239309.86,
       "pct_of_max": 0.391
     },
     {
@@ -57,7 +57,7 @@
       "tokens": 5312500.0,
       "groups": "farming, insiders",
       "type": "cliff",
-      "usd": 421701.79,
+      "usd": 406826.77,
       "pct_of_max": 0.664
     },
     {
@@ -66,7 +66,7 @@
       "tokens": 3125000.0,
       "groups": "noncirculating",
       "type": "cliff",
-      "usd": 248059.88,
+      "usd": 239309.86,
       "pct_of_max": 0.391
     },
     {
@@ -75,7 +75,7 @@
       "tokens": 5312500.0,
       "groups": "farming, insiders",
       "type": "cliff",
-      "usd": 421701.79,
+      "usd": 406826.77,
       "pct_of_max": 0.664
     },
     {
@@ -84,7 +84,7 @@
       "tokens": 3125000.0,
       "groups": "noncirculating",
       "type": "cliff",
-      "usd": 248059.88,
+      "usd": 239309.86,
       "pct_of_max": 0.391
     },
     {
@@ -93,10 +93,10 @@
       "tokens": 5312500.0,
       "groups": "farming, insiders",
       "type": "cliff",
-      "usd": 421701.79,
+      "usd": 406826.77,
       "pct_of_max": 0.664
     }
   ],
-  "price_usd": 0.07937916,
-  "fetched": "2026-12-04"
+  "price_usd": 0.07657915625,
+  "fetched": "2026-12-05"
 }

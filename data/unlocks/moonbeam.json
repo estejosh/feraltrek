@@ -2,7 +2,7 @@
   "slug": "moonbeam",
   "name": "Moonbeam",
   "price_id": "coingecko:moonbeam",
-  "max_supply": 1248120649.7879655,
+  "max_supply": 1248257545.2511039,
   "link": "https://defillama.com/unlocks/moonbeam",
   "source": "https://defillama-datasets.llama.fi/emissions/moonbeam",
   "events": [
@@ -12,7 +12,7 @@
       "tokens": 4554528.18,
       "groups": "noncirculating, insiders",
       "type": "cliff",
-      "usd": 25371.09,
+      "usd": 20699.47,
       "pct_of_max": 0.365
     },
     {
@@ -21,7 +21,7 @@
       "tokens": 1017415.0,
       "groups": "farming",
       "type": "cliff",
-      "usd": 5667.53,
+      "usd": 4623.96,
       "pct_of_max": 0.082
     },
     {
@@ -30,7 +30,7 @@
       "tokens": 4554528.18,
       "groups": "noncirculating, insiders",
       "type": "cliff",
-      "usd": 25371.09,
+      "usd": 20699.47,
       "pct_of_max": 0.365
     },
     {
@@ -39,7 +39,7 @@
       "tokens": 1017415.0,
       "groups": "farming",
       "type": "cliff",
-      "usd": 5667.53,
+      "usd": 4623.96,
       "pct_of_max": 0.082
     },
     {
@@ -48,7 +48,7 @@
       "tokens": 4554528.18,
       "groups": "noncirculating, insiders",
       "type": "cliff",
-      "usd": 25371.09,
+      "usd": 20699.47,
       "pct_of_max": 0.365
     },
     {
@@ -57,10 +57,10 @@
       "tokens": 1017415.0,
       "groups": "farming",
       "type": "cliff",
-      "usd": 5667.53,
+      "usd": 4623.96,
       "pct_of_max": 0.082
     }
   ],
-  "price_usd": 0.00557051992,
-  "fetched": "2026-12-04"
+  "price_usd": 0.004544811875000001,
+  "fetched": "2026-12-05"
 }

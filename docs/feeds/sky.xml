@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: sky</title><link>https://digest.fu.observer/</link>
 <description>Token unlock calendar and new DAO governance proposals, summarized in plain English. Data only, not advice.</description>
-<lastBuildDate>Fri, 04 Dec 2026 12:58:27 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 12:56:19 +0000</lastBuildDate>
+<item><title>AEP-13 Adjusting ABC Turbo Floor to 1.5% target to 2x staking and 2x buybacks (sky)</title><link>https://digest.fu.observer/p/sky-aep-13-adjusting-abc-turbo-floor-to-1-5-target-to-2x-staking-and-2x-buybacks--28576.html</link>
+<guid isPermaLink="false">forum-sky-28576</guid><pubDate>Fri, 04 Dec 2026 16:38:13 +0000</pubDate>
+<description>A proposal at request-for-comment stage to lower the Aggregate Backstop Capital turbo-fill floor from 150 million to 100 million USDS, which the author says would double staking rewards and buybacks.</description></item>
 <item><title>Revitalizing Sky as a DAO and making it a profit machine (sky)</title><link>https://digest.fu.observer/p/sky-revitalizing-sky-as-a-dao-and-making-it-a-profit-machine--28575.html</link>
 <guid isPermaLink="false">forum-sky-28575</guid><pubDate>Thu, 03 Dec 2026 17:42:23 +0000</pubDate>
 <description>A community member proposes leadership, communication, transparency and financial-policy changes for Sky, including Speaker roles, a buyback reserve, lower backstop capital targets and more income-focused direction for the Stars.</description></item>
@@ -148,7 +151,4 @@
 <item><title>[November 19, 2026] Proposed Changes to Spark for Upcoming Spell (sky)</title><link>https://digest.fu.observer/p/sky-november-19-2026-proposed-changes-to-spark-for-upcoming-spell--28390.html</link>
 <guid isPermaLink="false">forum-sky-28390</guid><pubDate>Mon, 09 Nov 2026 03:10:09 +0000</pubDate>
 <description>Proposed changes for the Spark spell of November 19, 2026: seven changes across Ethereum, OP Mainnet, Unichain, Avalanche and X-Layer, including deprecating Spark Liquidity Layer on OP Mainnet, Unichain and Avalanche, and December grants of 865,000 USDS and 45,000 USDS.</description></item>
-<item><title>Atlas Edit Weekly Cycle Proposal - Week Of 2026-11-09 (sky)</title><link>https://digest.fu.observer/p/sky-atlas-edit-weekly-cycle-proposal-week-of-2026-11-09--28389.html</link>
-<guid isPermaLink="false">forum-sky-28389</guid><pubDate>Sat, 07 Nov 2026 19:29:43 +0000</pubDate>
-<description>Core GovOps submits the weekly Atlas Edit proposal for the week of 2026-11-09: edits include adding weETH as Morpho vault collateral with a 60,000 weETH cap, new Morpho vault governance rules, and monthly grants to the Spark and Grove foundations.</description></item>
 </channel></rss>

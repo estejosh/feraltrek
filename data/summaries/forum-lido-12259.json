@@ -1,0 +1,15 @@
+{
+  "id": "forum-lido-12259",
+  "space": "lido",
+  "title": "LEGO Grant Proposal: ledger-validator-signer, a validator signer inside a Ledger secure element",
+  "url": "https://research.lido.fi/t/lego-grant-proposal-ledger-validator-signer-a-validator-signer-inside-a-ledger-secure-element/12259",
+  "headline": "A grant request of $30,000 to build an Ethereum validator signer that runs inside a Ledger Nano S Plus secure element and refuses slashable signatures even if the host computer is compromised.",
+  "summary": "The post answers Lido's request for open validator signers for on-prem and isolated hardware. It describes an app for the Ledger Nano S Plus that computes each signing root itself, keeps its own slashing-protection record in device flash, and refuses any signature that would be slashable. A small open daemon exposes it through the standard remote-signing API. A key can also be split 2-of-3 across three devices so that two sign and none holds the whole key. The post targets operators with few keys, such as Community Staking Module operators, home stakers and Curated operators moving to 0x02 validators. It asks for $30,000 and expects the 30-day mark by the end of April 2027. The author says the prototype runs only in Ledger's emulator, not yet on a physical device or with a real validator client, and lists test results from that emulator: 22 of 22 published signing-root examples verify, 38 of 38 slashing-record interchange tests pass, and 26 of 26 deliberately planted faults were caught. A first threat model is in the repository. The post notes three other proposals already in the thread for the same request. Open questions: results on real hardware, and how the 30-day deliverables will be reviewed.",
+  "risk_flags": [
+    "grant request 30,000 USD",
+    "prototype tested only in an emulator",
+    "single-person project"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-05"
+}

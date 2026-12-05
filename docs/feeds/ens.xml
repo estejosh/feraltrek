@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: ens</title><link>https://digest.fu.observer/</link>
 <description>Token unlock calendar and new DAO governance proposals, summarized in plain English. Data only, not advice.</description>
-<lastBuildDate>Fri, 04 Dec 2026 12:58:27 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 12:56:19 +0000</lastBuildDate>
+<item><title>[Draft] [Executable] Transfer idle ETH from the DAO wallet to the Endowment (ens)</title><link>https://digest.fu.observer/p/ens-draft-executable-transfer-idle-eth-from-the-dao-wallet-to-the-endowment--22569.html</link>
+<guid isPermaLink="false">forum-ens-22569</guid><pubDate>Fri, 04 Dec 2026 16:41:01 +0000</pubDate>
+<description>A draft executable proposal to move 4,450 ETH of idle funds from the ENS DAO wallet to the ENS Endowment.</description></item>
 <item><title>ENS-Backed Credit for the ENS DAO Treasury (ens)</title><link>https://digest.fu.observer/p/ens-ens-backed-credit-for-the-ens-dao-treasury--22567.html</link>
 <guid isPermaLink="false">forum-ens-22567</guid><pubDate>Wed, 02 Dec 2026 11:20:55 +0000</pubDate>
 <description>A forum post floats an ENS DAO lending facility that would lend treasury stablecoins to ENS holders against locked ENS collateral.</description></item>
