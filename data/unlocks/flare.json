@@ -2,7 +2,7 @@
   "slug": "flare",
   "name": "Flare",
   "price_id": "coingecko:flare-networks",
-  "max_supply": 104897662671.60338,
+  "max_supply": 104895780659.98196,
   "link": "https://defillama.com/unlocks/flare",
   "source": "https://defillama-datasets.llama.fi/emissions/flare",
   "events": [
@@ -12,7 +12,7 @@
       "tokens": 47970000.0,
       "groups": "farming",
       "type": "linear",
-      "usd": 169841.08,
+      "usd": 194233.33,
       "pct_of_max": 0.046
     },
     {
@@ -21,7 +21,7 @@
       "tokens": 47920000.0,
       "groups": "farming",
       "type": "linear",
-      "usd": 169664.05,
+      "usd": 194030.88,
       "pct_of_max": 0.046
     },
     {
@@ -30,7 +30,7 @@
       "tokens": 47870000.0,
       "groups": "farming",
       "type": "linear",
-      "usd": 169487.03,
+      "usd": 193828.42,
       "pct_of_max": 0.046
     },
     {
@@ -39,7 +39,7 @@
       "tokens": 47780000.0,
       "groups": "farming",
       "type": "linear",
-      "usd": 169168.37,
+      "usd": 193464.01,
       "pct_of_max": 0.046
     },
     {
@@ -48,7 +48,7 @@
       "tokens": 47730000.0,
       "groups": "farming",
       "type": "linear",
-      "usd": 168991.35,
+      "usd": 193261.56,
       "pct_of_max": 0.046
     },
     {
@@ -57,7 +57,7 @@
       "tokens": 47680000.0,
       "groups": "farming",
       "type": "linear",
-      "usd": 168814.32,
+      "usd": 193059.1,
       "pct_of_max": 0.045
     },
     {
@@ -66,7 +66,7 @@
       "tokens": 47630000.0,
       "groups": "farming",
       "type": "linear",
-      "usd": 168637.29,
+      "usd": 192856.65,
       "pct_of_max": 0.045
     },
     {
@@ -75,7 +75,7 @@
       "tokens": 47540000.0,
       "groups": "farming",
       "type": "linear",
-      "usd": 168318.64,
+      "usd": 192492.24,
       "pct_of_max": 0.045
     },
     {
@@ -84,7 +84,7 @@
       "tokens": 47490000.0,
       "groups": "farming",
       "type": "linear",
-      "usd": 168141.61,
+      "usd": 192289.78,
       "pct_of_max": 0.045
     },
     {
@@ -93,7 +93,7 @@
       "tokens": 47440000.0,
       "groups": "farming",
       "type": "linear",
-      "usd": 167964.58,
+      "usd": 192087.33,
       "pct_of_max": 0.045
     },
     {
@@ -102,10 +102,10 @@
       "tokens": 47350000.0,
       "groups": "farming",
       "type": "linear",
-      "usd": 167645.93,
+      "usd": 191722.91,
       "pct_of_max": 0.045
     }
   ],
-  "price_usd": 0.00354056875,
-  "fetched": "2026-12-05"
+  "price_usd": 0.004049058374999999,
+  "fetched": "2026-12-08"
 }

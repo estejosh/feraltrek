@@ -12,7 +12,7 @@
       "tokens": 192500000.0,
       "groups": "insiders, ecosystem",
       "type": "cliff",
-      "usd": 5315971.72,
+      "usd": 6055535.24,
       "pct_of_max": 19.25
     },
     {
@@ -21,10 +21,10 @@
       "tokens": 192500000.0,
       "groups": "insiders, ecosystem",
       "type": "cliff",
-      "usd": 5315971.72,
+      "usd": 6055535.24,
       "pct_of_max": 19.25
     }
   ],
-  "price_usd": 0.027615437500000003,
-  "fetched": "2026-12-05"
+  "price_usd": 0.0314573259,
+  "fetched": "2026-12-08"
 }

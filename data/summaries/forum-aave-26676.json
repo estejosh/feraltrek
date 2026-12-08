@@ -1,0 +1,11 @@
+{
+  "id": "forum-aave-26676",
+  "space": "aave",
+  "title": "Risk Stewards: Borrow Cap Reductions on Aave V3 / 2026.12.05",
+  "url": "https://governance.aave.com/t/26676",
+  "headline": "LlamaRisk recommends cutting the WETH borrow cap on Aave V3 Core from 2,050,000 to 1,500,000, which pauses new WETH borrowing until debt falls below the new cap.",
+  "summary": "LlamaRisk, acting through the Risk Stewards process, recommends one parameter change on Aave V3 Core: reduce the WETH borrow cap from 2,050,000 to 1,500,000. The post says WETH is at 95.3% borrow cap utilization (1,952,656 of 2,050,000) and 99.3% reserve utilization following the 4-5 December market crash. The proposed cap is about 0.77 times current outstanding borrows, so new WETH borrowing is paused until outstanding debt falls below the new cap. Existing positions are not affected. The post says the reduction works alongside a WETH Slope 2 increase meant to restore withdrawal liquidity for suppliers. LlamaRisk says it will implement the update through the Risk Steward process, with changes viewable on its dashboard. It discloses that it is a risk provider funded in part by the Aave DAO, not affiliated with the protocol, and that it received no compensation from the protocol for this work. Open questions: how long until WETH debt falls below the cap.",
+  "risk_flags": ["new WETH borrowing paused until debt falls below cap", "high reserve utilization", "implemented via Risk Stewards without a vote"],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-08"
+}

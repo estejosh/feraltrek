@@ -1,0 +1,11 @@
+{
+  "id": "forum-sky-28580",
+  "space": "sky",
+  "title": "Product Proposal: Hack-secure stablecoin deposits via RWA backing",
+  "url": "https://forum.sky.money/t/28580",
+  "headline": "A community member proposes a Sky vault backed by real-world assets with a 48-hour withdrawal timelock, 5% liquidity and maximum loss capped at 5% if hacked, at a rate 0.25 below the RWA rate.",
+  "summary": "The post suggests a Sky High Security vault backed by off-chain instruments such as JAAA, accessed through Grove and others. The proposed terms: 48-hour timelock to withdraw, liquidity of 5% of deposits, maximum loss if hacked or exploited of 5%, and a savings rate offered of the RWA rate minus 0.25. The author's reasoning is that an off-chain ledger would allow a rollback if a hack occurs, withdrawals could be halted during the timelock, and depositors accept less liquidity for reduced risk. The author also suggests depositors register on the forum and post their wallet, amount and a signed message before depositing, so Sky could reimburse them off-chain if Ethereum itself were hacked. Claimed benefits to Sky: less need for ABC, profit without redeploying the money, a lockup that spreads out sudden PSM withdrawals, and positioning Sky as the more secure deposit option. This is an idea from one forum user, not a formal proposal. Open questions: legal and operational feasibility of off-chain reimbursement and rollback.",
+  "risk_flags": ["informal idea, not a formal proposal", "reduced liquidity and withdrawal timelock", "off-chain reimbursement mechanism untested"],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-08"
+}

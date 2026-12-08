@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: lido</title><link>https://digest.fu.observer/</link>
 <description>Token unlock calendar and new DAO governance proposals, summarized in plain English. Data only, not advice.</description>
-<lastBuildDate>Sat, 05 Dec 2026 12:56:19 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 12:55:32 +0000</lastBuildDate>
+<item><title>LEGO Grant Proposal: Lodestar Remote-Signer (lido)</title><link>https://digest.fu.observer/p/lido-lego-grant-proposal-lodestar-remote-signer--12265.html</link>
+<guid isPermaLink="false">forum-lido-12265</guid><pubDate>Sun, 06 Dec 2026 05:11:25 +0000</pubDate>
+<description>The Lodestar team at ChainSafe asks for a $50,000 LEGO grant to build an open-source Ethereum validator signer that keeps keys inside hardware-protected environments.</description></item>
+<item><title>Align Lido Alliance BORG Bylaws with Other Lido Foundations (lido)</title><link>https://digest.fu.observer/p/lido-align-lido-alliance-borg-bylaws-with-other-lido-foundations--12262.html</link>
+<guid isPermaLink="false">forum-lido-12262</guid><pubDate>Fri, 04 Dec 2026 18:59:32 +0000</pubDate>
+<description>Proposes amending the Lido Alliance BORG Foundation&#x27;s bylaws so supervisor appointment, directors&#x27; pay and some community approvals follow the same rules as the other two Lido foundations.</description></item>
+<item><title>No Drama DAO: Foundations Optimistic Governance Committee (lido)</title><link>https://digest.fu.observer/p/lido-no-drama-dao-foundations-optimistic-governance-committee--12261.html</link>
+<guid isPermaLink="false">forum-lido-12261</guid><pubDate>Fri, 04 Dec 2026 17:29:57 +0000</pubDate>
+<description>Proposes letting a three-member committee use optimistic approval, where a proposal passes unless enough LDO objects, for certain corporate decisions of three Lido foundations.</description></item>
 <item><title>Raising the consolidation sanity limit (lido)</title><link>https://digest.fu.observer/p/lido-raising-the-consolidation-sanity-limit--12260.html</link>
 <guid isPermaLink="false">forum-lido-12260</guid><pubDate>Fri, 04 Dec 2026 15:47:06 +0000</pubDate>
 <description>A proposal to raise Lido&#x27;s daily validator-consolidation sanity limit from 93,375 ETH to 148,275 ETH so a correct Accounting Oracle report is not rejected.</description></item>

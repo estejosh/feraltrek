@@ -1,0 +1,11 @@
+{
+  "id": "forum-lido-12265",
+  "space": "lido",
+  "title": "LEGO Grant Proposal: Lodestar Remote-Signer",
+  "url": "https://research.lido.fi/t/12265",
+  "headline": "The Lodestar team at ChainSafe asks for a $50,000 LEGO grant to build an open-source Ethereum validator signer that keeps keys inside hardware-protected environments.",
+  "summary": "Responding to RFP 12209, the Lodestar team at ChainSafe proposes Lodestar Signer, a high-availability remote signer for Ethereum validators that runs entirely inside a trusted execution environment so that root access on the host yields neither the key nor a slashable signature. It targets AMD SEV-SNP and Intel TDX on-prem and in the cloud, plus AWS Nitro Enclaves and Sandboxes, GCP Confidential Space and Azure confidential containers. It is designed for up to 10,000 validators per deployment, with identical signers behind a load balancer or optional threshold signing, and is compatible with the Web3Signer API. Keys are sealed in an encrypted bundle released only to a signer whose attestation matches the published measurement. Slashing-protection rules run inside the boundary while state sits in an external highly available store. The ask is $50,000, with 30 days of live duties on Hoodi targeted for the second week of January 2027. The code would be open source under Apache-2.0, and ChainSafe says it will run it for its own validator fleet. The post notes that vendor firmware and attestation services are closed source. Open questions: not stated in the visible post.",
+  "risk_flags": ["grant request 50,000 USD", "depends on closed-source vendor firmware", "milestone date January 2027"],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-08"
+}

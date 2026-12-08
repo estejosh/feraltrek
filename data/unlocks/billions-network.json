@@ -12,10 +12,10 @@
       "tokens": 650000000.0,
       "groups": "insiders, privateSale",
       "type": "cliff/linear",
-      "usd": 2167043.12,
+      "usd": 2573726.39,
       "pct_of_max": 6.5
     }
   ],
-  "price_usd": 0.0033339125000000002,
-  "fetched": "2026-12-05"
+  "price_usd": 0.0039595790675,
+  "fetched": "2026-12-08"
 }

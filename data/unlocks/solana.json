@@ -2,7 +2,7 @@
   "slug": "solana",
   "name": "Solana",
   "price_id": "coingecko:solana",
-  "max_supply": 707663257.711863,
+  "max_supply": 707673376.3577522,
   "link": "https://defillama.com/unlocks/solana",
   "source": "https://defillama-datasets.llama.fi/emissions/solana",
   "events": [
@@ -12,7 +12,7 @@
       "tokens": 397300.0,
       "groups": "staking",
       "type": "linear",
-      "usd": 21397622.0,
+      "usd": 23806216.0,
       "pct_of_max": 0.056
     },
     {
@@ -21,7 +21,7 @@
       "tokens": 393000.0,
       "groups": "staking",
       "type": "linear",
-      "usd": 21166034.34,
+      "usd": 23548560.0,
       "pct_of_max": 0.056
     },
     {
@@ -30,7 +30,7 @@
       "tokens": 388700.0,
       "groups": "staking",
       "type": "linear",
-      "usd": 20934446.69,
+      "usd": 23290904.0,
       "pct_of_max": 0.055
     },
     {
@@ -39,7 +39,7 @@
       "tokens": 384400.0,
       "groups": "staking",
       "type": "linear",
-      "usd": 20702859.04,
+      "usd": 23033248.0,
       "pct_of_max": 0.054
     },
     {
@@ -48,7 +48,7 @@
       "tokens": 380200.0,
       "groups": "staking",
       "type": "linear",
-      "usd": 20476657.14,
+      "usd": 22781584.0,
       "pct_of_max": 0.054
     },
     {
@@ -57,7 +57,7 @@
       "tokens": 376000.0,
       "groups": "staking",
       "type": "linear",
-      "usd": 20250455.25,
+      "usd": 22529920.0,
       "pct_of_max": 0.053
     },
     {
@@ -66,7 +66,7 @@
       "tokens": 371900.0,
       "groups": "staking",
       "type": "linear",
-      "usd": 20029639.12,
+      "usd": 22284248.0,
       "pct_of_max": 0.053
     },
     {
@@ -75,7 +75,7 @@
       "tokens": 367800.0,
       "groups": "staking",
       "type": "linear",
-      "usd": 19808822.98,
+      "usd": 22038576.0,
       "pct_of_max": 0.052
     },
     {
@@ -84,7 +84,7 @@
       "tokens": 363700.0,
       "groups": "staking",
       "type": "linear",
-      "usd": 19588006.85,
+      "usd": 21792904.0,
       "pct_of_max": 0.051
     },
     {
@@ -93,7 +93,7 @@
       "tokens": 359600.0,
       "groups": "staking",
       "type": "linear",
-      "usd": 19367190.71,
+      "usd": 21547232.0,
       "pct_of_max": 0.051
     },
     {
@@ -102,7 +102,7 @@
       "tokens": 355600.0,
       "groups": "staking",
       "type": "linear",
-      "usd": 19151760.34,
+      "usd": 21307552.0,
       "pct_of_max": 0.05
     },
     {
@@ -111,7 +111,7 @@
       "tokens": 351600.0,
       "groups": "staking",
       "type": "linear",
-      "usd": 18936329.96,
+      "usd": 21067872.0,
       "pct_of_max": 0.05
     },
     {
@@ -120,10 +120,19 @@
       "tokens": 347700.0,
       "groups": "staking",
       "type": "linear",
-      "usd": 18726285.35,
+      "usd": 20834184.0,
+      "pct_of_max": 0.049
+    },
+    {
+      "ts": 1831183869,
+      "date": "2028-01-11",
+      "tokens": 343800.0,
+      "groups": "staking",
+      "type": "linear",
+      "usd": 20600496.0,
       "pct_of_max": 0.049
     }
   ],
-  "price_usd": 53.85759375,
-  "fetched": "2026-12-05"
+  "price_usd": 59.92,
+  "fetched": "2026-12-08"
 }

@@ -12,7 +12,7 @@
       "tokens": 1607200.0,
       "groups": "staking, farming, insiders, noncirculating",
       "type": "linear",
-      "usd": 41831.28,
+      "usd": 48985.22,
       "pct_of_max": 0.161
     },
     {
@@ -21,7 +21,7 @@
       "tokens": 1544400.0,
       "groups": "staking, farming, insiders, noncirculating",
       "type": "linear",
-      "usd": 40196.76,
+      "usd": 47071.17,
       "pct_of_max": 0.154
     },
     {
@@ -30,7 +30,7 @@
       "tokens": 1498300.0,
       "groups": "staking, farming, insiders, noncirculating",
       "type": "linear",
-      "usd": 38996.89,
+      "usd": 45666.1,
       "pct_of_max": 0.15
     },
     {
@@ -39,10 +39,10 @@
       "tokens": 1446500.0,
       "groups": "staking, farming, insiders, noncirculating",
       "type": "linear",
-      "usd": 37648.67,
+      "usd": 44087.31,
       "pct_of_max": 0.145
     }
   ],
-  "price_usd": 0.026027425,
-  "fetched": "2026-12-05"
+  "price_usd": 0.030478611683243135,
+  "fetched": "2026-12-08"
 }

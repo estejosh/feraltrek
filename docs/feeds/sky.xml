@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: sky</title><link>https://digest.fu.observer/</link>
 <description>Token unlock calendar and new DAO governance proposals, summarized in plain English. Data only, not advice.</description>
-<lastBuildDate>Sat, 05 Dec 2026 12:56:19 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 12:55:32 +0000</lastBuildDate>
+<item><title>Product Proposal: Hack-secure stablecoin deposits via RWA backing (sky)</title><link>https://digest.fu.observer/p/sky-product-proposal-hack-secure-stablecoin-deposits-via-rwa-backing--28580.html</link>
+<guid isPermaLink="false">forum-sky-28580</guid><pubDate>Sat, 05 Dec 2026 20:22:16 +0000</pubDate>
+<description>A community member proposes a Sky vault backed by real-world assets with a 48-hour withdrawal timelock, 5% liquidity and maximum loss capped at 5% if hacked, at a rate 0.25 below the RWA rate.</description></item>
+<item><title>[December 17, 2026] Proposed Changes to Spark for Upcoming Spell (sky)</title><link>https://digest.fu.observer/p/sky-december-17-2026-proposed-changes-to-spark-for-upcoming-spell--28579.html</link>
+<guid isPermaLink="false">forum-sky-28579</guid><pubDate>Sat, 05 Dec 2026 20:13:20 +0000</pubDate>
+<description>Proposes ten changes to Spark across Ethereum, Arbitrum, X Layer and Base for the 17 December 2026 spell, covering savings products, rate limits, a vault onboarding, treasury grants and a token burn.</description></item>
+<item><title>Atlas Edit Weekly Cycle Proposal - Week Of 2026-12-07 (sky)</title><link>https://digest.fu.observer/p/sky-atlas-edit-weekly-cycle-proposal-week-of-2026-12-07--28578.html</link>
+<guid isPermaLink="false">forum-sky-28578</guid><pubDate>Sat, 05 Dec 2026 00:19:42 +0000</pubDate>
+<description>Core GovOps submits this week&#x27;s Atlas edits, including a capital-ratio phase-in plan, SKY holding and voting limits for two foundations, and grants to the Spark and Grove foundations.</description></item>
 <item><title>AEP-13 Adjusting ABC Turbo Floor to 1.5% target to 2x staking and 2x buybacks (sky)</title><link>https://digest.fu.observer/p/sky-aep-13-adjusting-abc-turbo-floor-to-1-5-target-to-2x-staking-and-2x-buybacks--28576.html</link>
 <guid isPermaLink="false">forum-sky-28576</guid><pubDate>Fri, 04 Dec 2026 16:38:13 +0000</pubDate>
 <description>A proposal at request-for-comment stage to lower the Aggregate Backstop Capital turbo-fill floor from 150 million to 100 million USDS, which the author says would double staking rewards and buybacks.</description></item>
@@ -142,13 +151,4 @@
 <item><title>Independent BUIDL flow record across all chains (open data) (sky)</title><link>https://digest.fu.observer/p/sky-independent-buidl-flow-record-across-all-chains-open-data--28403.html</link>
 <guid isPermaLink="false">forum-sky-28403</guid><pubDate>Fri, 13 Nov 2026 15:28:40 +0000</pubDate>
 <description>A forum poster shares an open-source nightly record of tokenized-fund flows, including BlackRock BUIDL mints and redemptions, and asks what alerts would be useful.</description></item>
-<item><title>Core Vaults parameter changes - Set DC-IAM line to 0 on ETH-A, ETH-B, ETH-C, WSTETH-A, and WSTETH-B (sky)</title><link>https://digest.fu.observer/p/sky-core-vaults-parameter-changes-set-dc-iam-line-to-0-on-eth-a-eth-b-eth-c-wste--28399.html</link>
-<guid isPermaLink="false">forum-sky-28399</guid><pubDate>Thu, 12 Nov 2026 18:19:07 +0000</pubDate>
-<description>BA Labs, acting as Core Council Risk Advisor, recommends setting the debt ceilings of five Sky Core vault types to 0, which would stop new USDS minting through them while leaving existing vaults usable.</description></item>
-<item><title>SAEP-25: Update the Allocation System Primitive (sky)</title><link>https://digest.fu.observer/p/sky-saep-25-update-the-allocation-system-primitive--28391.html</link>
-<guid isPermaLink="false">forum-sky-28391</guid><pubDate>Mon, 09 Nov 2026 04:14:32 +0000</pubDate>
-<description>Phoenix Labs proposes SAEP-25 to update the Allocation System Primitive section of the Spark Artifact, recording wound-down instances, rate limit IDs and current controllers.</description></item>
-<item><title>[November 19, 2026] Proposed Changes to Spark for Upcoming Spell (sky)</title><link>https://digest.fu.observer/p/sky-november-19-2026-proposed-changes-to-spark-for-upcoming-spell--28390.html</link>
-<guid isPermaLink="false">forum-sky-28390</guid><pubDate>Mon, 09 Nov 2026 03:10:09 +0000</pubDate>
-<description>Proposed changes for the Spark spell of November 19, 2026: seven changes across Ethereum, OP Mainnet, Unichain, Avalanche and X-Layer, including deprecating Spark Liquidity Layer on OP Mainnet, Unichain and Avalanche, and December grants of 865,000 USDS and 45,000 USDS.</description></item>
 </channel></rss>

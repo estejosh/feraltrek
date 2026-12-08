@@ -1,0 +1,12 @@
+{
+  "id": "forum-gnosis-12847",
+  "space": "gnosis",
+  "title": "Bridge access via Tor",
+  "url": "https://forum.gnosis.io/t/12847",
+  "headline": "Low-information proposal",
+  "summary": "Short forum question asking why the Gnosis Chain bridge does not accept connections via Tor. No proposal, parameters or amounts.",
+  "risk_flags": [],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-08",
+  "skip": true
+}

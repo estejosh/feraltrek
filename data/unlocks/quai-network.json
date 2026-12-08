@@ -2,36 +2,18 @@
   "slug": "quai-network",
   "name": "Quai Network",
   "price_id": "coingecko:quai-network",
-  "max_supply": 1618103459.6906447,
+  "max_supply": 1600500752.6860664,
   "link": "https://defillama.com/unlocks/quai-network",
   "source": "https://defillama-datasets.llama.fi/emissions/quai-network",
   "events": [
-    {
-      "ts": 1796567946,
-      "date": "2026-12-06",
-      "tokens": 696422.67,
-      "groups": "noncirculating, ecosystem, insiders",
-      "type": "cliff",
-      "usd": 4231.04,
-      "pct_of_max": 0.043
-    },
-    {
-      "ts": 1796567956,
-      "date": "2026-12-06",
-      "tokens": 15833333.33,
-      "groups": "insiders, privateSale",
-      "type": "cliff",
-      "usd": 96193.77,
-      "pct_of_max": 0.979
-    },
     {
       "ts": 1799197689,
       "date": "2027-01-06",
       "tokens": 696422.67,
       "groups": "noncirculating, ecosystem, insiders",
       "type": "cliff",
-      "usd": 4231.04,
-      "pct_of_max": 0.043
+      "usd": 4023.0,
+      "pct_of_max": 0.044
     },
     {
       "ts": 1799197699,
@@ -39,8 +21,8 @@
       "tokens": 15833333.33,
       "groups": "insiders, privateSale",
       "type": "cliff",
-      "usd": 96193.77,
-      "pct_of_max": 0.979
+      "usd": 91463.91,
+      "pct_of_max": 0.989
     },
     {
       "ts": 1801827432,
@@ -48,8 +30,8 @@
       "tokens": 696422.67,
       "groups": "noncirculating, ecosystem, insiders",
       "type": "cliff",
-      "usd": 4231.04,
-      "pct_of_max": 0.043
+      "usd": 4023.0,
+      "pct_of_max": 0.044
     },
     {
       "ts": 1801827442,
@@ -57,8 +39,8 @@
       "tokens": 15833333.33,
       "groups": "insiders, privateSale",
       "type": "cliff",
-      "usd": 96193.77,
-      "pct_of_max": 0.979
+      "usd": 91463.91,
+      "pct_of_max": 0.989
     },
     {
       "ts": 1804457175,
@@ -66,8 +48,8 @@
       "tokens": 696422.67,
       "groups": "noncirculating, ecosystem, insiders",
       "type": "cliff",
-      "usd": 4231.04,
-      "pct_of_max": 0.043
+      "usd": 4023.0,
+      "pct_of_max": 0.044
     },
     {
       "ts": 1804457185,
@@ -75,8 +57,8 @@
       "tokens": 15833333.33,
       "groups": "insiders, privateSale",
       "type": "cliff",
-      "usd": 96193.77,
-      "pct_of_max": 0.979
+      "usd": 91463.91,
+      "pct_of_max": 0.989
     },
     {
       "ts": 1807086918,
@@ -84,8 +66,8 @@
       "tokens": 696422.67,
       "groups": "noncirculating, ecosystem, insiders",
       "type": "cliff",
-      "usd": 4231.04,
-      "pct_of_max": 0.043
+      "usd": 4023.0,
+      "pct_of_max": 0.044
     },
     {
       "ts": 1807086928,
@@ -93,8 +75,8 @@
       "tokens": 15833333.33,
       "groups": "insiders, privateSale",
       "type": "cliff",
-      "usd": 96193.77,
-      "pct_of_max": 0.979
+      "usd": 91463.91,
+      "pct_of_max": 0.989
     },
     {
       "ts": 1809716661,
@@ -102,8 +84,8 @@
       "tokens": 696422.67,
       "groups": "noncirculating, ecosystem, insiders",
       "type": "cliff",
-      "usd": 4231.04,
-      "pct_of_max": 0.043
+      "usd": 4023.0,
+      "pct_of_max": 0.044
     },
     {
       "ts": 1809716671,
@@ -111,8 +93,8 @@
       "tokens": 15833333.33,
       "groups": "insiders, privateSale",
       "type": "cliff",
-      "usd": 96193.77,
-      "pct_of_max": 0.979
+      "usd": 91463.91,
+      "pct_of_max": 0.989
     },
     {
       "ts": 1812346404,
@@ -120,8 +102,8 @@
       "tokens": 696422.67,
       "groups": "noncirculating, ecosystem, insiders",
       "type": "cliff",
-      "usd": 4231.04,
-      "pct_of_max": 0.043
+      "usd": 4023.0,
+      "pct_of_max": 0.044
     },
     {
       "ts": 1812346414,
@@ -129,8 +111,8 @@
       "tokens": 15833333.33,
       "groups": "insiders, privateSale",
       "type": "cliff",
-      "usd": 96193.77,
-      "pct_of_max": 0.979
+      "usd": 91463.91,
+      "pct_of_max": 0.989
     },
     {
       "ts": 1814976147,
@@ -138,8 +120,8 @@
       "tokens": 696422.67,
       "groups": "noncirculating, ecosystem, insiders",
       "type": "cliff",
-      "usd": 4231.04,
-      "pct_of_max": 0.043
+      "usd": 4023.0,
+      "pct_of_max": 0.044
     },
     {
       "ts": 1814976157,
@@ -147,8 +129,8 @@
       "tokens": 15833333.33,
       "groups": "insiders, privateSale",
       "type": "cliff",
-      "usd": 96193.77,
-      "pct_of_max": 0.979
+      "usd": 91463.91,
+      "pct_of_max": 0.989
     },
     {
       "ts": 1817605890,
@@ -156,8 +138,8 @@
       "tokens": 696422.67,
       "groups": "noncirculating, ecosystem, insiders",
       "type": "cliff",
-      "usd": 4231.04,
-      "pct_of_max": 0.043
+      "usd": 4023.0,
+      "pct_of_max": 0.044
     },
     {
       "ts": 1817605900,
@@ -165,8 +147,8 @@
       "tokens": 15833333.33,
       "groups": "insiders, privateSale",
       "type": "cliff",
-      "usd": 96193.77,
-      "pct_of_max": 0.979
+      "usd": 91463.91,
+      "pct_of_max": 0.989
     },
     {
       "ts": 1820235633,
@@ -174,8 +156,8 @@
       "tokens": 696422.67,
       "groups": "noncirculating, ecosystem, insiders",
       "type": "cliff",
-      "usd": 4231.04,
-      "pct_of_max": 0.043
+      "usd": 4023.0,
+      "pct_of_max": 0.044
     },
     {
       "ts": 1820235643,
@@ -183,8 +165,8 @@
       "tokens": 15833333.33,
       "groups": "insiders, privateSale",
       "type": "cliff",
-      "usd": 96193.77,
-      "pct_of_max": 0.979
+      "usd": 91463.91,
+      "pct_of_max": 0.989
     },
     {
       "ts": 1822865376,
@@ -192,8 +174,8 @@
       "tokens": 696422.67,
       "groups": "noncirculating, ecosystem, insiders",
       "type": "cliff",
-      "usd": 4231.04,
-      "pct_of_max": 0.043
+      "usd": 4023.0,
+      "pct_of_max": 0.044
     },
     {
       "ts": 1822865386,
@@ -201,8 +183,8 @@
       "tokens": 15833333.33,
       "groups": "insiders, privateSale",
       "type": "cliff",
-      "usd": 96193.77,
-      "pct_of_max": 0.979
+      "usd": 91463.91,
+      "pct_of_max": 0.989
     },
     {
       "ts": 1825495119,
@@ -210,8 +192,8 @@
       "tokens": 696422.67,
       "groups": "noncirculating, ecosystem, insiders",
       "type": "cliff",
-      "usd": 4231.04,
-      "pct_of_max": 0.043
+      "usd": 4023.0,
+      "pct_of_max": 0.044
     },
     {
       "ts": 1825495129,
@@ -219,8 +201,8 @@
       "tokens": 15833333.33,
       "groups": "insiders, privateSale",
       "type": "cliff",
-      "usd": 96193.77,
-      "pct_of_max": 0.979
+      "usd": 91463.91,
+      "pct_of_max": 0.989
     },
     {
       "ts": 1828124862,
@@ -228,8 +210,8 @@
       "tokens": 696422.67,
       "groups": "noncirculating, ecosystem, insiders",
       "type": "cliff",
-      "usd": 4231.04,
-      "pct_of_max": 0.043
+      "usd": 4023.0,
+      "pct_of_max": 0.044
     },
     {
       "ts": 1828124872,
@@ -237,8 +219,8 @@
       "tokens": 15833333.33,
       "groups": "insiders, privateSale",
       "type": "cliff",
-      "usd": 96193.77,
-      "pct_of_max": 0.979
+      "usd": 91463.91,
+      "pct_of_max": 0.989
     },
     {
       "ts": 1830754605,
@@ -246,8 +228,8 @@
       "tokens": 696422.67,
       "groups": "noncirculating, ecosystem, insiders",
       "type": "cliff",
-      "usd": 4231.04,
-      "pct_of_max": 0.043
+      "usd": 4023.0,
+      "pct_of_max": 0.044
     },
     {
       "ts": 1830754615,
@@ -255,10 +237,10 @@
       "tokens": 15833333.33,
       "groups": "insiders, privateSale",
       "type": "cliff",
-      "usd": 96193.77,
-      "pct_of_max": 0.979
+      "usd": 91463.91,
+      "pct_of_max": 0.989
     }
   ],
-  "price_usd": 0.00607539625,
-  "fetched": "2026-12-05"
+  "price_usd": 0.005776668263432433,
+  "fetched": "2026-12-08"
 }

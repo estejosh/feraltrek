@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: aave</title><link>https://digest.fu.observer/</link>
 <description>Token unlock calendar and new DAO governance proposals, summarized in plain English. Data only, not advice.</description>
-<lastBuildDate>Sat, 05 Dec 2026 12:56:19 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 12:55:32 +0000</lastBuildDate>
+<item><title>Risk Stewards: Borrow Cap Reductions on Aave V3 / 2026.12.05 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-borrow-cap-reductions-on-aave-v3-2026-12-05--26676.html</link>
+<guid isPermaLink="false">forum-aave-26676</guid><pubDate>Sat, 05 Dec 2026 15:19:25 +0000</pubDate>
+<description>LlamaRisk recommends cutting the WETH borrow cap on Aave V3 Core from 2,050,000 to 1,500,000, which pauses new WETH borrowing until debt falls below the new cap.</description></item>
 <item><title>Market Report: Aave During the 4-5 December Crash (aave)</title><link>https://digest.fu.observer/p/aave-market-report-aave-during-the-4-5-december-crash--26674.html</link>
 <guid isPermaLink="false">forum-aave-26674</guid><pubDate>Sat, 05 Dec 2026 12:36:04 +0000</pubDate>
 <description>A report says Aave V3 and V4 processed the largest liquidation volume in Aave&#x27;s history on 4-5 December, repaying $399.1M of debt with no bad debt accrued.</description></item>
@@ -148,7 +151,4 @@
 <item><title>[Direct-to-AIP] November 2026 - Funding Update (aave)</title><link>https://digest.fu.observer/p/aave-direct-to-aip-november-2026-funding-update--26312.html</link>
 <guid isPermaLink="false">forum-aave-26312</guid><pubDate>Fri, 13 Nov 2026 14:05:46 +0000</pubDate>
 <description>TokenLogic posts the November funding update: acquire GHO to extend runway, consolidate cross-network assets onto Ethereum, deposit idle ETH, and fund a bug bounty and incentives.</description></item>
-<item><title>[Direct-to-AIP] Ethena E-Mode Consolidation on Aave V3 (aave)</title><link>https://digest.fu.observer/p/aave-direct-to-aip-ethena-e-mode-consolidation-on-aave-v3--26304.html</link>
-<guid isPermaLink="false">forum-aave-26304</guid><pubDate>Fri, 13 Nov 2026 12:19:38 +0000</pubDate>
-<description>TokenLogic proposes common reference e-modes for Ethena collateral (USDe, sUSDe) on five Aave V3 markets and retiring legacy e-modes whose Pendle tokens have matured.</description></item>
 </channel></rss>
