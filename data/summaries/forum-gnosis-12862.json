@@ -1,0 +1,15 @@
+{
+  "id": "forum-gnosis-12862",
+  "space": "gnosis",
+  "title": "Independent stress reading: GnosisDAO's wstETH-backed USDC loans and core-grant coverage (public data, 8 Dec 2026)",
+  "url": "https://forum.gnosis.io/t/independent-stress-reading-gnosisdaos-wsteth-backed-usdc-loans-and-core-grant-coverage-public-data-8-dec-2026/12862",
+  "headline": "A forum post presents an outside analysis of GnosisDAO's wstETH-backed USDC loans ($20.5m) and how long its core-grant funding would last.",
+  "summary": "An outside analyst posted a reading of public data from an 8 December 2026 snapshot of 16 published GnosisDAO wallets. The author discloses running a company that builds liquidity-planning tools for crypto treasuries, and says nobody requested or paid for the post. Finding 1: $20.5m of USDC borrowing is backed by wstETH, $10.77m on Aave V4 against $21.91m of collateral (health factor 1.68) and $9.70m on Compound V3 against $17.15m (1.63). The post estimates health factors reach 1.0 at ETH falls of about 40.5% and 38.5%. Finding 2: selected wallets and withdrawable Compound USDC cover about 7.4 months of the $1.25m per month GIP-154 core grant, or 7.2 months after a 50% fall in ETH and BTC. The post asks the treasury team at what health factors it would repay or add collateral. Figures are the author's own estimates and unverified.",
+  "risk_flags": [
+    "third-party analysis, unverified",
+    "author discloses commercial interest",
+    "loan liquidation sensitivity"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-09"
+}

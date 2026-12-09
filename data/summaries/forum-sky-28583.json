@@ -1,0 +1,15 @@
+{
+  "id": "forum-sky-28583",
+  "space": "sky",
+  "title": "Technical Scope: X Layer Spark Blue Chip USDC Morpho Vault spUSDG Market Onboarding",
+  "url": "https://forum.sky.money/t/technical-scope-x-layer-spark-blue-chip-usdc-morpho-vault-spusdg-market-onboarding/28583",
+  "headline": "Spark proposes adding a USDC/spUSDG Morpho market to its Blue Chip USDC vault on X Layer, with the SPK poll running 7 to 10 Dec 2026.",
+  "summary": "This technical scope would add the USDC/spUSDG Morpho market to the Spark Blue Chip USDC vault (Morpho Vault V2) on X Layer. The vault was onboarded in the 19 November 2026 Spark spell and currently lends in two markets, against spUSDC and against xBTC. Spark Savings USDG (spUSDG) was deployed on 4 December 2026 and the market was created and seeded on 5 December. The post says X Layer and spUSDG are outside the Morpho Vault Curation Framework's eligible lists, as with the vault's existing markets, and that the market uses the framework's interest rate model and an audited oracle. Governance route: adding a market and raising caps needs governance approval and an SPK poll. Four cap increases are queued at the start of the poll, run in the sparkfi.eth Snapshot space from 7 to 10 December, and become executable no earlier than 14 December. If the poll fails, a sentinel or the curator Safe can revoke the queued increases. A separate allocator addition for the vault is still pending.",
+  "risk_flags": [
+    "new lending market on a chain outside the framework's eligible list",
+    "collateral not on eligible list",
+    "pending allocator change"
+  ],
+  "vote": "Discussion stage, no vote yet; SPK poll scheduled 7 to 10 December 2026",
+  "written": "2026-12-09"
+}

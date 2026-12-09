@@ -1,0 +1,14 @@
+{
+  "id": "forum-aave-26698",
+  "space": "aave",
+  "title": "[Direct-to-AIP] Volatile Asset Interest Rate Adjustments",
+  "url": "https://governance.aave.com/t/direct-to-aip-volatile-asset-interest-rate-adjustments/26698",
+  "headline": "TokenLogic proposes tiered interest rate curves for volatile borrowable assets across Aave V3 and V4, covering 15 open and 36 deprecated-borrowing reserves.",
+  "summary": "TokenLogic proposes new borrow rate curves for volatile assets across Aave V3 and V4, covering 15 reserves open to borrowing and 36 closed to new borrowing. Assets are grouped in three tiers. Tier 1 (BTC and BNB): base 6%, Slope1 1.5%, optimal usage 60%, Slope2 42.5%, 50% rate at full utilization. Tier 2 (LINK, UNI, GNO, POL): base 10%, Slope1 2.5%, optimal 45%, Slope2 62.5%, 75% at full. Tier 3 (ARB, S, CRV, RPL, OP, LDO, MKR, ENS and others): base 20%, Slope1 5%, optimal 35%, Slope2 75%, 100% at full. BTC reserves open to borrowing follow their own curve: base 1%, Slope1 4%, optimal 60%, Slope2 45%. Reserves with deprecated borrowing get a base rate 10 percentage points above their tier. The post says current curves do not price the risk of volatile borrowing, and that a recent Core repositioning removed LBTC, leaving shorting as the main borrowing use. WAVAX and X Layer xSOL are excluded.",
+  "risk_flags": [
+    "large interest rate changes (base rates up to 20%)",
+    "affects 51 reserves"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-09"
+}

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: ens</title><link>https://digest.fu.observer/</link>
 <description>Token unlock calendar and new DAO governance proposals, summarized in plain English. Data only, not advice.</description>
-<lastBuildDate>Tue, 08 Dec 2026 12:55:32 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 12:55:09 +0000</lastBuildDate>
 <item><title>PQ Guidance for v2-native DNSSEC implementation (ens)</title><link>https://digest.fu.observer/p/ens-pq-guidance-for-v2-native-dnssec-implementation--22570.html</link>
 <guid isPermaLink="false">forum-ens-22570</guid><pubDate>Fri, 04 Dec 2026 22:48:36 +0000</pubDate>
 <description>A post-quantum readiness review of ENS&#x27;s DNSSEC path, with steps the DAO could take now and requirements for a future v2-native implementation.</description></item>

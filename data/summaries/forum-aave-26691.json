@@ -1,0 +1,15 @@
+{
+  "id": "forum-aave-26691",
+  "space": "aave",
+  "title": "[ARFC] Certora <> Aave Security Partnership 2026–2027",
+  "url": "https://governance.aave.com/t/arfc-certora-aave-security-partnership-2026-2027/26691",
+  "headline": "Certora proposes to stay as Aave DAO's security partner for 12 months, 9 Nov 2026 to 8 Nov 2027, for 2,100,000 USD streamed in GHO.",
+  "summary": "Certora asks the Aave DAO to renew its security partnership for another 12 months, starting 9 November 2026 so there is no gap after the previous engagement ended. The post says Certora has worked with the DAO since March 2022 and has kept working since 9 November without compensation. The proposed team is 4.25 full-time equivalents: 2 senior security researchers, 1 formal verification engineer, 0.5 for governance proposal review (verdict within 72 hours), 0.25 for architecture review and 0.5 for front-end and offchain security. It also lists 24/7 incident response (acknowledgement within one hour, triage within 24 hours, emergency fix review within 12 hours) and a signer seat on the governance guardian and the emergency guardian. The total is 2,100,000 USD streamed in GHO. The post describes the year as difficult for markets and the DAO and says the price reflects that. Open questions in the post as written: the DAO's vote has not started and the payment schedule details are in the full thread.",
+  "risk_flags": [
+    "treasury spend 2,100,000 USD in GHO",
+    "retroactive start date 9 Nov 2026",
+    "guardian signer role"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-09"
+}

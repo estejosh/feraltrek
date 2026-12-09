@@ -1,0 +1,15 @@
+{
+  "id": "forum-aave-26692",
+  "space": "aave",
+  "title": "Risk Stewards: Cap and IRM Changes on Aave V3 / 2026.12.07",
+  "url": "https://governance.aave.com/t/risk-stewards-cap-and-irm-changes-on-aave-v3-2026-12-07/26692",
+  "headline": "LlamaRisk recommends Aave V3 cap and rate changes, including a higher WETH borrow cap on Core (1.5M to 1.95M) and a small USDT rate curve change.",
+  "summary": "LlamaRisk, acting as a risk steward, recommends parameter changes after its latest review of Aave V3 reserves. Core: raise the WETH borrow cap from 1,500,000 to 1,950,000, lower USDT optimal usage from 92% to 90% and raise USDT variableRateSlope1 from 3.50% to 3.70%, which aligns USDT with the USDC curve. At 73.7% utilization the USDT variable borrow rate would move from 3.80% to 4.03% APR. Prime: reduce the wstETH supply cap from 55,000 to 50,000. Polygon: reduce the USDT0 borrow cap from 30,000,000 to 19,000,000, the USDC borrow cap from 25,000,000 to 16,000,000 and the WETH supply cap from 20,000 to 16,000. The post says WETH borrows on Core are at 123.7% of the borrow cap, which blocks new WETH borrowing, and that the top twenty WETH borrowers hold mostly liquid staking and restaking collateral with health factors between 1.02 and 5.44. Cap reductions are sized to leave utilization around 74 to 75% on the reserves shown.",
+  "risk_flags": [
+    "interest rate curve change (USDT)",
+    "WETH borrow cap above 100% utilized",
+    "borrower concentration"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-09"
+}

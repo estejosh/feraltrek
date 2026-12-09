@@ -1,0 +1,13 @@
+{
+  "id": "forum-sky-28585",
+  "space": "sky",
+  "title": "November 2026 Ranked Delegate Compensation",
+  "url": "https://forum.sky.money/t/november-2026-ranked-delegate-compensation/28585",
+  "headline": "Official record of November 2026 Ranked Delegate compensation for Sky: 90,721 USDS in total, paid from the Aligned Delegates Buffer.",
+  "summary": "This post records Ranked Delegate compensation for November 2026, paid from the Aligned Delegates Buffer. Two delegates were Level 1 (33,333 USDS each), one was Level 2 (14,583 USDS) and one served Level 3 for the whole month (4,000 USDS). Two further delegates served Level 3 for part of the month and received 3,867 USDS and 1,605 USDS; the second payment is reduced to 62.5% of entitlement through a metrics modifier. One delegate ranked for 7 days and is unranked at month end, so 933 USDS stays in the buffer and no payment is due. The total payment is 90,721 USDS. The post includes buffer tables and links to a calculations sheet and a Dune query showing the SKY delegated to each delegate. Payment addresses are listed in the post.",
+  "risk_flags": [
+    "treasury spend 90,721 USDS"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-09"
+}
