@@ -7,30 +7,12 @@
   "source": "https://defillama-datasets.llama.fi/emissions/delysium",
   "events": [
     {
-      "ts": 1796879892,
-      "date": "2026-12-10",
-      "tokens": 34375000.0,
-      "groups": "noncirculating",
-      "type": "cliff",
-      "usd": 84336.48,
-      "pct_of_max": 1.146
-    },
-    {
-      "ts": 1796879912,
-      "date": "2026-12-10",
-      "tokens": 25000000.0,
-      "groups": "insiders",
-      "type": "cliff",
-      "usd": 61335.62,
-      "pct_of_max": 0.833
-    },
-    {
       "ts": 1799509635,
       "date": "2027-01-09",
       "tokens": 34375000.0,
       "groups": "noncirculating",
       "type": "cliff",
-      "usd": 84336.48,
+      "usd": 82025.19,
       "pct_of_max": 1.146
     },
     {
@@ -39,7 +21,7 @@
       "tokens": 25000000.0,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 61335.62,
+      "usd": 59654.68,
       "pct_of_max": 0.833
     },
     {
@@ -48,7 +30,7 @@
       "tokens": 34375000.0,
       "groups": "noncirculating",
       "type": "cliff",
-      "usd": 84336.48,
+      "usd": 82025.19,
       "pct_of_max": 1.146
     },
     {
@@ -57,7 +39,7 @@
       "tokens": 25000000.0,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 61335.62,
+      "usd": 59654.68,
       "pct_of_max": 0.833
     },
     {
@@ -66,7 +48,7 @@
       "tokens": 34375000.0,
       "groups": "noncirculating",
       "type": "cliff",
-      "usd": 84336.48,
+      "usd": 82025.19,
       "pct_of_max": 1.146
     },
     {
@@ -75,7 +57,7 @@
       "tokens": 25000000.0,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 61335.62,
+      "usd": 59654.68,
       "pct_of_max": 0.833
     },
     {
@@ -84,7 +66,7 @@
       "tokens": 34375000.0,
       "groups": "noncirculating",
       "type": "cliff",
-      "usd": 84336.48,
+      "usd": 82025.19,
       "pct_of_max": 1.146
     },
     {
@@ -93,10 +75,10 @@
       "tokens": 25000000.0,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 61335.62,
+      "usd": 59654.68,
       "pct_of_max": 0.833
     }
   ],
-  "price_usd": 0.0024534249240194673,
-  "fetched": "2026-12-08"
+  "price_usd": 0.002386187312066928,
+  "fetched": "2026-12-11"
 }

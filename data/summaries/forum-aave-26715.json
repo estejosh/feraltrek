@@ -1,0 +1,15 @@
+{
+  "id": "forum-aave-26715",
+  "space": "aave",
+  "title": "[Direct to AIP] Onboard USAT to the Aave App and Update Stable Vault Allocation",
+  "url": "https://governance.aave.com/t/direct-to-aip-onboard-usat-to-the-aave-app-and-update-stable-vault-allocation/26715",
+  "headline": "Aave Labs proposes adding USAT and an Avalanche lending strategy to the Aave App's Stable Vault and expressing the vault's mandate as DAO-approved allocation ranges.",
+  "summary": "Posted by Aave Labs on 2026-12-09 as a direct-to-AIP proposal. It would add USAT as an approved asset of the Aave App's Stable Vault alongside GHO, USDC and USDT, add Avalanche as an earning chain via Aave V4 USAT lending, keep the existing strategies, and let part of the sGHO position move to Arbitrum once sGHO cross-chain is live to support withdrawal liquidity. The vault mandate would be written as allocation ranges per strategy, as a percentage of total vault assets, with the Vault Steward setting operating allocations inside them. All four stablecoins may be held unallocated to service withdrawals or as a protective measure. Figures given by the author: at the close of 7 December 2026 the app held $70.0 million across 5,534 funded accounts; deposits exceeded withdrawals by $22.5 million over 30 days; the USDC backing in the Arbitrum GHO Stability Module was $20.3 million and earned the DAO $104,852 in lending interest from 5 October to 7 December. The author states Aave V4 USAT lending on Avalanche has yielded 5% or more. Open questions: the exact allocation ranges and protective measures are in the full post.",
+  "risk_flags": [
+    "changes vault allocation ranges",
+    "adds new asset and chain",
+    "cross-chain sGHO dependency"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-11"
+}

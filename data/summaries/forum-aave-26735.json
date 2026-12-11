@@ -1,0 +1,14 @@
+{
+  "id": "forum-aave-26735",
+  "space": "aave",
+  "title": "[ARFC] Launch USDC GSM on Aave V4 Ethereum Core Hub",
+  "url": "https://governance.aave.com/t/arfc-launch-usdc-gsm-on-aave-v4-ethereum-core-hub/26735",
+  "headline": "TokenLogic proposes a new USDC GHO Stability Module backed by Aave V4 Core Hub USDC, while the Aave V3 USDC module is wound down through changed fees.",
+  "summary": "Posted by TokenLogic on 2026-12-11. The ARFC proposes launching a USDC GSM on the Aave V4 Ethereum Core Hub that holds shares of the Core Hub USDC TokenizationSpoke as backing, so the USDC behind GHO earns the Core Hub supply rate and adds liquidity to the Core Hub. It would also set the Aave V3 USDC GSM fees to 0.01% mint and 0.14% redemption so new inflows go to the V4 module while the V3 module winds down. Fees on both are expected to be adjusted over time through the GhoGsmSteward. The post says the V4 GSM uses the same audited Gsm4626 logic and the same GHO infrastructure as the V3 module, with yield and fees still flowing to the Aave Collector. Figures from the author: Core Hub USDC supply grew from $9.8M on 11 August to $127.5M, with $102.2M borrowed (80.2% utilisation); the V3 USDC GSM holds about 7.2M USDC, roughly 5.6% of Core Hub USDC supply. The GSM contracts were deployed on 25 November 2026. Open questions: the post refers to a related proposal on a liquidity buffer controller that is not part of this one.",
+  "risk_flags": [
+    "changes GSM fees",
+    "moves GHO backing exposure to Aave V4 Core Hub"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-11"
+}

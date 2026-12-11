@@ -1,0 +1,14 @@
+{
+  "id": "forum-lido-12277",
+  "space": "lido",
+  "title": "LIP-43: Ensuring Compatibility with Ethereum's Glamsterdam Upgrade",
+  "url": "https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277",
+  "headline": "LIP-43 lists the minimal oracle and on-chain verifier changes Lido says it needs so its reporting and proof-based flows keep working through Ethereum's Glamsterdam hardfork.",
+  "summary": "The author states that Glamsterdam (Gloas on the consensus layer) changes the beacon state layout, how execution payloads are delivered, churn rules and some Beacon APIs, and that Lido's oracles and on-chain verifiers depend on all of these. Without changes, the post says oracle reports would stop or be wrong and every proof-based flow would fail from the first post-Gloas slot. LIP-43 is compatibility only, with no new features, and the changes must be live before the Gloas activation slot. Oracle changes include reading reports from the first non-missed child state of the reference slot, adding back in-flight withdrawals to validator balances, and adjusting bunker-mode balance sampling. The post links specific upstream changes to specific breakages: separated execution payloads (EIP-7732) can cause under-reported balances and failed withdrawal proofs; progressive SSZ containers (EIP-7688) invalidate configured generalized indices; uncapped exit churn (EIP-8061) makes the exit-bus oracle misestimate withdrawal times; a deprecated v1 Beacon API endpoint used by performance oracles; and a renamed slot-duration config field. The oracle release and on-chain changes can be deployed in advance, with verifiers switching at a configured GLOAS_SLOT. Open question: the exact activation slot is not stated in the portion summarised here.",
+  "risk_flags": [
+    "changes to oracle and proof-verification logic",
+    "hard deadline tied to Ethereum fork"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-11"
+}

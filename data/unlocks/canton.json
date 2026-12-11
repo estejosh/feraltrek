@@ -2,13 +2,13 @@
   "slug": "canton",
   "name": "Canton",
   "price_id": "coingecko:canton-network",
-  "max_supply": 55766878372.37216,
+  "max_supply": 53777189606.62033,
   "link": "https://defillama.com/unlocks/canton",
   "source": "https://defillama-datasets.llama.fi/emissions/canton",
   "events": [
     {
-      "ts": 1796774400,
-      "date": "2026-12-09",
+      "ts": 1797033600,
+      "date": "2026-12-12",
       "tokens": 0.0,
       "groups": "Uncategorized",
       "type": "linear",
@@ -16,6 +16,6 @@
       "pct_of_max": 0.0
     }
   ],
-  "price_usd": 0.0686680545,
-  "fetched": "2026-12-08"
+  "price_usd": 0.06989648825,
+  "fetched": "2026-12-11"
 }

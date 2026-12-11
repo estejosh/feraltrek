@@ -12,7 +12,7 @@
       "tokens": 27018750.0,
       "groups": "ecosystem, noncirculating",
       "type": "cliff",
-      "usd": 900528.47,
+      "usd": 930752.04,
       "pct_of_max": 2.702
     },
     {
@@ -21,7 +21,7 @@
       "tokens": 27018750.0,
       "groups": "ecosystem, noncirculating",
       "type": "cliff",
-      "usd": 900528.47,
+      "usd": 930752.04,
       "pct_of_max": 2.702
     },
     {
@@ -30,7 +30,7 @@
       "tokens": 27018750.0,
       "groups": "ecosystem, noncirculating",
       "type": "cliff",
-      "usd": 900528.47,
+      "usd": 930752.04,
       "pct_of_max": 2.702
     },
     {
@@ -39,10 +39,10 @@
       "tokens": 27018750.0,
       "groups": "ecosystem, noncirculating",
       "type": "cliff",
-      "usd": 900528.47,
+      "usd": 930752.04,
       "pct_of_max": 2.702
     }
   ],
-  "price_usd": 0.03332976061147436,
-  "fetched": "2026-12-08"
+  "price_usd": 0.03444837546070175,
+  "fetched": "2026-12-11"
 }

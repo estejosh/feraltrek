@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: sky</title><link>https://digest.fu.observer/</link>
 <description>Token unlock calendar and new DAO governance proposals, summarized in plain English. Data only, not advice.</description>
-<lastBuildDate>Wed, 09 Dec 2026 12:55:09 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 13:02:44 +0000</lastBuildDate>
+<item><title>Request: liquidate the six LSEV2-SKY-A vaults that are below the 120% Liquidation Ratio (sky)</title><link>https://digest.fu.observer/p/sky-request-liquidate-the-six-lsev2-sky-a-vaults-that-are-below-the-120-liquidat--28592.html</link>
+<guid isPermaLink="false">forum-sky-28592</guid><pubDate>Wed, 09 Dec 2026 14:11:07 +0000</pubDate>
+<description>A forum post by an stUSDS holder asks Sky governance to enable liquidation of six lockstake vaults that the post says fall below the 120% Liquidation Ratio at the capped SKY price.</description></item>
 <item><title>November 2026 Ranked Delegate Compensation (sky)</title><link>https://digest.fu.observer/p/sky-november-2026-ranked-delegate-compensation--28585.html</link>
 <guid isPermaLink="false">forum-sky-28585</guid><pubDate>Mon, 07 Dec 2026 23:23:13 +0000</pubDate>
 <description>Official record of November 2026 Ranked Delegate compensation for Sky: 90,721 USDS in total, paid from the Aligned Delegates Buffer.</description></item>
@@ -148,7 +151,4 @@
 <item><title>Technical Scope of the Core L2 Spell on Base assisting Osero&#x27;s DPAU launch (sky)</title><link>https://digest.fu.observer/p/sky-technical-scope-of-the-core-l2-spell-on-base-assisting-osero-s-dpau-launch--28413.html</link>
 <guid isPermaLink="false">forum-sky-28413</guid><pubDate>Mon, 16 Nov 2026 08:52:00 +0000</pubDate>
 <description>Sidestream describes a Sky Core spell for Base that adds an ERC4626 facet to the Beacon and adjusts the PAS module to support Osero&#x27;s DPAU launch, planned for the 2026-11-19 Sky Core spell.</description></item>
-<item><title>Atlas Edit Weekly Cycle Proposal - Week Of 2026-11-16 (sky)</title><link>https://digest.fu.observer/p/sky-atlas-edit-weekly-cycle-proposal-week-of-2026-11-16--28410.html</link>
-<guid isPermaLink="false">forum-sky-28410</guid><pubDate>Sun, 15 Nov 2026 01:00:08 +0000</pubDate>
-<description>Core GovOps submits the weekly Atlas Edit batch for the week of 2026-11-16: five edits including a definition of Halo Agents and Sky Core Halos, new rate bounds for the Osero Diamond PAU on Base, and updated reference links.</description></item>
 </channel></rss>

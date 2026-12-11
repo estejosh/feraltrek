@@ -2,7 +2,7 @@
   "slug": "eigencloud",
   "name": "EigenCloud",
   "price_id": "ethereum:0xec53bF9167f50cDEB3Ae105f56099aaaB9061F83",
-  "max_supply": 1590842525.2527945,
+  "max_supply": 1590942032.2996998,
   "link": "https://defillama.com/unlocks/eigencloud",
   "source": "https://defillama-datasets.llama.fi/emissions/eigencloud",
   "events": [
@@ -12,8 +12,8 @@
       "tokens": 36820227.0,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 2559373.98,
-      "pct_of_max": 2.315
+      "usd": 2424560.33,
+      "pct_of_max": 2.314
     },
     {
       "ts": 1801341774,
@@ -21,8 +21,8 @@
       "tokens": 36820227.0,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 2559373.98,
-      "pct_of_max": 2.315
+      "usd": 2424560.33,
+      "pct_of_max": 2.314
     },
     {
       "ts": 1803971517,
@@ -30,8 +30,8 @@
       "tokens": 36820227.0,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 2559373.98,
-      "pct_of_max": 2.315
+      "usd": 2424560.33,
+      "pct_of_max": 2.314
     },
     {
       "ts": 1806601260,
@@ -39,8 +39,8 @@
       "tokens": 36820227.0,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 2559373.98,
-      "pct_of_max": 2.315
+      "usd": 2424560.33,
+      "pct_of_max": 2.314
     },
     {
       "ts": 1809231003,
@@ -48,8 +48,8 @@
       "tokens": 36820227.0,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 2559373.98,
-      "pct_of_max": 2.315
+      "usd": 2424560.33,
+      "pct_of_max": 2.314
     },
     {
       "ts": 1811860746,
@@ -57,8 +57,8 @@
       "tokens": 36820227.0,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 2559373.98,
-      "pct_of_max": 2.315
+      "usd": 2424560.33,
+      "pct_of_max": 2.314
     },
     {
       "ts": 1814490489,
@@ -66,8 +66,8 @@
       "tokens": 36820227.0,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 2559373.98,
-      "pct_of_max": 2.315
+      "usd": 2424560.33,
+      "pct_of_max": 2.314
     },
     {
       "ts": 1817120232,
@@ -75,10 +75,10 @@
       "tokens": 36820227.0,
       "groups": "privateSale, insiders",
       "type": "cliff",
-      "usd": 2559373.98,
-      "pct_of_max": 2.315
+      "usd": 2424560.33,
+      "pct_of_max": 2.314
     }
   ],
-  "price_usd": 0.06951,
-  "fetched": "2026-12-08"
+  "price_usd": 0.065848598,
+  "fetched": "2026-12-11"
 }

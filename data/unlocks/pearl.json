@@ -7,8 +7,8 @@
   "source": "https://defillama-datasets.llama.fi/emissions/pearl",
   "events": [
     {
-      "ts": 1796774400,
-      "date": "2026-12-09",
+      "ts": 1797033600,
+      "date": "2026-12-12",
       "tokens": 0.0,
       "groups": "Uncategorized",
       "type": "linear",
@@ -16,15 +16,15 @@
       "pct_of_max": 0.0
     },
     {
-      "ts": 1828331326,
-      "date": "2027-12-09",
-      "tokens": 5719000.0,
+      "ts": 1828590526,
+      "date": "2027-12-12",
+      "tokens": 5632000.0,
       "groups": "Uncategorized",
       "type": "linear",
-      "usd": 7556451.45,
-      "pct_of_max": 0.272
+      "usd": 8344888.45,
+      "pct_of_max": 0.268
     }
   ],
-  "price_usd": 1.3212889406612496,
-  "fetched": "2026-12-08"
+  "price_usd": 1.4816918407988575,
+  "fetched": "2026-12-11"
 }

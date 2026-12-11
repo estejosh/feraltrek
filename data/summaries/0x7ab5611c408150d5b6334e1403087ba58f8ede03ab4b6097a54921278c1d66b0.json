@@ -1,0 +1,15 @@
+{
+  "id": "0x7ab5611c408150d5b6334e1403087ba58f8ede03ab4b6097a54921278c1d66b0",
+  "space": "cow.eth",
+  "title": "CIP-96: Migrate Rizzolver bonding pool",
+  "url": "https://snapshot.org/#/cow.eth/proposal/0x7ab5611c408150d5b6334e1403087ba58f8ede03ab4b6097a54921278c1d66b0",
+  "headline": "Rizzolver says it lost access to the address that manages its CoW Protocol solver bonding pool, and asks the DAO to recognise a new pool and return the old pool's funds to the original depositor.",
+  "summary": "CIP-96 concerns Rizzolver, a solver on CoW Protocol. Only the vouching address of a bonding pool can vouch solvers for it or invalidate them, and Rizzolver states it no longer has access to that address for its current pool, so it cannot manage the pool. The proposal has three steps: the CoW Core Team recognises a new bonding pool as Rizzolver's; the Core Team denylists the solver addresses vouched through the old pool; and, if the vote passes, the full balance of the old pool is transferred back to its original depositor. A new solver address is also listed, and Rizzolver says it will keep solving from the new pool. The rationale given is that setting up a new pool from an address it controls is the most direct fix. The proposal text includes Safe transaction data for the transfer. Open questions from the text itself: the size of the balance in the old pool is not stated in the portion summarised here, and the proposal relies on the Core Team carrying out the recognition and denylisting steps.",
+  "risk_flags": [
+    "moves funds out of a bonding pool",
+    "denylists solver addresses",
+    "proponent reports lost key access"
+  ],
+  "vote": "For 100% (3,911,872 votes) / Against 0% / Abstain 0%, active, ends 2026-12-17",
+  "written": "2026-12-11"
+}

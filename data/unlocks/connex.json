@@ -12,7 +12,7 @@
       "tokens": 1322500.0,
       "groups": "noncirculating",
       "type": "cliff",
-      "usd": 5128749.34,
+      "usd": 5038812.87,
       "pct_of_max": 1.323
     },
     {
@@ -21,10 +21,10 @@
       "tokens": 1322500.0,
       "groups": "noncirculating",
       "type": "cliff",
-      "usd": 5128749.34,
+      "usd": 5038812.87,
       "pct_of_max": 1.323
     }
   ],
-  "price_usd": 3.8780713318612086,
-  "fetched": "2026-12-08"
+  "price_usd": 3.810066445270685,
+  "fetched": "2026-12-11"
 }
