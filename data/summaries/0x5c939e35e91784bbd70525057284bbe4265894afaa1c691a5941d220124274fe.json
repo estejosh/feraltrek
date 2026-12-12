@@ -1,0 +1,15 @@
+{
+  "id": "0x5c939e35e91784bbd70525057284bbe4265894afaa1c691a5941d220124274fe",
+  "space": "lido-snapshot.eth",
+  "title": "Update the Block Proposals SNOP from v4.0 to v4.5",
+  "url": "https://snapshot.org/#/lido-snapshot.eth/proposal/0x5c939e35e91784bbd70525057284bbe4265894afaa1c691a5941d220124274fe",
+  "headline": "Asks LDO holders to approve version 4.5 of the node operator block-proposal policy for Ethereum's coming ePBS change, and to move builder and relay vetting from one committee to another.",
+  "summary": "SNOP v4.5 revises the MEV rules of v4.0 for enshrined Proposer-Builder Separation (EIP-7732), which arrives with Ethereum's Glamsterdam upgrade. The new ePBS requirements apply only after that upgrade is live on mainnet. The policy sets two tracks for builder bids: a trustless track open to any builder that meets Ethereum's protocol requirements, and a trusted track for builders and intermediaries whose payments sit outside protocol guarantees, which must be on Lido's Allowed List. All block-proposal rewards must go to the Lido EL Rewards Vault, and nodes must keep peer-to-peer bid reception on. Local block building stays allowed within the existing min-bid guidance. Existing relay entries carry over only if they meet four conditions after the fork. The proposal also moves builder and relay vetting and Allowed List oversight from the Relay Maintenance Committee to the Curated Module Committee, moves the list from an on-chain contract to a GitHub-maintained document, and plans to retire the Relay Maintenance Committee. The needed on-chain permission and Easy Track changes would go to a separate on-chain vote. The proposal notes the rules may need revisiting once real ePBS data exists, and that more SNOP revisions are expected in early 2027.",
+  "risk_flags": [
+    "retires a committee",
+    "moves Allowed List off-chain to GitHub",
+    "rules untested on mainnet"
+  ],
+  "vote": "Pending, no votes yet; voting runs 2026-12-14 16:02 UTC to 2026-12-21 16:02 UTC (For / Against)",
+  "written": "2026-12-12"
+}

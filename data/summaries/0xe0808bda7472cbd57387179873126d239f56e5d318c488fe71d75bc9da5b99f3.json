@@ -1,0 +1,15 @@
+{
+  "id": "0xe0808bda7472cbd57387179873126d239f56e5d318c488fe71d75bc9da5b99f3",
+  "space": "lido-snapshot.eth",
+  "title": "Authorize an Active Treasury Management Mandate",
+  "url": "https://snapshot.org/#/lido-snapshot.eth/proposal/0xe0808bda7472cbd57387179873126d239f56e5d318c488fe71d75bc9da5b99f3",
+  "headline": "Asks LDO holders to let the Treasury Management Committee manage up to US$21 million in a DAO-owned vault, with risk limits and an operating budget of up to US$102,000 a year.",
+  "summary": "A For vote approves the mandate, its risk limits and an operating budget of up to US$102,000 per year. No funds move with the vote. The US$21 million would include about US$4.4 million of existing Lido Earn positions now held by the Lido Ecosystem Foundation for the DAO, US$1 million of additional earnUSD first-loss protection if the separate EGG 2027 proposal approves it, and up to about US$15.6 million of stETH and stablecoins added over time. Each top-up needs a public announcement and an Easy Track motion with a 72-hour objection window, capped at US$10 million in stablecoins and 6,666 stETH per quarter. The Committee would act through its existing 4-of-7 Safe; a separate 3-of-5 emergency Safe could stop it, cancel orders, exit positions and return assets to the treasury, but not open positions. Leverage, borrowing, discretionary trading, market making and price-support are prohibited. New deployments stop if realised losses exceed 2% of vault value in a rolling 12 months or a single position loses more than US$500,000. Monthly reporting is required. The DAO keeps ownership and can recall assets or end the mandate. Open questions: the audited configuration and a later Aragon vote to enable the vault are still to come.",
+  "risk_flags": [
+    "manages up to US$21M of DAO treasury",
+    "operating budget up to US$102K per year",
+    "administration moves to Current Meta Corporation"
+  ],
+  "vote": "Pending, no votes yet; voting runs 2026-12-14 16:03 UTC to 2026-12-21 16:03 UTC (For / Against)",
+  "written": "2026-12-12"
+}

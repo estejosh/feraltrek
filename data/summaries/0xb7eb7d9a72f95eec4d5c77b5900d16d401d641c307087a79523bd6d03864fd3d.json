@@ -1,0 +1,14 @@
+{
+  "id": "0xb7eb7d9a72f95eec4d5c77b5900d16d401d641c307087a79523bd6d03864fd3d",
+  "space": "lido-snapshot.eth",
+  "title": "Adopt a New Purpose, Vision, and Mission for the Lido DAO",
+  "url": "https://snapshot.org/#/lido-snapshot.eth/proposal/0xb7eb7d9a72f95eec4d5c77b5900d16d401d641c307087a79523bd6d03864fd3d",
+  "headline": "Asks LDO holders to replace the Lido DAO's purpose and mission statements with ones about building onchain finance, keeping the existing vision unchanged.",
+  "summary": "The proposal updates the Purpose, Vision and Mission approved in June 2023 through the Align Lido's Vibe proposal. The proposed purpose is 'Build the foundations for onchain finance' and the proposed mission is 'Make onchain finance simple, secure, and accessible'. The vision, 'a world in which Ethereum is the coordination and value layer of the internet', stays as is. The text gives these reasons: the original staking mission has been achieved, contributors have expanded into DeFi vaults and onchain lending, and security failures are described as the main threat, citing 8.7 billion dollars of digital assets stolen this year. The proposal says the statements are meant to guide the DAO's governance, brand and product. It moves no funds and changes no contracts. The forum discussion linked from the proposal holds the full rationale. Open question: how a broader purpose affects what the DAO funds and builds, which this proposal does not specify.",
+  "risk_flags": [
+    "changes DAO purpose and mission wording",
+    "no funds or contracts affected"
+  ],
+  "vote": "Pending, no votes yet; voting runs 2026-12-14 16:04 UTC to 2026-12-21 16:04 UTC (For / Against)",
+  "written": "2026-12-12"
+}

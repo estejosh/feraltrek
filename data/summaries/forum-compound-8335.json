@@ -1,0 +1,14 @@
+{
+  "id": "forum-compound-8335",
+  "space": "compound",
+  "title": "Compound Foundation: Monthly V4 Programme Update [November 2026]",
+  "url": "https://www.comp.xyz/t/compound-foundation-monthly-v4-programme-update-november-2026/8335",
+  "headline": "The Compound Foundation's sixth monthly V4 update says the programme is on track for audit readiness in May 2027, with Institutional USDG parameters published and Institutional USDC loans up 18% in November.",
+  "summary": "The Foundation reports overall status as on track, with V4 audit readiness targeted for May 2027. The team merged code for interest accrual and collateral supply, loan repayment entered review, and liquidation rules were finalised. Engineers say they proved all 11 core guarantees with a formal model and corrected about ten errors in the V4 specification. On 23 November the Foundation published initial collateral limits for the Institutional USDG market, with Global Dollar Network as market partner and Paxos issuing USDG; the launch target moved to Q1 2027 because of market volatility. Outstanding Institutional USDC loans grew from $15.2M to $17.9M between 1 and 27 November, an 18% rise, with two new integrations. After the Elixir settlement, total DAO recovery reached about $8.69 million, including a contribution from Gauntlet's insurance fund. The update also says Compound V3 passed $10 billion in cumulative lending on Ethereum across roughly 70,000 loans in four years. A full November presentation with milestones and December priorities is linked.",
+  "risk_flags": [
+    "programme progress report",
+    "USDG market launch slipped to Q1 2027"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-12"
+}

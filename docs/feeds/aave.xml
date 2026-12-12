@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: aave</title><link>https://digest.fu.observer/</link>
 <description>Token unlock calendar and new DAO governance proposals, summarized in plain English. Data only, not advice.</description>
-<lastBuildDate>Fri, 11 Dec 2026 13:02:44 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 12:56:33 +0000</lastBuildDate>
+<item><title>[Direct-to-AIP] Wind-Down of Deprecated Aave V3 Markets (aave)</title><link>https://digest.fu.observer/p/aave-direct-to-aip-wind-down-of-deprecated-aave-v3-markets--26742.html</link>
+<guid isPermaLink="false">forum-aave-26742</guid><pubDate>Fri, 11 Dec 2026 23:49:11 +0000</pubDate>
+<description>LlamaRisk proposes replacing price feeds on the deprecated Aave V3 Scroll, Metis, zkSync and Soneium markets with fixed-price adapters and pushing rates up so remaining borrowers repay and suppliers exit.</description></item>
 <item><title>[ARFC] Launch USDC GSM on Aave V4 Ethereum Core Hub (aave)</title><link>https://digest.fu.observer/p/aave-arfc-launch-usdc-gsm-on-aave-v4-ethereum-core-hub--26735.html</link>
 <guid isPermaLink="false">forum-aave-26735</guid><pubDate>Fri, 11 Dec 2026 10:58:15 +0000</pubDate>
 <description>TokenLogic proposes a new USDC GHO Stability Module backed by Aave V4 Core Hub USDC, while the Aave V3 USDC module is wound down through changed fees.</description></item>
@@ -148,7 +151,4 @@
 <item><title>Risk Stewards: Cap and IRM Changes on Aave V4 / 2026.11.18 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-cap-and-irm-changes-on-aave-v4-2026-11-18--26440.html</link>
 <guid isPermaLink="false">forum-aave-26440</guid><pubDate>Wed, 18 Nov 2026 20:57:45 +0000</pubDate>
 <description>LlamaRisk recommends small Slope 1 rate increases on five Aave V4 stablecoin hub reserves and higher add caps for the NVDAc and METAc tokenized equities on the Base Equities Hub.</description></item>
-<item><title>Risk Stewards: Cap and IRM Changes on Aave V3 / 2026.11.18 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-cap-and-irm-changes-on-aave-v3-2026-11-18--26439.html</link>
-<guid isPermaLink="false">forum-aave-26439</guid><pubDate>Wed, 18 Nov 2026 20:55:32 +0000</pubDate>
-<description>LlamaRisk recommends Aave V3 cap changes (WBTC supply cap up, USDT borrow cap up, USDC borrow cap down, two Horizon caps down) and a set of stablecoin interest-rate tweaks across several instances.</description></item>
 </channel></rss>

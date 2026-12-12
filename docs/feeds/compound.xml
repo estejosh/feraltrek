@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: compound</title><link>https://digest.fu.observer/</link>
 <description>Token unlock calendar and new DAO governance proposals, summarized in plain English. Data only, not advice.</description>
-<lastBuildDate>Fri, 11 Dec 2026 13:02:44 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 12:56:33 +0000</lastBuildDate>
+<item><title>Comp Incentives Season 1 Concluded, Merkl Claim Campaign is Live &amp; Season 2 Started (compound)</title><link>https://digest.fu.observer/p/compound-comp-incentives-season-1-concluded-merkl-claim-campaign-is-live-season--d-8337.html</link>
+<guid isPermaLink="false">forum-compound-8337</guid><pubDate>Thu, 10 Dec 2026 16:13:11 +0000</pubDate>
+<description>Season 1 of the Merkl-distributed COMP incentive campaign ended with 18,000 COMP going to 8,680 addresses, claimable for 30 days, and Season 2 has started with updated reward rates.</description></item>
+<item><title>Compound Foundation: Monthly V4 Programme Update [November 2026] (compound)</title><link>https://digest.fu.observer/p/compound-compound-foundation-monthly-v4-programme-update-november-2026-d-8335.html</link>
+<guid isPermaLink="false">forum-compound-8335</guid><pubDate>Thu, 10 Dec 2026 12:29:00 +0000</pubDate>
+<description>The Compound Foundation&#x27;s sixth monthly V4 update says the programme is on track for audit readiness in May 2027, with Institutional USDG parameters published and Institutional USDC loans up 18% in November.</description></item>
 <item><title>Interim Risk and Execution Framework (compound)</title><link>https://digest.fu.observer/p/compound-interim-risk-and-execution-framework-d-8333.html</link>
 <guid isPermaLink="false">forum-compound-8333</guid><pubDate>Wed, 09 Dec 2026 18:06:24 +0000</pubDate>
 <description>The Treasury Management Committee proposes temporarily moving control of the Compound Timelock from the Governor to the committee&#x27;s Safe, if COMP holders approve it in an on-chain vote.</description></item>
