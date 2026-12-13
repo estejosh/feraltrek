@@ -1,5 +1,6 @@
 """Append one row per day to data/metrics_history.csv (plan step 2026-12-04: no channel without a counter).
-Columns: date, tokens, sitemap_pages, events_7d, events_30d, nostr_posts_total, nostr_reactions_replies, payments, indexed_results.
+Columns: date, tokens, sitemap_pages, events_7d, events_30d, nostr_posts_total, nostr_reactions_replies, payments, indexed_results, signups, signal.
+signal = yes if any of impressions, inbound email, signups, replies or payments is above 0; no data if any of them is unmeasured and none is above 0; otherwise no.
 Values we cannot measure are written as 'no data', never guessed. Re-running on the same day replaces that day's row."""
 import csv
 import datetime as dt
@@ -46,18 +47,36 @@ elif isinstance(posted, list):
 else:
     nposts = "no data"
 
-pay = load(PRIVATE / "payments.json", {"transfers": {}})
-row = [today.isoformat(), tokens, pages, e7, e30, nposts, "no data", len(pay.get("transfers", {})), "no data"]
+pay = load(PRIVATE / "payments.json", None)  # a missing file is "no data", not 0 payments
+npay = len(pay.get("transfers", {})) if isinstance(pay, dict) else "no data"
+subs = load(PRIVATE / "subscribers.json", None)  # same rule: missing file is "no data"
+nsubs = len(subs) if isinstance(subs, dict) else "no data"
+
+# Unmeasured today: impressions, inbound email and replies.
+# ponytail: signal only sees payments until Search Console and mail counts are wired in.
+def signal(vals):
+    nums = [v for v in vals if isinstance(v, (int, float))]
+    if any(v > 0 for v in nums):
+        return "yes"
+    return "no data" if len(nums) < len(vals) else "no"
+
+replies = "no data"
+signal_v = signal([None, None, nsubs, None, npay])  # impressions, email, signups, replies, payments
+row = [today.isoformat(), tokens, pages, e7, e30, nposts, replies, npay, "no data", nsubs, signal_v]
 
 path = ROOT / "data" / "metrics_history.csv"
-header = ["date", "tokens", "sitemap_pages", "events_7d", "events_30d", "nostr_posts_total", "nostr_reactions_replies", "payments", "indexed_results"]
+header = ["date", "tokens", "sitemap_pages", "events_7d", "events_30d", "nostr_posts_total", "nostr_reactions_replies", "payments", "indexed_results", "signups", "signal"]
 rows = []
 if path.exists():
     with open(path, newline="", encoding="utf-8") as fh:
         rows = [r for r in csv.reader(fh) if r and r[0] != "date" and r[0] != row[0]]
+for r in rows:  # rows from before the signups and signal columns: nothing was measured there
+    r += ["no data"] * (len(header) - len(r))
 with open(path, "w", newline="", encoding="utf-8") as fh:
     w = csv.writer(fh)
     w.writerow(header)
     w.writerows(rows)
     w.writerow(row)
 print("metrics_history:", dict(zip(header, row)))
+
+assert signal([None, None, 0, None, 0]) == "no data" and signal([0, 0, 0, 0, 0]) == "no" and signal([None, None, 1, None, "no data"]) == "yes"
