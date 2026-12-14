@@ -252,6 +252,20 @@ urls = [SITE] + urls_extra + [f"{SITE}p/{s['_slug']}.html" for s in sums if not 
     + "".join(f"<url><loc>{u}</loc></url>" for u in urls) + "</urlset>", encoding="utf-8")
 (DOCS / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n", encoding="utf-8")
 (DOCS / ".nojekyll").write_text("", encoding="utf-8")
+# Ferryman app protocol: the dashboard reads the manifest at the site origin. docs/ is the
+# origin root (docs/CNAME = digest.fu.observer), so these land at /.well-known/ on the live site.
+(DOCS / ".well-known").mkdir(exist_ok=True)
+(DOCS / ".well-known" / "ferryman-app.json").write_bytes((ROOT / "ferryman-app.json").read_bytes())
+_needs = len([l for l in (ROOT / "NEEDS_HUMAN.md").read_text(encoding="utf-8").splitlines()
+              if l.startswith("- ")])
+_fresh = (now - dt.datetime.fromisoformat(load(ROOT / "metrics.json", {}).get(
+    "updated", "1970-01-01T00:00:00+00:00"))).days
+(DOCS / ".well-known" / "ferryman-status.json").write_text(json.dumps({
+    "state": "ok" if _fresh <= 2 else "warn",
+    "summary": f"{len(sums)} governance summaries published; data last updated "
+               f"{now:%d %b %Y}" + ("." if _fresh <= 2 else f", {_fresh} days behind."),
+    "needs_you": _needs}, indent=2) + "\n", encoding="utf-8")
+
 pub = load(ROOT / "config" / "nostr_public.json", {})
 if pub.get("pk_hex"):
     (DOCS / ".well-known").mkdir(exist_ok=True)

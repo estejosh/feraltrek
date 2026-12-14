@@ -1,0 +1,35 @@
+{
+  "ferryman_app": 1,
+  "apps": [
+    {
+      "id": "feraltrek-governance-digest",
+      "name": "Governance Digest",
+      "project": "feraltrek",
+      "description": "Read plain-English DAO governance summaries.",
+      "url": "https://digest.fu.observer/",
+      "status": "https://digest.fu.observer/.well-known/ferryman-status.json",
+      "embed": false,
+      "walled": false
+    },
+    {
+      "id": "feraltrek-closing-soon",
+      "name": "Votes Closing Soon",
+      "project": "feraltrek",
+      "description": "See governance votes closing within seven days.",
+      "url": "https://digest.fu.observer/closing-soon/",
+      "status": "https://digest.fu.observer/.well-known/ferryman-status.json",
+      "embed": false,
+      "walled": false
+    },
+    {
+      "id": "feraltrek-unlock-calendar",
+      "name": "Token Unlock Calendar",
+      "project": "feraltrek",
+      "description": "Look up when a token's locked supply unlocks.",
+      "url": "https://digest.fu.observer/unlocks/",
+      "status": "https://digest.fu.observer/.well-known/ferryman-status.json",
+      "embed": false,
+      "walled": false
+    }
+  ]
+}
