@@ -1,5 +1,5 @@
 """Append one row per day to data/metrics_history.csv (plan step 2026-12-04: no channel without a counter).
-Columns: date, tokens, sitemap_pages, events_7d, events_30d, nostr_posts_total, nostr_reactions_replies, payments, indexed_results, signups, signal.
+Columns: date, tokens, sitemap_pages, events_7d, events_30d, nostr_posts_total, nostr_reactions_replies, payments, indexed_results, signups, signal, inbound_email.
 signal = yes if any of impressions, inbound email, signups, replies or payments is above 0; no data if any of them is unmeasured and none is above 0; otherwise no.
 Values we cannot measure are written as 'no data', never guessed. Re-running on the same day replaces that day's row."""
 import csv
@@ -52,20 +52,40 @@ npay = len(pay.get("transfers", {})) if isinstance(pay, dict) else "no data"
 subs = load(PRIVATE / "subscribers.json", None)  # same rule: missing file is "no data"
 nsubs = len(subs) if isinstance(subs, dict) else "no data"
 
-# Unmeasured today: impressions, inbound email and replies.
-# ponytail: signal only sees payments until Search Console and mail counts are wired in.
+# Unmeasured today: impressions (Search Console not wired in).
 def signal(vals):
     nums = [v for v in vals if isinstance(v, (int, float))]
     if any(v > 0 for v in nums):
         return "yes"
     return "no data" if len(nums) < len(vals) else "no"
 
-replies = "no data"
-signal_v = signal([None, None, nsubs, None, npay])  # impressions, email, signups, replies, payments
-row = [today.isoformat(), tokens, pages, e7, e30, nposts, replies, npay, "no data", nsubs, signal_v]
+def count_replies():
+    try:
+        import nostr
+        pub = load(nostr.PUBLIC, None)
+        found = nostr.mentions(pub["pk_hex"]) if pub else None
+        return len(found) if found is not None else "no data"
+    except Exception:
+        return "no data"
+
+
+def count_inbound():
+    # Received mail since the unlock calendar launched (11-26), not from agentmail.to (our own send tests).
+    # ponytail: last 100 messages only, spam counts too; filter senders if spam shows up.
+    try:
+        import agentmail
+        return sum("received" in (m.get("labels") or []) and (m.get("timestamp") or "") >= "2026-11-26"
+                   and "agentmail.to" not in (m.get("from") or "") for m in agentmail.list_messages())
+    except Exception:
+        return "no data"
+
+
+replies, inbound = count_replies(), count_inbound()
+signal_v = signal([None, inbound, nsubs, replies, npay])  # impressions, email, signups, replies, payments
+row = [today.isoformat(), tokens, pages, e7, e30, nposts, replies, npay, "no data", nsubs, signal_v, inbound]
 
 path = ROOT / "data" / "metrics_history.csv"
-header = ["date", "tokens", "sitemap_pages", "events_7d", "events_30d", "nostr_posts_total", "nostr_reactions_replies", "payments", "indexed_results", "signups", "signal"]
+header = ["date", "tokens", "sitemap_pages", "events_7d", "events_30d", "nostr_posts_total", "nostr_reactions_replies", "payments", "indexed_results", "signups", "signal", "inbound_email"]
 rows = []
 if path.exists():
     with open(path, newline="", encoding="utf-8") as fh:

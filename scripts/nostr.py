@@ -120,3 +120,25 @@ def publish(ev, relays=RELAYS):
         except Exception:
             pass
     return ok
+
+
+def mentions(pk_hex, relays=RELAYS):
+    """Ids of replies (kind 1) and reactions (kind 7) from others that tag pk_hex. None if no relay answered."""
+    import websocket
+    ids, answered = set(), False
+    for url in relays:
+        try:
+            ws = websocket.create_connection(url, timeout=10)
+            ws.send(json.dumps(["REQ", "m", {"kinds": [1, 7], "#p": [pk_hex], "limit": 500}]))
+            deadline = time.time() + 8
+            while time.time() < deadline:
+                msg = json.loads(ws.recv())
+                if msg[0] == "EOSE":
+                    answered = True
+                    break
+                if msg[0] == "EVENT" and msg[2].get("pubkey") != pk_hex:
+                    ids.add(msg[2]["id"])
+            ws.close()
+        except Exception:
+            pass
+    return ids if answered else None
