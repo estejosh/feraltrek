@@ -30,12 +30,10 @@ Two separate GitHub PATs for different purposes:
 ## Setup Process
 
 1. Get token values from Josh
-2. Run: \.\setup-tokens.ps1 -ReadonlyToken "value1" -FullToken "value2"\
-3. Tokens configured locally (not committed)
+2. setup-tokens.ps1 was removed 2026-12-16 (RT-3: it stored the token in plaintext). Do not restore it.
 
 ## Status
 
-- [x] Infrastructure set up (scripts, documentation)
 - [ ] Token values received
 - [ ] Repos cloned and explored
 - [ ] Patterns documented
@@ -43,6 +41,5 @@ Two separate GitHub PATs for different purposes:
 ## Security Notes
 
 - \.env.local\ is gitignored (never committed)
-- Tokens only set in local git config
 - Each token has minimal required scope
 
