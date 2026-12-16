@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Governance Digest: aave</title><link>https://digest.fu.observer/</link>
 <description>Token unlock calendar and new DAO governance proposals, summarized in plain English. Data only, not advice.</description>
-<lastBuildDate>Sat, 05 Dec 2026 12:56:19 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 12:56:33 +0000</lastBuildDate>
+<item><title>[Direct-to-AIP] Wind-Down of Deprecated Aave V3 Markets (aave)</title><link>https://digest.fu.observer/p/aave-direct-to-aip-wind-down-of-deprecated-aave-v3-markets--26742.html</link>
+<guid isPermaLink="false">forum-aave-26742</guid><pubDate>Fri, 11 Dec 2026 23:49:11 +0000</pubDate>
+<description>LlamaRisk proposes replacing price feeds on the deprecated Aave V3 Scroll, Metis, zkSync and Soneium markets with fixed-price adapters and pushing rates up so remaining borrowers repay and suppliers exit.</description></item>
+<item><title>[ARFC] Launch USDC GSM on Aave V4 Ethereum Core Hub (aave)</title><link>https://digest.fu.observer/p/aave-arfc-launch-usdc-gsm-on-aave-v4-ethereum-core-hub--26735.html</link>
+<guid isPermaLink="false">forum-aave-26735</guid><pubDate>Fri, 11 Dec 2026 10:58:15 +0000</pubDate>
+<description>TokenLogic proposes a new USDC GHO Stability Module backed by Aave V4 Core Hub USDC, while the Aave V3 USDC module is wound down through changed fees.</description></item>
+<item><title>[ARFC] Revision of XAUt Collateral Efficiency on Aave (aave)</title><link>https://digest.fu.observer/p/aave-arfc-revision-of-xaut-collateral-efficiency-on-aave--26729.html</link>
+<guid isPermaLink="false">forum-aave-26729</guid><pubDate>Thu, 10 Dec 2026 22:51:18 +0000</pubDate>
+<description>Proposes raising risk parameters for XAUt (tokenized gold) as collateral on Aave V3 and V4, adding a new E-Mode and onboarding it on the V4 Main Spoke.</description></item>
+<item><title>[Direct to AIP] Onboard USAT to the Aave App and Update Stable Vault Allocation (aave)</title><link>https://digest.fu.observer/p/aave-direct-to-aip-onboard-usat-to-the-aave-app-and-update-stable-vault-allocati--26715.html</link>
+<guid isPermaLink="false">forum-aave-26715</guid><pubDate>Wed, 09 Dec 2026 18:30:33 +0000</pubDate>
+<description>Aave Labs proposes adding USAT and an Avalanche lending strategy to the Aave App&#x27;s Stable Vault and expressing the vault&#x27;s mandate as DAO-approved allocation ranges.</description></item>
+<item><title>[Direct-to-AIP] Volatile Asset Interest Rate Adjustments (aave)</title><link>https://digest.fu.observer/p/aave-direct-to-aip-volatile-asset-interest-rate-adjustments--26698.html</link>
+<guid isPermaLink="false">forum-aave-26698</guid><pubDate>Tue, 08 Dec 2026 15:24:22 +0000</pubDate>
+<description>TokenLogic proposes tiered interest rate curves for volatile borrowable assets across Aave V3 and V4, covering 15 open and 36 deprecated-borrowing reserves.</description></item>
+<item><title>Risk Stewards: Add Cap Increases on Aave V4 / 2026.12.08 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-add-cap-increases-on-aave-v4-2026-12-08--26697.html</link>
+<guid isPermaLink="false">forum-aave-26697</guid><pubDate>Tue, 08 Dec 2026 11:03:12 +0000</pubDate>
+<description>LlamaRisk recommends raising Aave V4 add caps on Ethereum: WBTC on the Core Hub, WETH and wstETH on the Prime Hub.</description></item>
+<item><title>Risk Stewards: Supply and Borrow Cap Changes on Aave V3 / 2026.12.08 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-supply-and-borrow-cap-changes-on-aave-v3-2026-12-08--26696.html</link>
+<guid isPermaLink="false">forum-aave-26696</guid><pubDate>Tue, 08 Dec 2026 11:00:55 +0000</pubDate>
+<description>LlamaRisk recommends Aave V3 cap changes on 8 Dec 2026: lower USDC and USDT borrow caps on Core, a higher WETH borrow cap on Base, and several supply cap cuts.</description></item>
+<item><title>[Direct to AIP] Whitelist DeFi Saver as Flash Borrowers on Aave V3 (aave)</title><link>https://digest.fu.observer/p/aave-direct-to-aip-whitelist-defi-saver-as-flash-borrowers-on-aave-v3--26693.html</link>
+<guid isPermaLink="false">forum-aave-26693</guid><pubDate>Mon, 07 Dec 2026 18:16:49 +0000</pubDate>
+<description>Aave Labs proposes registering DeFi Saver contracts as zero-fee flash borrowers on seven Aave V3 instances, replacing older ones on three.</description></item>
+<item><title>Risk Stewards: Cap and IRM Changes on Aave V3 / 2026.12.07 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-cap-and-irm-changes-on-aave-v3-2026-12-07--26692.html</link>
+<guid isPermaLink="false">forum-aave-26692</guid><pubDate>Mon, 07 Dec 2026 14:30:42 +0000</pubDate>
+<description>LlamaRisk recommends Aave V3 cap and rate changes, including a higher WETH borrow cap on Core (1.5M to 1.95M) and a small USDT rate curve change.</description></item>
+<item><title>[ARFC] Certora &lt;&gt; Aave Security Partnership 2026–2027 (aave)</title><link>https://digest.fu.observer/p/aave-arfc-certora-aave-security-partnership-2026-2027--26691.html</link>
+<guid isPermaLink="false">forum-aave-26691</guid><pubDate>Mon, 07 Dec 2026 12:05:49 +0000</pubDate>
+<description>Certora proposes to stay as Aave DAO&#x27;s security partner for 12 months, 9 Nov 2026 to 8 Nov 2027, for 2,100,000 USD streamed in GHO.</description></item>
+<item><title>Risk Stewards: Borrow Cap Reductions on Aave V3 / 2026.12.05 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-borrow-cap-reductions-on-aave-v3-2026-12-05--26676.html</link>
+<guid isPermaLink="false">forum-aave-26676</guid><pubDate>Sat, 05 Dec 2026 15:19:25 +0000</pubDate>
+<description>LlamaRisk recommends cutting the WETH borrow cap on Aave V3 Core from 2,050,000 to 1,500,000, which pauses new WETH borrowing until debt falls below the new cap.</description></item>
 <item><title>Market Report: Aave During the 4-5 December Crash (aave)</title><link>https://digest.fu.observer/p/aave-market-report-aave-during-the-4-5-december-crash--26674.html</link>
 <guid isPermaLink="false">forum-aave-26674</guid><pubDate>Sat, 05 Dec 2026 12:36:04 +0000</pubDate>
 <description>A report says Aave V3 and V4 processed the largest liquidation volume in Aave&#x27;s history on 4-5 December, repaying $399.1M of debt with no bad debt accrued.</description></item>
@@ -118,37 +151,4 @@
 <item><title>Risk Stewards: Cap and IRM Changes on Aave V4 / 2026.11.18 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-cap-and-irm-changes-on-aave-v4-2026-11-18--26440.html</link>
 <guid isPermaLink="false">forum-aave-26440</guid><pubDate>Wed, 18 Nov 2026 20:57:45 +0000</pubDate>
 <description>LlamaRisk recommends small Slope 1 rate increases on five Aave V4 stablecoin hub reserves and higher add caps for the NVDAc and METAc tokenized equities on the Base Equities Hub.</description></item>
-<item><title>Risk Stewards: Cap and IRM Changes on Aave V3 / 2026.11.18 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-cap-and-irm-changes-on-aave-v3-2026-11-18--26439.html</link>
-<guid isPermaLink="false">forum-aave-26439</guid><pubDate>Wed, 18 Nov 2026 20:55:32 +0000</pubDate>
-<description>LlamaRisk recommends Aave V3 cap changes (WBTC supply cap up, USDT borrow cap up, USDC borrow cap down, two Horizon caps down) and a set of stablecoin interest-rate tweaks across several instances.</description></item>
-<item><title>[Direct-to-AIP] Asset Listing - USDC Plasma (aave)</title><link>https://digest.fu.observer/p/aave-direct-to-aip-asset-listing-usdc-plasma--26438.html</link>
-<guid isPermaLink="false">forum-aave-26438</guid><pubDate>Wed, 18 Nov 2026 16:18:15 +0000</pubDate>
-<description>TokenLogic proposes listing Circle&#x27;s native USDC on the Aave V3 Plasma instance, configured in line with USDT0, and adding it as a borrowable asset to eight eMode categories.</description></item>
-<item><title>Risk Stewards: Supply and Borrow Cap Changes on Aave V3 / 2026.11.17 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-supply-and-borrow-cap-changes-on-aave-v3-2026-11-17--26415.html</link>
-<guid isPermaLink="false">forum-aave-26415</guid><pubDate>Tue, 17 Nov 2026 19:04:56 +0000</pubDate>
-<description>LlamaRisk recommends changing supply and borrow caps on Aave V3 Mantle, Monad, BNB and Core, mostly reductions, with increases for mUSD on Monad and BTCB on BNB.</description></item>
-<item><title>[Risk Stewards] November 2026 - Stablecoin Interest Rate Adjustments (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-november-2026-stablecoin-interest-rate-adjustments--26414.html</link>
-<guid isPermaLink="false">forum-aave-26414</guid><pubDate>Tue, 17 Nov 2026 15:56:48 +0000</pubDate>
-<description>TokenLogic proposes interest-rate changes on 17 stablecoin reserves across Aave V3 and V4: higher Slope 1 on 16, lower on Base EURC, and Base USDC UOptimal from 90% to 92%.</description></item>
-<item><title>Risk Stewards: Supply and Borrow Cap Increases on Aave V3 / 2026.11.15 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-supply-and-borrow-cap-increases-on-aave-v3-2026-11-15--26376.html</link>
-<guid isPermaLink="false">forum-aave-26376</guid><pubDate>Sun, 15 Nov 2026 15:37:21 +0000</pubDate>
-<description>LlamaRisk recommends raising supply or borrow caps on four Aave V3 reserves (wstETH, mUSD, AAVE, EURe) across Core, Monad, Arbitrum and Gnosis, to be applied through the Risk Steward process.</description></item>
-<item><title>Aave Labs 180 Day Report (aave)</title><link>https://digest.fu.observer/p/aave-aave-labs-180-day-report--26342.html</link>
-<guid isPermaLink="false">forum-aave-26342</guid><pubDate>Fri, 13 Nov 2026 23:00:44 +0000</pubDate>
-<description>Aave Labs reports on its first 180 days as DAO service provider: about 97 team members, 6,096 tracked issues closed, 36 projects, and Aave V4 deposits growing to over 1.3 billion USD.</description></item>
-<item><title>Risk Stewards: Supply and Borrow Cap Changes on Aave V3 / 2026.11.13 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-supply-and-borrow-cap-changes-on-aave-v3-2026-11-13--26317.html</link>
-<guid isPermaLink="false">forum-aave-26317</guid><pubDate>Fri, 13 Nov 2026 15:42:33 +0000</pubDate>
-<description>LlamaRisk recommends one cap increase (cbBTC) and several cuts on Aave V3 Core and Mantle, including USDT0 supply cap 312.5M to 150M.</description></item>
-<item><title>Risk Stewards: Cap Increases on Aave V4 / 2026.11.13 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-cap-increases-on-aave-v4-2026-11-13--26316.html</link>
-<guid isPermaLink="false">forum-aave-26316</guid><pubDate>Fri, 13 Nov 2026 15:41:06 +0000</pubDate>
-<description>LlamaRisk recommends raising eight supply and borrow caps on Aave V4 (Ethereum and Avalanche), including USDC add cap 75M to 85M and USDt add cap 110M to 150M.</description></item>
-<item><title>Aave Labs. Request for Bounty Payout - November 2026 (aave)</title><link>https://digest.fu.observer/p/aave-aave-labs-request-for-bounty-payout-november-2026--26313.html</link>
-<guid isPermaLink="false">forum-aave-26313</guid><pubDate>Fri, 13 Nov 2026 15:16:18 +0000</pubDate>
-<description>Aave Labs asks for release of a 1,000 USD bounty for one valid bug bounty submission, plus a 100 USD Immunefi fee, 1,100 USD in total.</description></item>
-<item><title>[Direct-to-AIP] November 2026 - Funding Update (aave)</title><link>https://digest.fu.observer/p/aave-direct-to-aip-november-2026-funding-update--26312.html</link>
-<guid isPermaLink="false">forum-aave-26312</guid><pubDate>Fri, 13 Nov 2026 14:05:46 +0000</pubDate>
-<description>TokenLogic posts the November funding update: acquire GHO to extend runway, consolidate cross-network assets onto Ethereum, deposit idle ETH, and fund a bug bounty and incentives.</description></item>
-<item><title>[Direct-to-AIP] Ethena E-Mode Consolidation on Aave V3 (aave)</title><link>https://digest.fu.observer/p/aave-direct-to-aip-ethena-e-mode-consolidation-on-aave-v3--26304.html</link>
-<guid isPermaLink="false">forum-aave-26304</guid><pubDate>Fri, 13 Nov 2026 12:19:38 +0000</pubDate>
-<description>TokenLogic proposes common reference e-modes for Ethena collateral (USDe, sUSDe) on five Aave V3 markets and retiring legacy e-modes whose Pendle tokens have matured.</description></item>
 </channel></rss>

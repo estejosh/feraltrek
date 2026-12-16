@@ -1,0 +1,14 @@
+{
+  "id": "forum-aave-26697",
+  "space": "aave",
+  "title": "Risk Stewards: Add Cap Increases on Aave V4 / 2026.12.08",
+  "url": "https://governance.aave.com/t/risk-stewards-add-cap-increases-on-aave-v4-2026-12-08/26697",
+  "headline": "LlamaRisk recommends raising Aave V4 add caps on Ethereum: WBTC on the Core Hub, WETH and wstETH on the Prime Hub.",
+  "summary": "LlamaRisk recommends three add cap increases on Aave V4 Ethereum. WBTC on the Core Hub Main Spoke: from 1,800 to 3,600 (the cap is 91.3% used, 1,643 of 1,800, and would be about 45.6% after). WETH on the Prime Hub Bluechip Spoke: from 8,000 to 16,000. wstETH on the same spoke: from 20,000 to 30,000. The post reports supply concentration: the largest WBTC position holds about 18% of the reserve and the top twenty about 73%; the largest WETH position holds about 43% and the top twenty about 81%; the largest wstETH position holds about 16% and the top twenty about 78%. In all three, the top twenty positions borrow stablecoins against the asset, with health factors in the ranges the post gives (1.24 to 9.92 overall).",
+  "risk_flags": [
+    "supply concentration",
+    "cap increases on collateral assets"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-09"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "forum-sky-28597",
+  "space": "sky",
+  "title": "Collateralized Onchain Risk Engine (CORE) - Introduction and Description",
+  "url": "https://forum.sky.money/t/collateralized-onchain-risk-engine-core-introduction-and-description/28597",
+  "headline": "BA Labs introduces CORE, a Basel-inspired risk model that would replace the Atlas lending-market model for pricing the risk of Prime allocations, with new capital requirements phased in until May 2027.",
+  "summary": "The post introduces the Collateralized Onchain Risk Engine, a risk model developed by BA Labs with input from ecosystem participants and included in Atlas section A.3.2.2.1.1.1.1. It retires the previous lending-market model in favour of a more complete, Basel-inspired approach to price the risk of Primes' allocations. The post says capital requirements will be significantly larger once the model goes live in May 2027. Capital requirement ratios were locked on 1 November and scale linearly until 1 May 2027, when variable CORE ratios start. On the latest aggregated portfolio the post puts required risk capital at about $70M under CORE, against about $55M that Primes hold now. It argues that a 150% collateral ratio is not a true 50% buffer, because forced liquidations run against real order book depth, and liquidators are profit-driven rather than guaranteed backstops. A dashboard on the ramp-up plan is linked. Open questions: how Primes adjust to the larger capital requirement over the ramp-up.",
+  "risk_flags": [
+    "capital requirements rise from about $55M to about $70M",
+    "Atlas risk-model replacement",
+    "phased in until 1 May 2027"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-12"
+}

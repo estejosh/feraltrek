@@ -12,7 +12,7 @@
       "tokens": 2000000.0,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 17094.92,
+      "usd": 17987.95,
       "pct_of_max": 0.2
     },
     {
@@ -21,10 +21,10 @@
       "tokens": 4000000.0,
       "groups": "insiders",
       "type": "cliff",
-      "usd": 34189.85,
+      "usd": 35975.9,
       "pct_of_max": 0.4
     }
   ],
-  "price_usd": 0.008547462153891681,
-  "fetched": "2026-12-05"
+  "price_usd": 0.00899397604458828,
+  "fetched": "2026-12-11"
 }

@@ -1,0 +1,15 @@
+{
+  "id": "forum-aave-26742",
+  "space": "aave",
+  "title": "[Direct-to-AIP] Wind-Down of Deprecated Aave V3 Markets",
+  "url": "https://governance.aave.com/t/direct-to-aip-wind-down-of-deprecated-aave-v3-markets/26742",
+  "headline": "LlamaRisk proposes replacing price feeds on the deprecated Aave V3 Scroll, Metis, zkSync and Soneium markets with fixed-price adapters and pushing rates up so remaining borrowers repay and suppliers exit.",
+  "summary": "The post proposes swapping every remaining Chainlink price feed on the four deprecated Aave V3 markets for a fixed-price adapter, raising the reserve factor to 100% and the base borrow rate to 20%. The stated reason is that Scroll is moving to a permissioned network and its Chainlink feeds are scheduled for retirement in early January 2027, so the Scroll part is time-sensitive. A retired feed could make the oracle revert and block withdrawals by wallets with debt and all liquidations. As of 9 December 2026 the four markets hold $1.88M of supply and $266.9k of debt. The same proposal raises the reserve factor and rates on the frozen Aave V3 Sonic market, which carries $1.07M of debt mostly in USDC, and completes the freeze of the Aave V3 EtherFi instance on Ethereum ($17.0k supply, $2.7k debt). After execution on a chain, 22 Chainlink feeds across the four markets would no longer be read by Aave and could be retired. Open question: how remaining suppliers are protected while rates change.",
+  "risk_flags": [
+    "deprecates four markets",
+    "rate and reserve factor changes",
+    "time-sensitive: Scroll feeds retire early January 2027"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-12"
+}

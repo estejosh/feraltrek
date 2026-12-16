@@ -1,0 +1,11 @@
+{
+  "id": "forum-sky-28578",
+  "space": "sky",
+  "title": "Atlas Edit Weekly Cycle Proposal - Week Of 2026-12-07",
+  "url": "https://forum.sky.money/t/28578",
+  "headline": "Core GovOps submits this week's Atlas edits, including a capital-ratio phase-in plan, SKY holding and voting limits for two foundations, and grants to the Spark and Grove foundations.",
+  "summary": "Core GovOps proposes a set of edits to the Sky Atlas. Listed items: replace the temporary capital ratio requirements with a plan raising Prime Agent CRRs monthly through April 2027, and replace the Instance Financial RRC process for lending markets with the CORE CRR; bar the Sky Frontier Foundation and the Fortification Foundation from selling their SKY, or voting or delegating it outside a confirmed governance attack, from 10 December 2026, with disclosure of SKY transactions; require Genesis Agent Prime Agents to keep their SubProxy USDS, Dai and sUSDS at or above Eligible Genesis Capital with stated exceptions; authorize a January 2027 grant of 865,000 USDS to the Spark Foundation and 45,000 USDS to the Spark Asset Foundation; authorize a December 2026 grant of 800,000 USDS to the Grove Foundation; clarify the genesis supply of SPK and GROVE as 10,000,000,000 minted each; set the Osero SparkLend USDS deposit Rate Limit to 0; archive five Skybase invocations as failed; and make naming and housekeeping edits with no value changes. The full text is in a linked GitHub pull request. Open questions: not stated in the forum post.",
+  "risk_flags": ["treasury grants 1.71M USDS in total", "changes capital requirements", "restricts SKY holdings of two foundations"],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-08"
+}

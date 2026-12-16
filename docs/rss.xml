@@ -1,9 +1,120 @@
 <?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Token unlock calendar and DAO governance</title><link>https://digest.fu.observer/</link>
 <description>Token unlock calendar and new DAO governance proposals, summarized in plain English. Data only, not advice.</description>
-<lastBuildDate>Sat, 05 Dec 2026 12:56:19 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 12:56:33 +0000</lastBuildDate>
+<item><title>[Direct-to-AIP] Wind-Down of Deprecated Aave V3 Markets (aave)</title><link>https://digest.fu.observer/p/aave-direct-to-aip-wind-down-of-deprecated-aave-v3-markets--26742.html</link>
+<guid isPermaLink="false">forum-aave-26742</guid><pubDate>Fri, 11 Dec 2026 23:49:11 +0000</pubDate>
+<description>LlamaRisk proposes replacing price feeds on the deprecated Aave V3 Scroll, Metis, zkSync and Soneium markets with fixed-price adapters and pushing rates up so remaining borrowers repay and suppliers exit.</description></item>
+<item><title>Adopt a New Purpose, Vision, and Mission for the Lido DAO (lido)</title><link>https://digest.fu.observer/p/lido-adopt-a-new-purpose-vision-and-mission-for-the-lido-dao-64fd3d.html</link>
+<guid isPermaLink="false">0xb7eb7d9a72f95eec4d5c77b5900d16d401d641c307087a79523bd6d03864fd3d</guid><pubDate>Fri, 11 Dec 2026 14:30:38 +0000</pubDate>
+<description>Asks LDO holders to replace the Lido DAO&#x27;s purpose and mission statements with ones about building onchain finance, keeping the existing vision unchanged.</description></item>
+<item><title>Collateralized Onchain Risk Engine (CORE) - Introduction and Description (sky)</title><link>https://digest.fu.observer/p/sky-collateralized-onchain-risk-engine-core-introduction-and-description--28597.html</link>
+<guid isPermaLink="false">forum-sky-28597</guid><pubDate>Fri, 11 Dec 2026 14:26:52 +0000</pubDate>
+<description>BA Labs introduces CORE, a Basel-inspired risk model that would replace the Atlas lending-market model for pricing the risk of Prime allocations, with new capital requirements phased in until May 2027.</description></item>
+<item><title>Authorize an Active Treasury Management Mandate (lido)</title><link>https://digest.fu.observer/p/lido-authorize-an-active-treasury-management-mandate-5b99f3.html</link>
+<guid isPermaLink="false">0xe0808bda7472cbd57387179873126d239f56e5d318c488fe71d75bc9da5b99f3</guid><pubDate>Fri, 11 Dec 2026 14:21:36 +0000</pubDate>
+<description>Asks LDO holders to let the Treasury Management Committee manage up to US$21 million in a DAO-owned vault, with risk limits and an operating budget of up to US$102,000 a year.</description></item>
+<item><title>Update the Block Proposals SNOP from v4.0 to v4.5 (lido)</title><link>https://digest.fu.observer/p/lido-update-the-block-proposals-snop-from-v4-0-to-v4-5-4274fe.html</link>
+<guid isPermaLink="false">0x5c939e35e91784bbd70525057284bbe4265894afaa1c691a5941d220124274fe</guid><pubDate>Fri, 11 Dec 2026 14:02:37 +0000</pubDate>
+<description>Asks LDO holders to approve version 4.5 of the node operator block-proposal policy for Ethereum&#x27;s coming ePBS change, and to move builder and relay vetting from one committee to another.</description></item>
+<item><title>No Drama DAO: Foundations Optimistic Governance Committee (lido)</title><link>https://digest.fu.observer/p/lido-no-drama-dao-foundations-optimistic-governance-committee-31cccf.html</link>
+<guid isPermaLink="false">0x8ea459c50752d1df6302603f15033bfac4eaf084e5c70cf7c697d5c7c631cccf</guid><pubDate>Fri, 11 Dec 2026 13:24:20 +0000</pubDate>
+<description>Asks LDO holders to let three Lido-adjacent foundations approve routine off-chain corporate decisions by default unless enough LDO objects, run by a new three-member committee.</description></item>
+<item><title>Align Lido Alliance BORG Bylaws with Other Lido Foundations (lido)</title><link>https://digest.fu.observer/p/lido-align-lido-alliance-borg-bylaws-with-other-lido-foundations-c63e3f.html</link>
+<guid isPermaLink="false">0x2cda3c84e20f58f949bb98aca1d5357b762ae2249862a62adc51b83ff7c63e3f</guid><pubDate>Fri, 11 Dec 2026 12:47:42 +0000</pubDate>
+<description>Asks LDO holders to amend the Lido Alliance BORG Foundation&#x27;s bylaws so supervisor appointments, directors&#x27; pay and some community approvals follow the simpler rules used by two other Lido foundations.</description></item>
+<item><title>[ARFC] Launch USDC GSM on Aave V4 Ethereum Core Hub (aave)</title><link>https://digest.fu.observer/p/aave-arfc-launch-usdc-gsm-on-aave-v4-ethereum-core-hub--26735.html</link>
+<guid isPermaLink="false">forum-aave-26735</guid><pubDate>Fri, 11 Dec 2026 10:58:15 +0000</pubDate>
+<description>TokenLogic proposes a new USDC GHO Stability Module backed by Aave V4 Core Hub USDC, while the Aave V3 USDC module is wound down through changed fees.</description></item>
+<item><title>CIP-97: Migrate TSolver bonding pool (cow)</title><link>https://digest.fu.observer/p/cow-cip-97-migrate-tsolver-bonding-pool-46447a.html</link>
+<guid isPermaLink="false">0xa2df1f16b2d6a4c314040c6fba56b29987e4fc97e2d23792d9c4507f1446447a</guid><pubDate>Fri, 11 Dec 2026 10:39:08 +0000</pubDate>
+<description>TSolver proposes moving the funds of its old CoW Protocol bonding pool into a newly created pool whose creator address TSolver can use for vouching on every chain.</description></item>
+<item><title>MSC #15 - Settlement Summary (November 2026) (sky)</title><link>https://digest.fu.observer/p/sky-msc-15-settlement-summary-november-2026--28596.html</link>
+<guid isPermaLink="false">forum-sky-28596</guid><pubDate>Fri, 11 Dec 2026 01:21:58 +0000</pubDate>
+<description>The Amatsu operational executor agent posts draft November settlement figures for Spark, Grove and Keel under the Monthly Settlement Cycle; execution is still subject to approval.</description></item>
+<item><title>[ARFC] Revision of XAUt Collateral Efficiency on Aave (aave)</title><link>https://digest.fu.observer/p/aave-arfc-revision-of-xaut-collateral-efficiency-on-aave--26729.html</link>
+<guid isPermaLink="false">forum-aave-26729</guid><pubDate>Thu, 10 Dec 2026 22:51:18 +0000</pubDate>
+<description>Proposes raising risk parameters for XAUt (tokenized gold) as collateral on Aave V3 and V4, adding a new E-Mode and onboarding it on the V4 Main Spoke.</description></item>
+<item><title>Comp Incentives Season 1 Concluded, Merkl Claim Campaign is Live &amp; Season 2 Started (compound)</title><link>https://digest.fu.observer/p/compound-comp-incentives-season-1-concluded-merkl-claim-campaign-is-live-season--d-8337.html</link>
+<guid isPermaLink="false">forum-compound-8337</guid><pubDate>Thu, 10 Dec 2026 16:13:11 +0000</pubDate>
+<description>Season 1 of the Merkl-distributed COMP incentive campaign ended with 18,000 COMP going to 8,680 addresses, claimable for 30 days, and Season 2 has started with updated reward rates.</description></item>
+<item><title>CIP-96: Migrate Rizzolver bonding pool (cow)</title><link>https://digest.fu.observer/p/cow-cip-96-migrate-rizzolver-bonding-pool-1d66b0.html</link>
+<guid isPermaLink="false">0x7ab5611c408150d5b6334e1403087ba58f8ede03ab4b6097a54921278c1d66b0</guid><pubDate>Thu, 10 Dec 2026 15:46:22 +0000</pubDate>
+<description>Rizzolver says it lost access to the address that manages its CoW Protocol solver bonding pool, and asks the DAO to recognise a new pool and return the old pool&#x27;s funds to the original depositor.</description></item>
+<item><title>Compound Foundation: Monthly V4 Programme Update [November 2026] (compound)</title><link>https://digest.fu.observer/p/compound-compound-foundation-monthly-v4-programme-update-november-2026-d-8335.html</link>
+<guid isPermaLink="false">forum-compound-8335</guid><pubDate>Thu, 10 Dec 2026 12:29:00 +0000</pubDate>
+<description>The Compound Foundation&#x27;s sixth monthly V4 update says the programme is on track for audit readiness in May 2027, with Institutional USDG parameters published and Institutional USDC loans up 18% in November.</description></item>
+<item><title>[Direct to AIP] Onboard USAT to the Aave App and Update Stable Vault Allocation (aave)</title><link>https://digest.fu.observer/p/aave-direct-to-aip-onboard-usat-to-the-aave-app-and-update-stable-vault-allocati--26715.html</link>
+<guid isPermaLink="false">forum-aave-26715</guid><pubDate>Wed, 09 Dec 2026 18:30:33 +0000</pubDate>
+<description>Aave Labs proposes adding USAT and an Avalanche lending strategy to the Aave App&#x27;s Stable Vault and expressing the vault&#x27;s mandate as DAO-approved allocation ranges.</description></item>
+<item><title>Gnosis Ltd Quarterly Report - Q3 2026 (gnosis)</title><link>https://digest.fu.observer/p/gnosis-gnosis-ltd-quarterly-report-q3-2026--12871.html</link>
+<guid isPermaLink="false">forum-gnosis-12871</guid><pubDate>Wed, 09 Dec 2026 18:27:17 +0000</pubDate>
+<description>Gnosis Ltd&#x27;s Q3 2026 report says its Ethereum Economic Zone work is on track, the legacy Gnosis Pay consumer card closes on 20 December after a November data breach, and Circles is not on track.</description></item>
+<item><title>Interim Risk and Execution Framework (compound)</title><link>https://digest.fu.observer/p/compound-interim-risk-and-execution-framework-d-8333.html</link>
+<guid isPermaLink="false">forum-compound-8333</guid><pubDate>Wed, 09 Dec 2026 18:06:24 +0000</pubDate>
+<description>The Treasury Management Committee proposes temporarily moving control of the Compound Timelock from the Governor to the committee&#x27;s Safe, if COMP holders approve it in an on-chain vote.</description></item>
+<item><title>Request: liquidate the six LSEV2-SKY-A vaults that are below the 120% Liquidation Ratio (sky)</title><link>https://digest.fu.observer/p/sky-request-liquidate-the-six-lsev2-sky-a-vaults-that-are-below-the-120-liquidat--28592.html</link>
+<guid isPermaLink="false">forum-sky-28592</guid><pubDate>Wed, 09 Dec 2026 14:11:07 +0000</pubDate>
+<description>A forum post by an stUSDS holder asks Sky governance to enable liquidation of six lockstake vaults that the post says fall below the 120% Liquidation Ratio at the capped SKY price.</description></item>
+<item><title>LIP-43: Ensuring Compatibility with Ethereum&#x27;s Glamsterdam Upgrade (lido)</title><link>https://digest.fu.observer/p/lido-lip-43-ensuring-compatibility-with-ethereum-s-glamsterdam-upgrade--12277.html</link>
+<guid isPermaLink="false">forum-lido-12277</guid><pubDate>Wed, 09 Dec 2026 12:32:41 +0000</pubDate>
+<description>LIP-43 lists the minimal oracle and on-chain verifier changes Lido says it needs so its reporting and proof-based flows keep working through Ethereum&#x27;s Glamsterdam hardfork.</description></item>
+<item><title>Independent stress reading: GnosisDAO&#x27;s wstETH-backed USDC loans and core-grant coverage (public data, 8 Dec 2026) (gnosis)</title><link>https://digest.fu.observer/p/gnosis-independent-stress-reading-gnosisdao-s-wsteth-backed-usdc-loans-and-core---12862.html</link>
+<guid isPermaLink="false">forum-gnosis-12862</guid><pubDate>Tue, 08 Dec 2026 17:08:45 +0000</pubDate>
+<description>A forum post presents an outside analysis of GnosisDAO&#x27;s wstETH-backed USDC loans ($20.5m) and how long its core-grant funding would last.</description></item>
+<item><title>[Direct-to-AIP] Volatile Asset Interest Rate Adjustments (aave)</title><link>https://digest.fu.observer/p/aave-direct-to-aip-volatile-asset-interest-rate-adjustments--26698.html</link>
+<guid isPermaLink="false">forum-aave-26698</guid><pubDate>Tue, 08 Dec 2026 15:24:22 +0000</pubDate>
+<description>TokenLogic proposes tiered interest rate curves for volatile borrowable assets across Aave V3 and V4, covering 15 open and 36 deprecated-borrowing reserves.</description></item>
+<item><title>Risk Stewards: Add Cap Increases on Aave V4 / 2026.12.08 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-add-cap-increases-on-aave-v4-2026-12-08--26697.html</link>
+<guid isPermaLink="false">forum-aave-26697</guid><pubDate>Tue, 08 Dec 2026 11:03:12 +0000</pubDate>
+<description>LlamaRisk recommends raising Aave V4 add caps on Ethereum: WBTC on the Core Hub, WETH and wstETH on the Prime Hub.</description></item>
+<item><title>Risk Stewards: Supply and Borrow Cap Changes on Aave V3 / 2026.12.08 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-supply-and-borrow-cap-changes-on-aave-v3-2026-12-08--26696.html</link>
+<guid isPermaLink="false">forum-aave-26696</guid><pubDate>Tue, 08 Dec 2026 11:00:55 +0000</pubDate>
+<description>LlamaRisk recommends Aave V3 cap changes on 8 Dec 2026: lower USDC and USDT borrow caps on Core, a higher WETH borrow cap on Base, and several supply cap cuts.</description></item>
+<item><title>November 2026 Ranked Delegate Compensation (sky)</title><link>https://digest.fu.observer/p/sky-november-2026-ranked-delegate-compensation--28585.html</link>
+<guid isPermaLink="false">forum-sky-28585</guid><pubDate>Mon, 07 Dec 2026 23:23:13 +0000</pubDate>
+<description>Official record of November 2026 Ranked Delegate compensation for Sky: 90,721 USDS in total, paid from the Aligned Delegates Buffer.</description></item>
+<item><title>[Direct to AIP] Whitelist DeFi Saver as Flash Borrowers on Aave V3 (aave)</title><link>https://digest.fu.observer/p/aave-direct-to-aip-whitelist-defi-saver-as-flash-borrowers-on-aave-v3--26693.html</link>
+<guid isPermaLink="false">forum-aave-26693</guid><pubDate>Mon, 07 Dec 2026 18:16:49 +0000</pubDate>
+<description>Aave Labs proposes registering DeFi Saver contracts as zero-fee flash borrowers on seven Aave V3 instances, replacing older ones on three.</description></item>
+<item><title>Technical Scope: X Layer Spark Blue Chip USDC Morpho Vault spUSDG Market Onboarding (sky)</title><link>https://digest.fu.observer/p/sky-technical-scope-x-layer-spark-blue-chip-usdc-morpho-vault-spusdg-market-onbo--28583.html</link>
+<guid isPermaLink="false">forum-sky-28583</guid><pubDate>Mon, 07 Dec 2026 15:55:39 +0000</pubDate>
+<description>Spark proposes adding a USDC/spUSDG Morpho market to its Blue Chip USDC vault on X Layer, with the SPK poll running 7 to 10 Dec 2026.</description></item>
+<item><title>Bounty payout request for Immunefi bug #100523 (sky)</title><link>https://digest.fu.observer/p/sky-bounty-payout-request-for-immunefi-bug-100523--28581.html</link>
+<guid isPermaLink="false">forum-sky-28581</guid><pubDate>Mon, 07 Dec 2026 15:34:25 +0000</pubDate>
+<description>Sky Protocol Security requests a 7,500 USDS bug bounty payout for Immunefi report #100523, rated High severity.</description></item>
+<item><title>Risk Stewards: Cap and IRM Changes on Aave V3 / 2026.12.07 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-cap-and-irm-changes-on-aave-v3-2026-12-07--26692.html</link>
+<guid isPermaLink="false">forum-aave-26692</guid><pubDate>Mon, 07 Dec 2026 14:30:42 +0000</pubDate>
+<description>LlamaRisk recommends Aave V3 cap and rate changes, including a higher WETH borrow cap on Core (1.5M to 1.95M) and a small USDT rate curve change.</description></item>
+<item><title>[ARFC] Certora &lt;&gt; Aave Security Partnership 2026–2027 (aave)</title><link>https://digest.fu.observer/p/aave-arfc-certora-aave-security-partnership-2026-2027--26691.html</link>
+<guid isPermaLink="false">forum-aave-26691</guid><pubDate>Mon, 07 Dec 2026 12:05:49 +0000</pubDate>
+<description>Certora proposes to stay as Aave DAO&#x27;s security partner for 12 months, 9 Nov 2026 to 8 Nov 2027, for 2,100,000 USD streamed in GHO.</description></item>
+<item><title>LEGO Grant Proposal: Lodestar Remote-Signer (lido)</title><link>https://digest.fu.observer/p/lido-lego-grant-proposal-lodestar-remote-signer--12265.html</link>
+<guid isPermaLink="false">forum-lido-12265</guid><pubDate>Sun, 06 Dec 2026 05:11:25 +0000</pubDate>
+<description>The Lodestar team at ChainSafe asks for a $50,000 LEGO grant to build an open-source Ethereum validator signer that keeps keys inside hardware-protected environments.</description></item>
+<item><title>Product Proposal: Hack-secure stablecoin deposits via RWA backing (sky)</title><link>https://digest.fu.observer/p/sky-product-proposal-hack-secure-stablecoin-deposits-via-rwa-backing--28580.html</link>
+<guid isPermaLink="false">forum-sky-28580</guid><pubDate>Sat, 05 Dec 2026 20:22:16 +0000</pubDate>
+<description>A community member proposes a Sky vault backed by real-world assets with a 48-hour withdrawal timelock, 5% liquidity and maximum loss capped at 5% if hacked, at a rate 0.25 below the RWA rate.</description></item>
+<item><title>[December 17, 2026] Proposed Changes to Spark for Upcoming Spell (sky)</title><link>https://digest.fu.observer/p/sky-december-17-2026-proposed-changes-to-spark-for-upcoming-spell--28579.html</link>
+<guid isPermaLink="false">forum-sky-28579</guid><pubDate>Sat, 05 Dec 2026 20:13:20 +0000</pubDate>
+<description>Proposes ten changes to Spark across Ethereum, Arbitrum, X Layer and Base for the 17 December 2026 spell, covering savings products, rate limits, a vault onboarding, treasury grants and a token burn.</description></item>
+<item><title>Risk Stewards: Borrow Cap Reductions on Aave V3 / 2026.12.05 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-borrow-cap-reductions-on-aave-v3-2026-12-05--26676.html</link>
+<guid isPermaLink="false">forum-aave-26676</guid><pubDate>Sat, 05 Dec 2026 15:19:25 +0000</pubDate>
+<description>LlamaRisk recommends cutting the WETH borrow cap on Aave V3 Core from 2,050,000 to 1,500,000, which pauses new WETH borrowing until debt falls below the new cap.</description></item>
 <item><title>Market Report: Aave During the 4-5 December Crash (aave)</title><link>https://digest.fu.observer/p/aave-market-report-aave-during-the-4-5-december-crash--26674.html</link>
 <guid isPermaLink="false">forum-aave-26674</guid><pubDate>Sat, 05 Dec 2026 12:36:04 +0000</pubDate>
 <description>A report says Aave V3 and V4 processed the largest liquidation volume in Aave&#x27;s history on 4-5 December, repaying $399.1M of debt with no bad debt accrued.</description></item>
+<item><title>Atlas Edit Weekly Cycle Proposal - Week Of 2026-12-07 (sky)</title><link>https://digest.fu.observer/p/sky-atlas-edit-weekly-cycle-proposal-week-of-2026-12-07--28578.html</link>
+<guid isPermaLink="false">forum-sky-28578</guid><pubDate>Sat, 05 Dec 2026 00:19:42 +0000</pubDate>
+<description>Core GovOps submits this week&#x27;s Atlas edits, including a capital-ratio phase-in plan, SKY holding and voting limits for two foundations, and grants to the Spark and Grove foundations.</description></item>
+<item><title>PQ Guidance for v2-native DNSSEC implementation (ens)</title><link>https://digest.fu.observer/p/ens-pq-guidance-for-v2-native-dnssec-implementation--22570.html</link>
+<guid isPermaLink="false">forum-ens-22570</guid><pubDate>Fri, 04 Dec 2026 22:48:36 +0000</pubDate>
+<description>A post-quantum readiness review of ENS&#x27;s DNSSEC path, with steps the DAO could take now and requirements for a future v2-native implementation.</description></item>
+<item><title>Align Lido Alliance BORG Bylaws with Other Lido Foundations (lido)</title><link>https://digest.fu.observer/p/lido-align-lido-alliance-borg-bylaws-with-other-lido-foundations--12262.html</link>
+<guid isPermaLink="false">forum-lido-12262</guid><pubDate>Fri, 04 Dec 2026 18:59:32 +0000</pubDate>
+<description>Proposes amending the Lido Alliance BORG Foundation&#x27;s bylaws so supervisor appointment, directors&#x27; pay and some community approvals follow the same rules as the other two Lido foundations.</description></item>
+<item><title>No Drama DAO: Foundations Optimistic Governance Committee (lido)</title><link>https://digest.fu.observer/p/lido-no-drama-dao-foundations-optimistic-governance-committee--12261.html</link>
+<guid isPermaLink="false">forum-lido-12261</guid><pubDate>Fri, 04 Dec 2026 17:29:57 +0000</pubDate>
+<description>Proposes letting a three-member committee use optimistic approval, where a proposal passes unless enough LDO objects, for certain corporate decisions of three Lido foundations.</description></item>
 <item><title>[Draft] [Executable] Transfer idle ETH from the DAO wallet to the Endowment (ens)</title><link>https://digest.fu.observer/p/ens-draft-executable-transfer-idle-eth-from-the-dao-wallet-to-the-endowment--22569.html</link>
 <guid isPermaLink="false">forum-ens-22569</guid><pubDate>Fri, 04 Dec 2026 16:41:01 +0000</pubDate>
 <description>A draft executable proposal to move 4,450 ETH of idle funds from the ENS DAO wallet to the ENS Endowment.</description></item>
@@ -22,6 +133,9 @@
 <item><title>Risk Stewards: Supply and Borrow Cap Changes on Aave V3 / 2026.12.04 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-supply-and-borrow-cap-changes-on-aave-v3-2026-12-04--26657.html</link>
 <guid isPermaLink="false">forum-aave-26657</guid><pubDate>Fri, 04 Dec 2026 13:34:21 +0000</pubDate>
 <description>LlamaRisk recommends raising two supply caps and lowering several other supply and borrow caps across Aave V3 Core, Base, X Layer and Mantle, to be applied through the Risk Steward process.</description></item>
+<item><title>KPK x Balancer DAO: Mandate Retrospective, February 2023 to September 2026 (balancer)</title><link>https://digest.fu.observer/p/balancer-kpk-x-balancer-dao-mandate-retrospective-february-2023-to-september-202-r-7327.html</link>
+<guid isPermaLink="false">forum-balancer-7327</guid><pubDate>Fri, 04 Dec 2026 11:22:41 +0000</pubDate>
+<description>KPK, the Balancer DAO&#x27;s treasury manager, published a retrospective of its mandate from February 2023 to September 2026, reporting $1.55m in gross DeFi results and no funds lost in three incidents.</description></item>
 <item><title>Community Multi-sig Update Thread (compound)</title><link>https://digest.fu.observer/p/compound-community-multi-sig-update-thread-d-8320.html</link>
 <guid isPermaLink="false">forum-compound-8320</guid><pubDate>Thu, 03 Dec 2026 21:37:56 +0000</pubDate>
 <description>The Compound Community Multi-sig completed a signer update on all 11 chains, adding two signers and moving to a 5-of-11 threshold structure.</description></item>
@@ -37,118 +151,4 @@
 <item><title>Decouple Optimism stETH rate updates from Accounting Oracle report execution (lido)</title><link>https://digest.fu.observer/p/lido-decouple-optimism-steth-rate-updates-from-accounting-oracle-report-executio--12257.html</link>
 <guid isPermaLink="false">forum-lido-12257</guid><pubDate>Thu, 03 Dec 2026 15:44:34 +0000</pubDate>
 <description>A post proposes moving Optimism&#x27;s stETH rate updates to a separate automated workflow instead of sending them with every Lido Accounting Oracle report.</description></item>
-<item><title>No Drama DAO: Optimistic Off-Chain Governance Framework (lido)</title><link>https://digest.fu.observer/p/lido-no-drama-dao-optimistic-off-chain-governance-framework--12255.html</link>
-<guid isPermaLink="false">forum-lido-12255</guid><pubDate>Thu, 03 Dec 2026 13:44:14 +0000</pubDate>
-<description>A proposal would let the Lido DAO give committees a standing mandate to make routine, low-risk decisions, with a forum period and a 3-day off-chain objection vote that blocks a decision only if 5M LDO objects.</description></item>
-<item><title>Everyday UNI holders and delegation: what they don&#x27;t realize, from the wallet-support side (uniswap)</title><link>https://digest.fu.observer/p/uniswap-everyday-uni-holders-and-delegation-what-they-don-t-realize-from-the-wal--26377.html</link>
-<guid isPermaLink="false">forum-uniswap-26377</guid><pubDate>Thu, 03 Dec 2026 11:58:28 +0000</pubDate>
-<description>A wallet-support employee describes why everyday UNI holders often do not vote, citing confusion about delegation, gas cost and exchange-held tokens, and asks governance how wallets should point holders to voting guidance.</description></item>
-<item><title>Risk Stewards: Cap Changes on Aave V4 / 2026.12.03 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-cap-changes-on-aave-v4-2026-12-03--26642.html</link>
-<guid isPermaLink="false">forum-aave-26642</guid><pubDate>Thu, 03 Dec 2026 11:32:48 +0000</pubDate>
-<description>LlamaRisk says it will cut the WBTC and cbBTC draw caps on the Lombard BTC Spoke to zero and raise USDt and USDe caps on two Avalanche spokes, through the Risk Steward process.</description></item>
-<item><title>Risk Stewards: Cap and IRM Changes on Aave V3 / 2026.12.03 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-cap-and-irm-changes-on-aave-v3-2026-12-03--26641.html</link>
-<guid isPermaLink="false">forum-aave-26641</guid><pubDate>Thu, 03 Dec 2026 11:30:56 +0000</pubDate>
-<description>LlamaRisk says it will lower borrow caps for USDC and USDT and the supply cap for sUSDe on Aave V3 Core, and raise the optimal usage ratio for mUSD on Aave V3 Monad, through the Risk Steward process.</description></item>
-<item><title>Post-Mortem for Immunefi bug report #91504 (sky)</title><link>https://digest.fu.observer/p/sky-post-mortem-for-immunefi-bug-report-91504--28570.html</link>
-<guid isPermaLink="false">forum-sky-28570</guid><pubDate>Thu, 03 Dec 2026 03:41:33 +0000</pubDate>
-<description>A post-mortem on a September 2026 report that Sky&#x27;s indexer could attribute staking balances to the zero address, overstating one delegate&#x27;s total by about 31.8 million SKY; fixed in late September.</description></item>
-<item><title>Post-Mortem for Immunefi bug report #90100 (sky)</title><link>https://digest.fu.observer/p/sky-post-mortem-for-immunefi-bug-report-90100--28569.html</link>
-<guid isPermaLink="false">forum-sky-28569</guid><pubDate>Thu, 03 Dec 2026 03:40:03 +0000</pubDate>
-<description>A post-mortem on an August 2026 report that Sky portal queries silently capped results at 1,000 rows, which could skew poll tallies; the post says no published result was affected.</description></item>
-<item><title>Post-Mortem for Immunefi bug report #85721 (sky)</title><link>https://digest.fu.observer/p/sky-post-mortem-for-immunefi-bug-report-85721--28568.html</link>
-<guid isPermaLink="false">forum-sky-28568</guid><pubDate>Thu, 03 Dec 2026 03:38:14 +0000</pubDate>
-<description>A post-mortem on a July 2026 report that the Sky Governance Portal could miscount a voter&#x27;s SKY weight in polls; the team says no past poll outcome was affected and no funds were at risk.</description></item>
-<item><title>LlamaRisk Mid-Term Update: Epoch 4 (aave)</title><link>https://digest.fu.observer/p/aave-llamarisk-mid-term-update-epoch-4--26630.html</link>
-<guid isPermaLink="false">forum-aave-26630</guid><pubDate>Wed, 02 Dec 2026 23:55:25 +0000</pubDate>
-<description>LlamaRisk reports on the first half of its Epoch 4 term as Aave&#x27;s risk service provider, covering its LlamaGuard risk oracles, 402 Risk Steward updates and incident response.</description></item>
-<item><title>GROVE Purchase Plan: Monthly Reports (sky)</title><link>https://digest.fu.observer/p/sky-grove-purchase-plan-monthly-reports--28567.html</link>
-<guid isPermaLink="false">forum-sky-28567</guid><pubDate>Wed, 02 Dec 2026 18:22:19 +0000</pubDate>
-<description>A thread where Grove will post monthly reports on its GROVE Purchase Plan, a two-tranche buying plan approved by GROVE holders on November 12, 2026.</description></item>
-<item><title>[December 17, 2026] - Proposed Changes to Grove for Upcoming Spell (sky)</title><link>https://digest.fu.observer/p/sky-december-17-2026-proposed-changes-to-grove-for-upcoming-spell--28566.html</link>
-<guid isPermaLink="false">forum-sky-28566</guid><pubDate>Wed, 02 Dec 2026 18:02:15 +0000</pubDate>
-<description>The December 17 Grove spell would send 800,000 USDS to the Grove Foundation as its December grant and lower the daily swap rate limit on a Uniswap v3 AUSD/USDC pool from 100M to 10M.</description></item>
-<item><title>Compound x Immunefi Year 3 Renewal (compound)</title><link>https://digest.fu.observer/p/compound-compound-x-immunefi-year-3-renewal-d-8316.html</link>
-<guid isPermaLink="false">forum-compound-8316</guid><pubDate>Wed, 02 Dec 2026 18:02:14 +0000</pubDate>
-<description>Immunefi proposes renewing Compound&#x27;s bug bounty and triage program for one year at a fixed $60,375 fee, with Compound V4 added to scope once deployed.</description></item>
-<item><title>Safenet Aegis Rewards Distribution - Period 3 (safe)</title><link>https://digest.fu.observer/p/safe-safenet-aegis-rewards-distribution-period-3-e-7230.html</link>
-<guid isPermaLink="false">forum-safe-7230</guid><pubDate>Wed, 02 Dec 2026 15:08:45 +0000</pubDate>
-<description>Safenet Aegis rewards for period 3 (Nov 10 to Nov 24, 2026) were distributed on December 2, 2026 through the permissionless approval process under SEP-56.</description></item>
-<item><title>SAEP-27: Update SubProxy Management to fund stSPK staking rewards from SPK buybacks (sky)</title><link>https://digest.fu.observer/p/sky-saep-27-update-subproxy-management-to-fund-stspk-staking-rewards-from-spk-bu--28563.html</link>
-<guid isPermaLink="false">forum-sky-28563</guid><pubDate>Wed, 02 Dec 2026 13:52:37 +0000</pubDate>
-<description>A Spark proposal would split SPK bought back each month 30% burned and 70% paid as staking rewards to stSPK holders, and would burn 203.8M SPK already bought back.</description></item>
-<item><title>Risk Stewards: Supply and Borrow Cap Changes on Aave V3 / 2026.12.02 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-supply-and-borrow-cap-changes-on-aave-v3-2026-12-02--26615.html</link>
-<guid isPermaLink="false">forum-aave-26615</guid><pubDate>Wed, 02 Dec 2026 12:15:31 +0000</pubDate>
-<description>LlamaRisk recommends four Aave V3 cap changes: raise the WBTC supply cap, and lower the cbBTC borrow cap and the USDe and sUSDe supply caps.</description></item>
-<item><title>ENS-Backed Credit for the ENS DAO Treasury (ens)</title><link>https://digest.fu.observer/p/ens-ens-backed-credit-for-the-ens-dao-treasury--22567.html</link>
-<guid isPermaLink="false">forum-ens-22567</guid><pubDate>Wed, 02 Dec 2026 11:20:55 +0000</pubDate>
-<description>A forum post floats an ENS DAO lending facility that would lend treasury stablecoins to ENS holders against locked ENS collateral.</description></item>
-<item><title>LEGO Grant Proposal: DVTEE (lido)</title><link>https://digest.fu.observer/p/lido-lego-grant-proposal-dvtee--12251.html</link>
-<guid isPermaLink="false">forum-lido-12251</guid><pubDate>Tue, 01 Dec 2026 22:07:36 +0000</pubDate>
-<description>Obol proposes a LEGO grant for DVTEE, a remote signer for distributed validators that keeps key shares inside AMD SEV-SNP hardware enclaves.</description></item>
-<item><title>OpCo Update November 2026 (arbitrum)</title><link>https://digest.fu.observer/p/arbitrum-opco-update-november-2026--31799.html</link>
-<guid isPermaLink="false">forum-arbitrum-31799</guid><pubDate>Tue, 01 Dec 2026 19:52:41 +0000</pubDate>
-<description>Arbitrum&#x27;s operating company reports November progress: a passed USDG initiative, 1,800 ETH moved to treasury managers, and the rewards program for delegates continuing into 2027.</description></item>
-<item><title>Risk Month in Review: November 2026 (sky)</title><link>https://digest.fu.observer/p/sky-risk-month-in-review-november-2026--28557.html</link>
-<guid isPermaLink="false">forum-sky-28557</guid><pubDate>Tue, 01 Dec 2026 19:33:26 +0000</pubDate>
-<description>BA Labs&#x27; November review covers stUSDS keeper and rate changes, including borrowing being closed to new debt on December 1.</description></item>
-<item><title>Upgrade 22: Lagoon, Interop and ZK Proofs (optimism)</title><link>https://digest.fu.observer/p/optimism-upgrade-22-lagoon-interop-and-zk-proofs--11012.html</link>
-<guid isPermaLink="false">forum-optimism-11012</guid><pubDate>Tue, 01 Dec 2026 19:12:54 +0000</pubDate>
-<description>OP Labs proposes Upgrade 22: contracts v10.0.0, the Lagoon hardfork, OP Mainnet and Unichain interop, ZK dispute games, and per-chain withdrawal delays.</description></item>
-<item><title>Bootstrapping Governance Poll - December 1, 2026 - Temporary Use of Genesis Capital by Grove (sky)</title><link>https://digest.fu.observer/p/sky-bootstrapping-governance-poll-december-1-2026-temporary-use-of-genesis-capit--28555.html</link>
-<guid isPermaLink="false">forum-sky-28555</guid><pubDate>Tue, 01 Dec 2026 17:32:53 +0000</pubDate>
-<description>Sky Core announces an out-of-schedule Bootstrapping Governance Poll on Atlas edits letting Grove temporarily use part of its Genesis Capital for a strategic SKY investment.</description></item>
-<item><title>Grove Artifact Edit Proposal: Strategic Investment in SKY Tokens (sky)</title><link>https://digest.fu.observer/p/sky-grove-artifact-edit-proposal-strategic-investment-in-sky-tokens--28552.html</link>
-<guid isPermaLink="false">forum-sky-28552</guid><pubDate>Tue, 01 Dec 2026 16:54:31 +0000</pubDate>
-<description>Grove proposes adding a Strategic Investments section to its Artifact and recording a forward purchase of SKY tokens, funded with 5.25M USD, as its first one.</description></item>
-<item><title>Rewarding Active Delegates - November 2026 Results (arbitrum)</title><link>https://digest.fu.observer/p/arbitrum-rewarding-active-delegates-november-2026-results--31798.html</link>
-<guid isPermaLink="false">forum-arbitrum-31798</guid><pubDate>Tue, 01 Dec 2026 15:30:45 +0000</pubDate>
-<description>The OpCo says the Arbitrum delegate rewards program (RAD) will continue in 2027 but stop paying for off-chain temperature-check votes, and reports November results.</description></item>
-<item><title>ENS DAO Newsletter #125 — 12/01/2026 (ens)</title><link>https://digest.fu.observer/p/ens-ens-dao-newsletter-125-12-01-2026--22560.html</link>
-<guid isPermaLink="false">forum-ens-22560</guid><pubDate>Tue, 01 Dec 2026 14:15:12 +0000</pubDate>
-<description>ENS DAO Newsletter #125 reports two endowment-policy votes passed with over 89% approval, a DNSSEC upgrade pending, and a November financial report.</description></item>
-<item><title>Lido Automation Owner Multisig: Scope and Signers (lido)</title><link>https://digest.fu.observer/p/lido-lido-automation-owner-multisig-scope-and-signers--12250.html</link>
-<guid isPermaLink="false">forum-lido-12250</guid><pubDate>Tue, 01 Dec 2026 12:41:45 +0000</pubDate>
-<description>A forum post discloses the Lido Automation Owner multisig, a 3-of-5 signer group that manages the automated cross-chain staking sync for CCIP Direct Staking.</description></item>
-<item><title>AL Development Update | November 2026 (aave)</title><link>https://digest.fu.observer/p/aave-al-development-update-november-2026--26595.html</link>
-<guid isPermaLink="false">forum-aave-26595</guid><pubDate>Tue, 01 Dec 2026 12:25:42 +0000</pubDate>
-<description>Aave Labs&#x27; November 2026 development update reports the V3.8 upgrade, more than $2B in Aave V4 deposits and the Aave App launch.</description></item>
-<item><title>Risk Stewards: Cap and IRM Changes on Aave V3 / 2026.12.01 (aave)</title><link>https://digest.fu.observer/p/aave-risk-stewards-cap-and-irm-changes-on-aave-v3-2026-12-01--26594.html</link>
-<guid isPermaLink="false">forum-aave-26594</guid><pubDate>Tue, 01 Dec 2026 12:02:47 +0000</pubDate>
-<description>LlamaRisk recommends cap and interest-rate changes on Aave V3 Core, Monad and Horizon for 1 December 2026.</description></item>
-<item><title>Active Treasury Management Mandate (lido)</title><link>https://digest.fu.observer/p/lido-active-treasury-management-mandate--12238.html</link>
-<guid isPermaLink="false">forum-lido-12238</guid><pubDate>Mon, 30 Nov 2026 18:39:55 +0000</pubDate>
-<description>A proposal asks Lido DAO to let its Treasury Management Committee actively manage up to $21 million of the treasury in a DAO-owned vault.</description></item>
-<item><title>2027 Ecosystem Grant Request (EGG) of $35M Baseline: Executing GOOSE-4 (lido)</title><link>https://digest.fu.observer/p/lido-2027-ecosystem-grant-request-egg-of-35m-baseline-executing-goose-4--12237.html</link>
-<guid isPermaLink="false">forum-lido-12237</guid><pubDate>Mon, 30 Nov 2026 18:25:38 +0000</pubDate>
-<description>The 2027 Ecosystem Grant Request asks for a $35M baseline to fund the Lido Foundations in delivering the GOOSE-4 goals.</description></item>
-<item><title>GOOSE-4: Lido DAO Goals for 2027 (lido)</title><link>https://digest.fu.observer/p/lido-goose-4-lido-dao-goals-for-2027--12236.html</link>
-<guid isPermaLink="false">forum-lido-12236</guid><pubDate>Mon, 30 Nov 2026 17:28:29 +0000</pubDate>
-<description>GOOSE-4 sets Lido DAO&#x27;s goals for 2027: scale its product portfolio and keep staking lean and resilient through upcoming Ethereum changes.</description></item>
-<item><title>Technical scope for Test Halo cBEAM activation (sky)</title><link>https://digest.fu.observer/p/sky-technical-scope-for-test-halo-cbeam-activation--28544.html</link>
-<guid isPermaLink="false">forum-sky-28544</guid><pubDate>Mon, 30 Nov 2026 15:40:58 +0000</pubDate>
-<description>A technical scope post describes authorizing the Test Halo cBEAM to adjust the Test NFAT Facility&#x27;s rate limits through the PAS Configurator.</description></item>
-<item><title>Technical Scope for the Test Halo Launch and NFAT Facility initialization (sky)</title><link>https://digest.fu.observer/p/sky-technical-scope-for-the-test-halo-launch-and-nfat-facility-initialization--28543.html</link>
-<guid isPermaLink="false">forum-sky-28543</guid><pubDate>Mon, 30 Nov 2026 15:37:10 +0000</pubDate>
-<description>A technical scope post describes the spell that would initialize the Test NFAT Facility for the Test Halo pilot on Ethereum mainnet.</description></item>
-<item><title>SAEP-26: Strategic investment in SKY tokens (sky)</title><link>https://digest.fu.observer/p/sky-saep-26-strategic-investment-in-sky-tokens--28542.html</link>
-<guid isPermaLink="false">forum-sky-28542</guid><pubDate>Mon, 30 Nov 2026 15:20:24 +0000</pubDate>
-<description>SAEP-26 proposes that Spark add SKY as a strategic investment through a 5 million USDS forward purchase from Galaxy Trading Asia, delivered in six monthly parts from September 2027.</description></item>
-<item><title>Sky Frontier Foundation Announces Galaxy Digital-Led Investor Group Has Signed Agreement to Acquire ~3.2 Billion SKY Tokens to Enable Repayment of Largest stUSDS Borrowing Position (sky)</title><link>https://digest.fu.observer/p/sky-sky-frontier-foundation-announces-galaxy-digital-led-investor-group-has-sign--28541.html</link>
-<guid isPermaLink="false">forum-sky-28541</guid><pubDate>Mon, 30 Nov 2026 14:30:06 +0000</pubDate>
-<description>Sky Frontier Foundation announces that a Galaxy Digital-led investor group signed an agreement to acquire about 3.2 billion SKY tokens for about $103 million.</description></item>
-<item><title>Bring protocol position tracking, alerts, and an opt-in lock into Aave App (aave)</title><link>https://digest.fu.observer/p/aave-bring-protocol-position-tracking-alerts-and-an-opt-in-lock-into-aave-app--26576.html</link>
-<guid isPermaLink="false">forum-aave-26576</guid><pubDate>Mon, 30 Nov 2026 13:01:30 +0000</pubDate>
-<description>A community member suggests adding position tracking, health-factor alerts and an opt-in delayed withdrawal lock to the Aave App.</description></item>
-<item><title>[ARFC] Aave Codebase Licence Records Alignment (aave)</title><link>https://digest.fu.observer/p/aave-arfc-aave-codebase-licence-records-alignment--26571.html</link>
-<guid isPermaLink="false">forum-aave-26571</guid><pubDate>Mon, 30 Nov 2026 12:28:36 +0000</pubDate>
-<description>An ARFC asks the Aave DAO to confirm how its codebases are licensed and to ratify one authoritative onchain licence record per release for Aave V3.1 to V3.7.</description></item>
-<item><title>Urgent: Out-of-Schedule Spell (SFF Transfer - Nov 26) Still Stalled After 4 Days (sky)</title><link>https://digest.fu.observer/p/sky-urgent-out-of-schedule-spell-sff-transfer-nov-26-still-stalled-after-4-days--28538.html</link>
-<guid isPermaLink="false">forum-sky-28538</guid><pubDate>Sun, 29 Nov 2026 23:25:06 +0000</pubDate>
-<description>A forum post says the November 26 out-of-schedule spell for a 25M USDS transfer to SFF had not reached its vote threshold four days after going live.</description></item>
-<item><title>Delayed Migration Penalty Update - December 3rd Spell (sky)</title><link>https://digest.fu.observer/p/sky-delayed-migration-penalty-update-december-3rd-spell--28537.html</link>
-<guid isPermaLink="false">forum-sky-28537</guid><pubDate>Sun, 29 Nov 2026 23:05:09 +0000</pubDate>
-<description>The December 3rd spell is planned to raise the MKR to SKY Delayed Upgrade Penalty by 1 percentage point, from 5% to 6%.</description></item>
-<item><title>Proposal: Sustainable stUSDS Liquidity Recovery and Protocol Capital Preservation (sky)</title><link>https://digest.fu.observer/p/sky-proposal-sustainable-stusds-liquidity-recovery-and-protocol-capital-preserva--28535.html</link>
-<guid isPermaLink="false">forum-sky-28535</guid><pubDate>Sun, 29 Nov 2026 22:50:13 +0000</pubDate>
-<description>A community member suggests that any financial support to related-party borrowers be structured as repayable loans, and asks whether the 25 million USDS allocation to SFF could include a capital recovery mechanism.</description></item>
 </channel></rss>

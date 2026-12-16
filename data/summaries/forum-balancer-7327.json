@@ -1,0 +1,11 @@
+{
+  "id": "forum-balancer-7327",
+  "space": "balancer",
+  "title": "KPK x Balancer DAO: Mandate Retrospective, February 2023 to September 2026",
+  "url": "https://forum.balancer.fi/t/7327",
+  "headline": "KPK, the Balancer DAO's treasury manager, published a retrospective of its mandate from February 2023 to September 2026, reporting $1.55m in gross DeFi results and no funds lost in three incidents.",
+  "summary": "The report reviews almost four years of KPK's non-custodial treasury management for Balancer DAO, from when the treasury Safe went live on 6 February 2023 to 30 September 2026. KPK reports $1.55m in gross DeFi results, of which $1.12m remained with the DAO after fees, a positive result in all 44 months, and about 4.2% a year on the average managed treasury. It says the mandate went through three major incidents (the USDC depeg in March 2023, the Balancer V2 exploit in November 2025 and the rsETH bridge incident in April 2026) and that no funds were lost. The managed treasury grew from $5.65m at launch to a peak of $20.30m in August 2025, was $13.72m by December 2025, and was $10.22m by September 2026 after payments made on the DAO's behalf, mainly OpCo funding and veBAL compensation. KPK reports gross stablecoin runway rising from 1.27 years in December 2024 to 2.94 years in September 2026, and fees of $430,638 under BIP-162, waived since April 2026. The report notes that BIP-928, approved on 29 September 2026, starts an orderly wind-down ending with a treasury redemption in May 2027, and that KPK will keep managing the treasury without fees until then. Figures are KPK's own reporting. Open questions: how the wind-down and redemption will be carried out.",
+  "risk_flags": ["figures self-reported by the treasury manager", "DAO wind-down underway (BIP-928)", "treasury redemption planned May 2027"],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-08"
+}

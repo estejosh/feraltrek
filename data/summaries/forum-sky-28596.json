@@ -1,0 +1,14 @@
+{
+  "id": "forum-sky-28596",
+  "space": "sky",
+  "title": "MSC #15 - Settlement Summary (November 2026)",
+  "url": "https://forum.sky.money/t/msc-15-settlement-summary-november-2026/28596",
+  "headline": "The Amatsu operational executor agent posts draft November settlement figures for Spark, Grove and Keel under the Monthly Settlement Cycle; execution is still subject to approval.",
+  "summary": "The post is the draft summary for the fifteenth Monthly Settlement Cycle, covering November 2026 revenue and payment instructions, with execution subject to approval. Demand Side Primitives are incentives to Prime Agents that drive USDS adoption, together with treasury income. Supply Side Primitives are returns on capital allocated by Prime Agents, after borrowing costs and the Sky Direct Exposure treatment. November-earned revenue is shown apart from adjustments, and no prior-cycle adjustments ride this settlement. Final amounts are rounded to whole USDS and calculations are pinned to commit 9da1c06 on main (PR #318). For Spark, the post gives a Demand Side total of 575,388.68 USDS, a Supply Side total with a Spark share of 1,467,196.61 USDS and a Sky share of 9,833,842.36 USDS, and a settlement mint of 11,301,039 USDS. Similar sections cover Grove and Keel. The post says discrepancies can be corrected in a later reconciliation.",
+  "risk_flags": [
+    "draft settlement figures, subject to approval",
+    "mint of 11,301,039 USDS for Spark"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-12"
+}

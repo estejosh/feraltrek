@@ -1,0 +1,15 @@
+{
+  "id": "forum-compound-8333",
+  "space": "compound",
+  "title": "Interim Risk and Execution Framework",
+  "url": "https://www.comp.xyz/t/interim-risk-and-execution-framework/8333",
+  "headline": "The Treasury Management Committee proposes temporarily moving control of the Compound Timelock from the Governor to the committee's Safe, if COMP holders approve it in an on-chain vote.",
+  "summary": "Posted by the Treasury Management Committee (TMC) with the Compound Governance Working Group. For an interim period, control of the Compound Timelock would move from the Compound Governor to the TMC Safe, acting through the Treasury Timelock. The TMC would execute actions approved by Snapshot vote on comp-vote.eth, plus urgent risk-reducing parameter changes approved by the Community Multisig (CMS). Every action would face a 1-day delay in the Treasury Timelock, during which the CMS can review and cancel it, followed by the Compound Timelock's own 2-day delay. No new contracts are deployed. The arrangement has no fixed end date; a Snapshot vote can return control to the Governor, and the TMC can return control at any time. The stated reason is that since 29 October major crypto assets have fallen 40% or more and a mainnet change through the Governor takes about 7 days, which the post says slowed responses in recent incidents such as the tBTC case, which took about 7.8 days. The post says Compound's markets absorbed large liquidations with no bad debt reported. The proposal would be submitted after delegate feedback and a public fork simulation. Open questions: the open-ended duration and the shift of execution power to a committee.",
+  "risk_flags": [
+    "shifts timelock control to a committee Safe",
+    "no fixed end date",
+    "governance process change"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-11"
+}

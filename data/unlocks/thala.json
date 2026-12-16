@@ -7,15 +7,6 @@
   "source": "https://defillama-datasets.llama.fi/emissions/thala",
   "events": [
     {
-      "ts": 1796868000,
-      "date": "2026-12-10",
-      "tokens": 67140.0,
-      "groups": "farming",
-      "type": "linear",
-      "usd": "",
-      "pct_of_max": 0.067
-    },
-    {
       "ts": 1797472800,
       "date": "2026-12-17",
       "tokens": 66730.0,
@@ -518,8 +509,17 @@
       "type": "linear",
       "usd": "",
       "pct_of_max": 0.048
+    },
+    {
+      "ts": 1831341600,
+      "date": "2028-01-13",
+      "tokens": 47640.0,
+      "groups": "farming",
+      "type": "linear",
+      "usd": "",
+      "pct_of_max": 0.048
     }
   ],
   "price_usd": "",
-  "fetched": "2026-12-05"
+  "fetched": "2026-12-11"
 }

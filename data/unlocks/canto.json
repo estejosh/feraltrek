@@ -12,7 +12,7 @@
       "tokens": 0.0,
       "groups": "Uncategorized",
       "type": "linear",
-      "usd": "",
+      "usd": 0.0,
       "pct_of_max": 0.0
     },
     {
@@ -21,7 +21,7 @@
       "tokens": 0.0,
       "groups": "Uncategorized",
       "type": "linear",
-      "usd": "",
+      "usd": 0.0,
       "pct_of_max": 0.0
     },
     {
@@ -30,7 +30,7 @@
       "tokens": 0.0,
       "groups": "Uncategorized",
       "type": "linear",
-      "usd": "",
+      "usd": 0.0,
       "pct_of_max": 0.0
     },
     {
@@ -39,7 +39,7 @@
       "tokens": 0.0,
       "groups": "Uncategorized",
       "type": "linear",
-      "usd": "",
+      "usd": 0.0,
       "pct_of_max": 0.0
     },
     {
@@ -48,7 +48,7 @@
       "tokens": 0.0,
       "groups": "Uncategorized",
       "type": "linear",
-      "usd": "",
+      "usd": 0.0,
       "pct_of_max": 0.0
     },
     {
@@ -57,7 +57,7 @@
       "tokens": 0.0,
       "groups": "Uncategorized",
       "type": "linear",
-      "usd": "",
+      "usd": 0.0,
       "pct_of_max": 0.0
     },
     {
@@ -66,7 +66,7 @@
       "tokens": 0.0,
       "groups": "Uncategorized",
       "type": "linear",
-      "usd": "",
+      "usd": 0.0,
       "pct_of_max": 0.0
     },
     {
@@ -75,7 +75,7 @@
       "tokens": 0.0,
       "groups": "Uncategorized",
       "type": "linear",
-      "usd": "",
+      "usd": 0.0,
       "pct_of_max": 0.0
     },
     {
@@ -84,7 +84,7 @@
       "tokens": 0.0,
       "groups": "Uncategorized",
       "type": "linear",
-      "usd": "",
+      "usd": 0.0,
       "pct_of_max": 0.0
     },
     {
@@ -93,7 +93,7 @@
       "tokens": 0.0,
       "groups": "Uncategorized",
       "type": "linear",
-      "usd": "",
+      "usd": 0.0,
       "pct_of_max": 0.0
     },
     {
@@ -102,7 +102,7 @@
       "tokens": 0.0,
       "groups": "Uncategorized",
       "type": "linear",
-      "usd": "",
+      "usd": 0.0,
       "pct_of_max": 0.0
     },
     {
@@ -111,7 +111,7 @@
       "tokens": 0.0,
       "groups": "Uncategorized",
       "type": "linear",
-      "usd": "",
+      "usd": 0.0,
       "pct_of_max": 0.0
     },
     {
@@ -120,10 +120,19 @@
       "tokens": 0.0,
       "groups": "Uncategorized",
       "type": "linear",
-      "usd": "",
+      "usd": 0.0,
+      "pct_of_max": 0.0
+    },
+    {
+      "ts": 1831451305,
+      "date": "2028-01-14",
+      "tokens": 0.0,
+      "groups": "Uncategorized",
+      "type": "linear",
+      "usd": 0.0,
       "pct_of_max": 0.0
     }
   ],
-  "price_usd": "",
-  "fetched": "2026-12-05"
+  "price_usd": 0.0010083721152357188,
+  "fetched": "2026-12-11"
 }

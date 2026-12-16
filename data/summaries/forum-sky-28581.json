@@ -1,0 +1,14 @@
+{
+  "id": "forum-sky-28581",
+  "space": "sky",
+  "title": "Bounty payout request for Immunefi bug #100523",
+  "url": "https://forum.sky.money/t/bounty-payout-request-for-immunefi-bug-100523/28581",
+  "headline": "Sky Protocol Security requests a 7,500 USDS bug bounty payout for Immunefi report #100523, rated High severity.",
+  "summary": "Sky Protocol Security asks for a bug bounty payment of 7,500 USDS on Ethereum from the Core Council Buffer, under the Security and Maintenance budget. The request follows the Rewards Payout Process in the Sky rulebook as amended on 15 October 2026. The post says report #100523 on Immunefi was a High severity vulnerability and that the amount is the reward agreed with the researcher, within the program's range for that severity. The recipient is a single address given in the post. No details of the vulnerability are published. The post is addressed to the Protocol Security Lead and a security partner.",
+  "risk_flags": [
+    "treasury spend 7,500 USDS",
+    "vulnerability details not disclosed"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-09"
+}

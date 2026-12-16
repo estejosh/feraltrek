@@ -1,0 +1,14 @@
+{
+  "id": "forum-aave-26693",
+  "space": "aave",
+  "title": "[Direct to AIP] Whitelist DeFi Saver as Flash Borrowers on Aave V3",
+  "url": "https://governance.aave.com/t/direct-to-aip-whitelist-defi-saver-as-flash-borrowers-on-aave-v3/26693",
+  "headline": "Aave Labs proposes registering DeFi Saver contracts as zero-fee flash borrowers on seven Aave V3 instances, replacing older ones on three.",
+  "summary": "Aave Labs proposes, through a direct-to-AIP route, to register the current DeFi Saver FLAction contracts as approved flash borrowers on seven Aave V3 instances: Ethereum Core, Arbitrum, Base, Optimism, Linea, Plasma and Avalanche. Approved flash borrowers pay no flash loan fee. The previously approved DeFi Saver contracts would be removed on Ethereum Core, Arbitrum and Optimism. The stated motive is that Aave Labs is introducing V3 to V4 position migration through supported Aave interfaces and wants to remove flash loan fees for users during migration. The first version of migration relies on DeFi Saver contracts, which currently incur the fee. DeFi Saver also uses flash liquidity for opening and adjusting leveraged positions, so those flows would get cheaper. The payload calls addFlashBorrower and removeFlashBorrower on each instance's ACLManager.",
+  "risk_flags": [
+    "removes flash loan fee revenue for these contracts",
+    "access control change (ACLManager)"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-09"
+}

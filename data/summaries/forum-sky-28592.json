@@ -1,0 +1,15 @@
+{
+  "id": "forum-sky-28592",
+  "space": "sky",
+  "title": "Request: liquidate the six LSEV2-SKY-A vaults that are below the 120% Liquidation Ratio",
+  "url": "https://forum.sky.money/t/request-liquidate-the-six-lsev2-sky-a-vaults-that-are-below-the-120-liquidation-ratio/28592",
+  "headline": "A forum post by an stUSDS holder asks Sky governance to enable liquidation of six lockstake vaults that the post says fall below the 120% Liquidation Ratio at the capped SKY price.",
+  "summary": "A forum post alleges that six of 27 LSEV2-SKY-A vaults with debt are unsafe under the contract's own test, and asks governance to liquidate them. The author says the ilk has a 120% Liquidation Ratio and prices SKY through a capped oracle wrapper with a cap of $0.025, against an oracle price of about $0.0443, and that at block 26,588,224 (8 December 2026) the 27 vaults owed 90.45M USDS in total. The post lists six vaults with a combined 2,369,261 USDS of debt and 96,212,280 SKY locked, with collateral ratios at the cap price of 97.3% to 117.2%, and says simulated liquidation calls pass the safety check but revert in the clipper with a stopped error, because the clipper has been stopped since September 2025 and has never started an auction. The author says withdrawals from stUSDS are at zero and that the keeper-thread answer on 8 December said no borrower was near liquidation. The post reviews earlier risk-team statements, including the December 2025 change that cut the ratio from 145% to 120% and the cap from $0.04 to $0.025. These claims are the author's and unverified here. Open question: whether governance responds.",
+  "risk_flags": [
+    "unverified allegation",
+    "author is an stUSDS holder",
+    "concerns liquidation of about 2.37M USDS of debt"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-11"
+}

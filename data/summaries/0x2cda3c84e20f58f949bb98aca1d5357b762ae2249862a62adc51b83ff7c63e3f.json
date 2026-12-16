@@ -1,0 +1,14 @@
+{
+  "id": "0x2cda3c84e20f58f949bb98aca1d5357b762ae2249862a62adc51b83ff7c63e3f",
+  "space": "lido-snapshot.eth",
+  "title": "Align Lido Alliance BORG Bylaws with Other Lido Foundations",
+  "url": "https://snapshot.org/#/lido-snapshot.eth/proposal/0x2cda3c84e20f58f949bb98aca1d5357b762ae2249862a62adc51b83ff7c63e3f",
+  "headline": "Asks LDO holders to amend the Lido Alliance BORG Foundation's bylaws so supervisor appointments, directors' pay and some community approvals follow the simpler rules used by two other Lido foundations.",
+  "summary": "The proposal would change three parts of the Lido Alliance BORG Foundation bylaws to match the Lido Labs Foundation and Lido Ecosystem Foundation. (1) Clause 2.5.3: a Supervisor, who oversees Foundation personnel and enforces governance requirements, could be appointed with approval from either the Board or the Community Module instead of both, to avoid the role staying vacant. (2) Clause 2.2.8: the Board could set directors' compensation without a separate Community Module approval, since the community already votes on the Foundation's annual budget through the Ecosystem Grant Request process, which covers operating expenses including directors' compensation. (3) Clause 5: the list of matters needing Ordinary Community Module Approval would be aligned with the other foundations, including liquidation events and specified changes that adversely affect tokenholder rights or conflict with the Foundation's purposes. The stated rationale is consistency, fewer overlapping approvals and fewer delays. Open question: removing separate approval of individual compensation shifts oversight to the budget process only.",
+  "risk_flags": [
+    "changes governance approval requirements",
+    "removes separate community approval of directors' compensation"
+  ],
+  "vote": "Not yet open, voting scheduled 2026-12-14 to 2026-12-21",
+  "written": "2026-12-11"
+}

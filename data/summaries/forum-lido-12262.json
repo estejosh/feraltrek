@@ -1,0 +1,11 @@
+{
+  "id": "forum-lido-12262",
+  "space": "lido",
+  "title": "Align Lido Alliance BORG Bylaws with Other Lido Foundations",
+  "url": "https://research.lido.fi/t/12262",
+  "headline": "Proposes amending the Lido Alliance BORG Foundation's bylaws so supervisor appointment, directors' pay and some community approvals follow the same rules as the other two Lido foundations.",
+  "summary": "The proposal seeks community approval to change three parts of the Lido Alliance BORG Foundation's bylaws to match Lido Labs Foundation and Lido Ecosystem Foundation. First, clause 2.5.3: a Supervisor could be appointed with approval from either the Board or the Community Module, instead of both, to avoid the role staying vacant. Second, clause 2.2.8: the Board could set directors' compensation without a separate Community Module Approval, since the community already approves the foundation's annual budget through the Ecosystem Grant Request process. Third, clause 5 would be replaced so the scope of matters needing ordinary Community Module Approval, including liquidation events and changes that adversely affect tokenholder rights or conflict with the foundation's purposes, matches the other foundations. The authors say this reduces overlapping approvals and delays. If a Snapshot vote approves it, the Board would adopt a resolution implementing the amendments. No amounts are specified. Open questions: how much oversight of directors' pay is retained through the budget process alone.",
+  "risk_flags": ["bylaw amendment", "removes separate approval of directors' compensation"],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-08"
+}

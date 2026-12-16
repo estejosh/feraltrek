@@ -1,0 +1,11 @@
+{
+  "id": "forum-lido-12261",
+  "space": "lido",
+  "title": "No Drama DAO: Foundations Optimistic Governance Committee",
+  "url": "https://research.lido.fi/t/12261",
+  "headline": "Proposes letting a three-member committee use optimistic approval, where a proposal passes unless enough LDO objects, for certain corporate decisions of three Lido foundations.",
+  "summary": "The proposal asks LDO holders to authorize the Optimistic Off-Chain Governance Framework for corporate actions at Lido Labs Foundation, Lido Ecosystem Foundation and Lido Alliance BORG Foundation where the bylaws require community approval, such as appointing or removing directors and supervisors. Under the framework, proposals get at least seven days of public forum discussion and then a three-day Snapshot objection period, and are approved unless objections reach 5M LDO. The authors say the aim is to reduce voter fatigue while keeping oversight. It would create a three-member committee with a 2-of-3 signing threshold, named in the post as @Miguel_DL, @dgusakov and @nikolaj.p, to check eligibility, post proposals and run the objection votes. If the threshold is reached, the committee can revise and relaunch or escalate to a regular vote. Liquidation events and changes to bylaw protections for tokenholder rights or the foundations' purposes would still need an ordinary vote. The bylaws of all three foundations would be amended to recognize optimistic approval. Tokenholders could dissolve or replace the committee by vote. Open questions: how conflicts of interest are handled in practice and whether the 5M LDO objection threshold is suitable.",
+  "risk_flags": ["changes governance process", "bylaw amendments to three foundations", "committee gains proposal power"],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-08"
+}

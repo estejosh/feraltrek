@@ -12,7 +12,7 @@
       "tokens": 226356430.83,
       "groups": "insiders, liquidity, privateSale",
       "type": "cliff",
-      "usd": 8640528.61,
+      "usd": 9182902.84,
       "pct_of_max": 2.265
     },
     {
@@ -21,7 +21,7 @@
       "tokens": 226356430.83,
       "groups": "insiders, liquidity, privateSale",
       "type": "cliff",
-      "usd": 8640528.61,
+      "usd": 9182902.84,
       "pct_of_max": 2.265
     },
     {
@@ -30,7 +30,7 @@
       "tokens": 190523097.83,
       "groups": "insiders, liquidity, privateSale",
       "type": "cliff",
-      "usd": 7272690.56,
+      "usd": 7729204.29,
       "pct_of_max": 1.906
     },
     {
@@ -39,7 +39,7 @@
       "tokens": 190523097.83,
       "groups": "insiders, liquidity, privateSale",
       "type": "cliff",
-      "usd": 7272690.56,
+      "usd": 7729204.29,
       "pct_of_max": 1.906
     },
     {
@@ -48,7 +48,7 @@
       "tokens": 63523097.83,
       "groups": "insiders, liquidity",
       "type": "cliff",
-      "usd": 2424817.98,
+      "usd": 2577026.12,
       "pct_of_max": 0.636
     },
     {
@@ -57,7 +57,7 @@
       "tokens": 63523097.83,
       "groups": "insiders, liquidity",
       "type": "cliff",
-      "usd": 2424817.98,
+      "usd": 2577026.12,
       "pct_of_max": 0.636
     },
     {
@@ -66,7 +66,7 @@
       "tokens": 63523097.83,
       "groups": "insiders, liquidity",
       "type": "cliff",
-      "usd": 2424817.98,
+      "usd": 2577026.12,
       "pct_of_max": 0.636
     },
     {
@@ -75,7 +75,7 @@
       "tokens": 63523097.83,
       "groups": "insiders, liquidity",
       "type": "cliff",
-      "usd": 2424817.98,
+      "usd": 2577026.12,
       "pct_of_max": 0.636
     },
     {
@@ -84,7 +84,7 @@
       "tokens": 63523097.83,
       "groups": "insiders, liquidity",
       "type": "cliff",
-      "usd": 2424817.98,
+      "usd": 2577026.12,
       "pct_of_max": 0.636
     },
     {
@@ -93,7 +93,7 @@
       "tokens": 63523097.83,
       "groups": "insiders, liquidity",
       "type": "cliff",
-      "usd": 2424817.98,
+      "usd": 2577026.12,
       "pct_of_max": 0.636
     },
     {
@@ -102,7 +102,7 @@
       "tokens": 63523097.83,
       "groups": "insiders, liquidity",
       "type": "cliff",
-      "usd": 2424817.98,
+      "usd": 2577026.12,
       "pct_of_max": 0.636
     },
     {
@@ -111,7 +111,7 @@
       "tokens": 63523097.83,
       "groups": "insiders, liquidity",
       "type": "cliff",
-      "usd": 2424817.98,
+      "usd": 2577026.12,
       "pct_of_max": 0.636
     },
     {
@@ -120,10 +120,19 @@
       "tokens": 63523097.83,
       "groups": "insiders, liquidity",
       "type": "cliff",
-      "usd": 2424817.98,
+      "usd": 2577026.12,
+      "pct_of_max": 0.636
+    },
+    {
+      "ts": 1831428978,
+      "date": "2028-01-14",
+      "tokens": 63523097.83,
+      "groups": "insiders, liquidity",
+      "type": "cliff",
+      "usd": 2577026.12,
       "pct_of_max": 0.636
     }
   ],
-  "price_usd": 0.038172225,
-  "fetched": "2026-12-05"
+  "price_usd": 0.040568332,
+  "fetched": "2026-12-11"
 }

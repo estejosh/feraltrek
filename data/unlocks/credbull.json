@@ -7,24 +7,6 @@
   "source": "https://defillama-datasets.llama.fi/emissions/credbull",
   "events": [
     {
-      "ts": 1796717175,
-      "date": "2026-12-08",
-      "tokens": 15166666.67,
-      "groups": "privateSale, farming, noncirculating",
-      "type": "cliff",
-      "usd": "",
-      "pct_of_max": 1.619
-    },
-    {
-      "ts": 1796717185,
-      "date": "2026-12-08",
-      "tokens": 4861111.11,
-      "groups": "insiders",
-      "type": "cliff",
-      "usd": "",
-      "pct_of_max": 0.519
-    },
-    {
       "ts": 1799346918,
       "date": "2027-01-07",
       "tokens": 15166666.67,
@@ -260,5 +242,5 @@
     }
   ],
   "price_usd": "",
-  "fetched": "2026-12-05"
+  "fetched": "2026-12-11"
 }

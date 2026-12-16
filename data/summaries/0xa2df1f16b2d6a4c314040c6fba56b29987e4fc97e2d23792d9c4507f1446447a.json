@@ -1,0 +1,14 @@
+{
+  "id": "0xa2df1f16b2d6a4c314040c6fba56b29987e4fc97e2d23792d9c4507f1446447a",
+  "space": "cow.eth",
+  "title": "CIP-97: Migrate TSolver bonding pool",
+  "url": "https://snapshot.org/#/cow.eth/proposal/0xa2df1f16b2d6a4c314040c6fba56b29987e4fc97e2d23792d9c4507f1446447a",
+  "headline": "TSolver proposes moving the funds of its old CoW Protocol bonding pool into a newly created pool whose creator address TSolver can use for vouching on every chain.",
+  "summary": "CIP-97 asks to dissolve TSolver's existing bonding pool and move its full balances to a pool recreated on 2026-11-20. Under the convention described in the proposal, only the creator of a bonding pool can vouch for solvers, and the vouching contract is deployed on every chain CoW Protocol operates on. TSolver says the creator address of its old pool is one it can no longer rely on for operational security and key-management reasons, so the pool was recreated with a dedicated creator address managed by TSolver. Both pools are Safes (v1.3.0) with the CoW DAO Safe as their only signer (threshold 1) and no modules. The balances to move include 1,500,000 COW and 414,033 sUSDe. Stated benefit: TSolver can keep its solvers formally vouched on all current and future chains, keeping the bonding and vouching setup consistent. Open questions: the proposal moves funds between two pools controlled through the same DAO Safe, and the full list of tokens beyond those two named is not covered in the portion summarised here.",
+  "risk_flags": [
+    "moves 1,500,000 COW and 414,033 sUSDe between bonding pools",
+    "operational-security reason cited for old creator address"
+  ],
+  "vote": "For 100% (10,100 votes) / Against 0% / Abstain 0%, active, ends 2026-12-18",
+  "written": "2026-12-11"
+}

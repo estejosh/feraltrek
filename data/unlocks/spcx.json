@@ -7,15 +7,6 @@
   "source": "https://defillama-datasets.llama.fi/emissions/spcx",
   "events": [
     {
-      "ts": 1796688000,
-      "date": "2026-12-08",
-      "tokens": 328400000.0,
-      "groups": "insiders",
-      "type": "cliff",
-      "usd": "",
-      "pct_of_max": 2.446
-    },
-    {
       "ts": 1802217600,
       "date": "2027-02-10",
       "tokens": 351900000.0,
@@ -71,5 +62,5 @@
     }
   ],
   "price_usd": "",
-  "fetched": "2026-12-05"
+  "fetched": "2026-12-11"
 }

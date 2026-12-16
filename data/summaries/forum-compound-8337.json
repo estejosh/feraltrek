@@ -1,0 +1,14 @@
+{
+  "id": "forum-compound-8337",
+  "space": "compound",
+  "title": "Comp Incentives Season 1 Concluded, Merkl Claim Campaign is Live & Season 2 Started",
+  "url": "https://www.comp.xyz/t/comp-incentives-season-1-concluded-merkl-claim-campaign-is-live-season-2-started/8337",
+  "headline": "Season 1 of the Merkl-distributed COMP incentive campaign ended with 18,000 COMP going to 8,680 addresses, claimable for 30 days, and Season 2 has started with updated reward rates.",
+  "summary": "Season 1 ran from block 25,935,673 (2026-09-08 22:36:35 UTC) to block 26,581,374 (2026-12-07 22:36:23 UTC), a period of exactly 90 days. It distributed 18,000 COMP to 8,680 addresses: USDC 9,900, USDT 5,400 and WETH 2,700, split between lending (8,550) and borrowing (9,450). Rewards are claimable through Merkl in a single transaction from 2026-12-10 00:00 UTC until 2027-01-09 00:00 UTC. After the window closes, unclaimed COMP will be returned by the TMC to the Treasury Timelock. The post says allocations are deterministic and can be reproduced from on-chain data, and links the Season 1 allocation dataset, per-user audit file, and calculation scripts and configuration on GitHub. Season 2 started immediately after Season 1 and follows the same model, with updated reward rates set out in the post's Reward changes section. Open question: how many of the 18,000 COMP are claimed before the window closes.",
+  "risk_flags": [
+    "30-day claim window closes 2027-01-09",
+    "unclaimed COMP returns to the Treasury Timelock"
+  ],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-12"
+}

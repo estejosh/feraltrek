@@ -1,0 +1,15 @@
+{
+  "id": "0x8ea459c50752d1df6302603f15033bfac4eaf084e5c70cf7c697d5c7c631cccf",
+  "space": "lido-snapshot.eth",
+  "title": "No Drama DAO: Foundations Optimistic Governance Committee",
+  "url": "https://snapshot.org/#/lido-snapshot.eth/proposal/0x8ea459c50752d1df6302603f15033bfac4eaf084e5c70cf7c697d5c7c631cccf",
+  "headline": "Asks LDO holders to let three Lido-adjacent foundations approve routine off-chain corporate decisions by default unless enough LDO objects, run by a new three-member committee.",
+  "summary": "The proposal applies the No Drama DAO optimistic framework to eligible corporate actions of Lido Labs Foundation, Lido Ecosystem Foundation and Lido Alliance BORG Foundation, such as appointing or removing directors and supervisors. Today each needs an affirmative Snapshot vote. Under the proposal an eligible decision gets at least 7 days of public forum discussion, then a 3-day objection vote in a dedicated Snapshot subspace, and proceeds unless 5 million LDO or more votes to object. A three-member committee with a 2-of-3 signing threshold would prepare and submit eligible proposals, with conflict-of-interest disclosure and recusal rules. Liquidation events and changes to bylaws that touch tokenholder rights or the foundations' purposes stay under ordinary voting. Optimistic approval may not be used to expand the mandate, create new material financial obligations outside an approved budget, change DAO governance processes, or require on-chain execution unless the mandate already allows it. Approval would also amend the three foundations' bylaws to recognise Community Module Optimistic Approval, after each foundation's board adopts a resolution. LDO holders could later dissolve or replace the committee. Open questions: whether 5 million LDO is a suitable objection threshold and how the exclusions are applied in practice.",
+  "risk_flags": [
+    "changes foundation bylaws",
+    "new 3-member committee with 2-of-3 multisig",
+    "approval by default unless 5M LDO objects"
+  ],
+  "vote": "Pending, no votes yet; voting runs 2026-12-14 16:01 UTC to 2026-12-21 16:01 UTC (For / Against)",
+  "written": "2026-12-12"
+}

@@ -12,7 +12,7 @@
       "tokens": 213000.0,
       "groups": "insiders",
       "type": "linear",
-      "usd": 4458.9,
+      "usd": 5175.84,
       "pct_of_max": 0.021
     },
     {
@@ -21,10 +21,10 @@
       "tokens": 717140.0,
       "groups": "airdrop, staking, noncirculating",
       "type": "linear",
-      "usd": 15012.47,
+      "usd": 17426.29,
       "pct_of_max": 0.072
     }
   ],
-  "price_usd": 0.0209338,
-  "fetched": "2026-12-05"
+  "price_usd": 0.024299705249999998,
+  "fetched": "2026-12-11"
 }

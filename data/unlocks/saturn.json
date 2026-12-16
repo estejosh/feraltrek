@@ -1,0 +1,66 @@
+{
+  "slug": "saturn",
+  "name": "Saturn",
+  "price_id": "ethereum:0x72934cd27c70f69c55371ee5c744b27a758882e2",
+  "max_supply": 1000000000,
+  "link": "https://defillama.com/unlocks/saturn",
+  "source": "https://defillama-datasets.llama.fi/emissions/saturn",
+  "events": [
+    {
+      "ts": 1799366400,
+      "date": "2027-01-08",
+      "tokens": 30000000.0,
+      "groups": "ecosystem, noncirculating",
+      "type": "cliff",
+      "usd": 2566818.6,
+      "pct_of_max": 3.0
+    },
+    {
+      "ts": 1804636800,
+      "date": "2027-03-10",
+      "tokens": 49000000.0,
+      "groups": "ecosystem",
+      "type": "cliff",
+      "usd": 4192470.39,
+      "pct_of_max": 4.9
+    },
+    {
+      "ts": 1812585600,
+      "date": "2027-06-10",
+      "tokens": 33000000.0,
+      "groups": "ecosystem",
+      "type": "cliff",
+      "usd": 2823500.46,
+      "pct_of_max": 3.3
+    },
+    {
+      "ts": 1820448000,
+      "date": "2027-09-09",
+      "tokens": 23000000.0,
+      "groups": "ecosystem",
+      "type": "cliff",
+      "usd": 1967894.26,
+      "pct_of_max": 2.3
+    },
+    {
+      "ts": 1828310400,
+      "date": "2027-12-09",
+      "tokens": 89000000.0,
+      "groups": "ecosystem, noncirculating, insiders, privateSale",
+      "type": "cliff",
+      "usd": 7614895.19,
+      "pct_of_max": 8.9
+    },
+    {
+      "ts": 1830940143,
+      "date": "2028-01-08",
+      "tokens": 27000000.0,
+      "groups": "ecosystem, noncirculating, insiders, privateSale",
+      "type": "cliff",
+      "usd": 2310136.74,
+      "pct_of_max": 2.7
+    }
+  ],
+  "price_usd": 0.08556062014762102,
+  "fetched": "2026-12-11"
+}

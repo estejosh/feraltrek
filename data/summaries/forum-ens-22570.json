@@ -1,0 +1,11 @@
+{
+  "id": "forum-ens-22570",
+  "space": "ens",
+  "title": "PQ Guidance for v2-native DNSSEC implementation",
+  "url": "https://discuss.ens.domains/t/22570",
+  "headline": "A post-quantum readiness review of ENS's DNSSEC path, with steps the DAO could take now and requirements for a future v2-native implementation.",
+  "summary": "The post shares findings from a post-quantum (PQ) readiness audit focused on DNSSEC for ENSv2, where TLDs have only partial functionality until a v2-native DNSSEC implementation arrives. It reports that every signing algorithm in use across the 1,294 TLDs measured on 4 December 2026 is quantum-vulnerable, with none using a PQ algorithm, and that the oracle accepts any supported algorithm with no minimum key strength. Actions suggested for the DAO today: set an RSA key floor of 1,024 bits, retire algorithms 5 and 7, retire SHA-1 DS records (the post says six zones rely on them alone), and prepare a root rollover procedure. For v2-native DNSSEC it asks for stricter rules on claims than on lookups, events recording how claims are proven, a PQ verifier ready for ML-DSA-44 (a sketch at about 1.27M gas per signature is promised), a DAO-settable oracle behind the same timelock as anchor changes, and fresh proofs for DNS-backed actions. The authors say the changes touch very few names today, describe the findings as non-conclusive, and publish a census repository to reproduce the numbers. Open questions: timing of any PQ algorithm adoption at the DNS root.",
+  "risk_flags": ["proposes oracle and registrar changes", "findings self-described as not conclusive"],
+  "vote": "Discussion stage, no vote yet",
+  "written": "2026-12-08"
+}
