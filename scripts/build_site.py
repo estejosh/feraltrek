@@ -123,10 +123,11 @@ def paybox():
 <p><b>{CFG['price_usdc']} USDC on Base = {CFG['days_per_price']} days.</b></p>
 <ol>
 <li>Send {CFG['price_usdc']} USDC on <b>Base</b> to <code>{CFG['pay_address']}</code></li>
-<li>Email the transaction hash to <a href="mailto:{CFG['inbox']}">{CFG['inbox']}</a>, which is this project's own inbox. Send it from the address that should receive the digest.</li>
+<li>With the wallet that paid, use "Sign message" (in your wallet, or at <a href="https://basescan.org/verifiedSignatures">basescan.org/verifiedSignatures</a>) to sign exactly: <code>FeralTrek payment TRANSACTION_HASH for YOUR_EMAIL</code> (both in lowercase). Signing is free and moves no funds.</li>
+<li>Email the transaction hash and the signature to <a href="mailto:{CFG['inbox']}">{CFG['inbox']}</a>, which is this project's own inbox. Send it from the address that should receive the digest.</li>
 <li>Access starts when the payment is confirmed on-chain.</li>
 </ol>
-<p class="meta">Terms: {CFG['days_per_price']} days from on-chain confirmation, no auto-renew, no refunds (on-chain payments are final). Information only, not financial advice.</p></div>"""
+<p class="meta">Terms: {CFG['days_per_price']} days from on-chain confirmation, no auto-renew, no refunds (on-chain payments are final). Pay from your own wallet: exchange withdrawals and smart-contract wallets cannot sign, so they cannot be verified. Information only, not financial advice.</p></div>"""
 
 
 def card(s, rel):

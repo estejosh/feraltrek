@@ -1,13 +1,17 @@
 """Read USDC transfers to the pay address on Base, match them to tx hashes emailed to the inbox,
-and grant digest access to the sender. Public chain data only; no keys."""
+and grant digest access to the sender. Public chain data only; no keys.
+A tx hash is public, so a grant also needs the paying wallet's signature naming the sender's email."""
 import re, time, datetime as dt, requests
 from email.utils import parseaddr
 from common import CFG, PRIVATE, load, save
 import agentmail
+from wallet_sig import signer
 
 TRANSFER = "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef"
 ADDR = CFG["pay_address"].lower()
-HASH = re.compile(r"0x[0-9a-fA-F]{64}")
+HASH = re.compile(r"0x[0-9a-fA-F]{64}(?![0-9a-fA-F])")
+SIG = re.compile(r"0x[0-9a-fA-F]{130}(?![0-9a-fA-F])")
+MESSAGE = "FeralTrek payment {tx} for {email}"  # the buyer signs this; the site shows the same text
 STATE, SUBS = PRIVATE / "payments.json", PRIVATE / "subscribers.json"
 
 
@@ -63,7 +67,22 @@ for m in agentmail.list_messages():
         st["seen_msgs"].append(mid)  # ordinary mail, nothing to do
         continue
     age_days = (now - dt.datetime.fromisoformat(m["timestamp"].replace("Z", "+00:00"))).days
-    matched = [h for h in hashes if h in st["transfers"] and h not in st["used_tx"]]
+    found = [h for h in hashes if h in st["transfers"] and h not in st["used_tx"]]
+    sigs = set(SIG.findall(text))
+    matched = [h for h in found
+               if any(signer(MESSAGE.format(tx=h, email=sender), s) == st["transfers"][h]["from"].lower() for s in sigs)]
+    if found and not matched:
+        # reply once; the transaction stays unused, so a new email with the signature still works
+        agentmail.reply(mid, "We see that USDC payment, but a transaction hash is public, so we also need proof "
+                        "that you control the wallet that paid.\n\n"
+                        "1. With the paying wallet, use \"Sign message\" (in your wallet, or at "
+                        "https://basescan.org/verifiedSignatures) to sign exactly this text:\n\n"
+                        + "\n".join(MESSAGE.format(tx=h, email=sender) for h in sorted(found)) +
+                        "\n\n2. Send a new email from this address with the transaction hash and the signature "
+                        "(0x followed by 130 characters).\n\n"
+                        "Signing is free and moves no funds. Never send anyone your private key or seed phrase.")
+        st["seen_msgs"].append(mid)
+        continue
     if not matched:
         if age_days >= 3:
             agentmail.reply(mid, "We could not find a USDC payment on Base to "
