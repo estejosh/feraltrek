@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Centrifuge token unlocks
+BEGIN:VEVENT
+UID:centrifuge-1798782516@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:Centrifuge unlock: 408\,800 tokens ($18\,690)
+DESCRIPTION:0.059% of max supply. Price used: $0.0457 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/centrifuge/
+END:VEVENT
+BEGIN:VEVENT
+UID:centrifuge-1801412259@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270131
+SUMMARY:Centrifuge unlock: 409\,900 tokens ($18\,741)
+DESCRIPTION:0.059% of max supply. Price used: $0.0457 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/centrifuge/
+END:VEVENT
+BEGIN:VEVENT
+UID:centrifuge-1804042002@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270303
+SUMMARY:Centrifuge unlock: 410\,900 tokens ($18\,787)
+DESCRIPTION:0.059% of max supply. Price used: $0.0457 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/centrifuge/
+END:VEVENT
+BEGIN:VEVENT
+UID:centrifuge-1806671745@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270402
+SUMMARY:Centrifuge unlock: 411\,900 tokens ($18\,832)
+DESCRIPTION:0.060% of max supply. Price used: $0.0457 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/centrifuge/
+END:VEVENT
+BEGIN:VEVENT
+UID:centrifuge-1809301488@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270502
+SUMMARY:Centrifuge unlock: 412\,900 tokens ($18\,878)
+DESCRIPTION:0.060% of max supply. Price used: $0.0457 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/centrifuge/
+END:VEVENT
+BEGIN:VEVENT
+UID:centrifuge-1811931231@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270602
+SUMMARY:Centrifuge unlock: 414\,000 tokens ($18\,928)
+DESCRIPTION:0.060% of max supply. Price used: $0.0457 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/centrifuge/
+END:VEVENT
+BEGIN:VEVENT
+UID:centrifuge-1814560974@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270702
+SUMMARY:Centrifuge unlock: 415\,000 tokens ($18\,974)
+DESCRIPTION:0.060% of max supply. Price used: $0.0457 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/centrifuge/
+END:VEVENT
+BEGIN:VEVENT
+UID:centrifuge-1817190717@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270802
+SUMMARY:Centrifuge unlock: 416\,000 tokens ($19\,020)
+DESCRIPTION:0.060% of max supply. Price used: $0.0457 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/centrifuge/
+END:VEVENT
+BEGIN:VEVENT
+UID:centrifuge-1819820460@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270901
+SUMMARY:Centrifuge unlock: 417\,100 tokens ($19\,070)
+DESCRIPTION:0.060% of max supply. Price used: $0.0457 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/centrifuge/
+END:VEVENT
+BEGIN:VEVENT
+UID:centrifuge-1822450203@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271002
+SUMMARY:Centrifuge unlock: 418\,100 tokens ($19\,116)
+DESCRIPTION:0.060% of max supply. Price used: $0.0457 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/centrifuge/
+END:VEVENT
+BEGIN:VEVENT
+UID:centrifuge-1825079946@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271101
+SUMMARY:Centrifuge unlock: 419\,200 tokens ($19\,166)
+DESCRIPTION:0.061% of max supply. Price used: $0.0457 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/centrifuge/
+END:VEVENT
+BEGIN:VEVENT
+UID:centrifuge-1827709689@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271202
+SUMMARY:Centrifuge unlock: 420\,200 tokens ($19\,212)
+DESCRIPTION:0.061% of max supply. Price used: $0.0457 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/centrifuge/
+END:VEVENT
+BEGIN:VEVENT
+UID:centrifuge-1830339432@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20280101
+SUMMARY:Centrifuge unlock: 421\,300 tokens ($19\,262)
+DESCRIPTION:0.061% of max supply. Price used: $0.0457 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/centrifuge/
+END:VEVENT
+END:VCALENDAR

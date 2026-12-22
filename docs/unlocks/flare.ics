@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Flare token unlocks
+BEGIN:VEVENT
+UID:flare-1799453664@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270109
+SUMMARY:Flare unlock: 47\,920\,000 tokens ($192\,924)
+DESCRIPTION:0.046% of max supply. Price used: $0.0040 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/flare/
+END:VEVENT
+BEGIN:VEVENT
+UID:flare-1802083407@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270208
+SUMMARY:Flare unlock: 47\,870\,000 tokens ($192\,723)
+DESCRIPTION:0.046% of max supply. Price used: $0.0040 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/flare/
+END:VEVENT
+BEGIN:VEVENT
+UID:flare-1807342893@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270410
+SUMMARY:Flare unlock: 47\,780\,000 tokens ($192\,360)
+DESCRIPTION:0.046% of max supply. Price used: $0.0040 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/flare/
+END:VEVENT
+BEGIN:VEVENT
+UID:flare-1809972636@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270510
+SUMMARY:Flare unlock: 47\,730\,000 tokens ($192\,159)
+DESCRIPTION:0.046% of max supply. Price used: $0.0040 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/flare/
+END:VEVENT
+BEGIN:VEVENT
+UID:flare-1812602379@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270610
+SUMMARY:Flare unlock: 47\,680\,000 tokens ($191\,958)
+DESCRIPTION:0.045% of max supply. Price used: $0.0040 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/flare/
+END:VEVENT
+BEGIN:VEVENT
+UID:flare-1815232122@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270710
+SUMMARY:Flare unlock: 47\,630\,000 tokens ($191\,756)
+DESCRIPTION:0.045% of max supply. Price used: $0.0040 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/flare/
+END:VEVENT
+BEGIN:VEVENT
+UID:flare-1820491608@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270909
+SUMMARY:Flare unlock: 47\,540\,000 tokens ($191\,394)
+DESCRIPTION:0.045% of max supply. Price used: $0.0040 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/flare/
+END:VEVENT
+BEGIN:VEVENT
+UID:flare-1823121351@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271009
+SUMMARY:Flare unlock: 47\,490\,000 tokens ($191\,193)
+DESCRIPTION:0.045% of max supply. Price used: $0.0040 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/flare/
+END:VEVENT
+BEGIN:VEVENT
+UID:flare-1825751094@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271109
+SUMMARY:Flare unlock: 47\,440\,000 tokens ($190\,991)
+DESCRIPTION:0.045% of max supply. Price used: $0.0040 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/flare/
+END:VEVENT
+BEGIN:VEVENT
+UID:flare-1831010580@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20280109
+SUMMARY:Flare unlock: 47\,350\,000 tokens ($190\,629)
+DESCRIPTION:0.045% of max supply. Price used: $0.0040 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/flare/
+END:VEVENT
+END:VCALENDAR

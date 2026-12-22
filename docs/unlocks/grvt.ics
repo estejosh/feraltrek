@@ -1,0 +1,114 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Grvt token unlocks
+BEGIN:VEVENT
+UID:grvt-1801267200@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270130
+SUMMARY:Grvt unlock: 9\,128\,187 tokens ($1\,173\,899)
+DESCRIPTION:0.913% of max supply. Price used: $0.1286 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/grvt/
+END:VEVENT
+BEGIN:VEVENT
+UID:grvt-1803772800@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270228
+SUMMARY:Grvt unlock: 9\,128\,187 tokens ($1\,173\,899)
+DESCRIPTION:0.913% of max supply. Price used: $0.1286 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/grvt/
+END:VEVENT
+BEGIN:VEVENT
+UID:grvt-1806364800@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270330
+SUMMARY:Grvt unlock: 66\,490\,561 tokens ($8\,550\,789)
+DESCRIPTION:6.649% of max supply. Price used: $0.1286 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/grvt/
+END:VEVENT
+BEGIN:VEVENT
+UID:grvt-1809043200@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270430
+SUMMARY:Grvt unlock: 9\,128\,187 tokens ($1\,173\,899)
+DESCRIPTION:0.913% of max supply. Price used: $0.1286 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/grvt/
+END:VEVENT
+BEGIN:VEVENT
+UID:grvt-1811635200@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270530
+SUMMARY:Grvt unlock: 9\,128\,187 tokens ($1\,173\,899)
+DESCRIPTION:0.913% of max supply. Price used: $0.1286 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/grvt/
+END:VEVENT
+BEGIN:VEVENT
+UID:grvt-1814313600@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270630
+SUMMARY:Grvt unlock: 9\,128\,187 tokens ($1\,173\,899)
+DESCRIPTION:0.913% of max supply. Price used: $0.1286 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/grvt/
+END:VEVENT
+BEGIN:VEVENT
+UID:grvt-1816905600@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270730
+SUMMARY:Grvt unlock: 61\,315\,432 tokens ($7\,885\,259)
+DESCRIPTION:6.132% of max supply. Price used: $0.1286 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/grvt/
+END:VEVENT
+BEGIN:VEVENT
+UID:grvt-1819584000@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270830
+SUMMARY:Grvt unlock: 19\,958\,654 tokens ($2\,566\,714)
+DESCRIPTION:1.996% of max supply. Price used: $0.1286 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/grvt/
+END:VEVENT
+BEGIN:VEVENT
+UID:grvt-1822262400@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270930
+SUMMARY:Grvt unlock: 19\,958\,654 tokens ($2\,566\,714)
+DESCRIPTION:1.996% of max supply. Price used: $0.1286 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/grvt/
+END:VEVENT
+BEGIN:VEVENT
+UID:grvt-1824854400@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271030
+SUMMARY:Grvt unlock: 19\,958\,654 tokens ($2\,566\,714)
+DESCRIPTION:1.996% of max supply. Price used: $0.1286 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/grvt/
+END:VEVENT
+BEGIN:VEVENT
+UID:grvt-1827532800@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271130
+SUMMARY:Grvt unlock: 19\,958\,654 tokens ($2\,566\,714)
+DESCRIPTION:1.996% of max supply. Price used: $0.1286 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/grvt/
+END:VEVENT
+BEGIN:VEVENT
+UID:grvt-1830124800@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271230
+SUMMARY:Grvt unlock: 19\,958\,654 tokens ($2\,566\,714)
+DESCRIPTION:1.996% of max supply. Price used: $0.1286 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/grvt/
+END:VEVENT
+END:VCALENDAR

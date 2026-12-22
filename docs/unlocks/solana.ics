@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Solana token unlocks
+BEGIN:VEVENT
+UID:solana-1799626953@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270111
+SUMMARY:Solana unlock: 393\,000 tokens ($22\,486\,790)
+DESCRIPTION:0.056% of max supply. Price used: $57.2183 per token at fetch t
+ ime.
+URL:https://digest.fu.observer/unlocks/solana/
+END:VEVENT
+BEGIN:VEVENT
+UID:solana-1802256696@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270210
+SUMMARY:Solana unlock: 388\,700 tokens ($22\,240\,751)
+DESCRIPTION:0.055% of max supply. Price used: $57.2183 per token at fetch t
+ ime.
+URL:https://digest.fu.observer/unlocks/solana/
+END:VEVENT
+BEGIN:VEVENT
+UID:solana-1804886439@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270312
+SUMMARY:Solana unlock: 384\,400 tokens ($21\,994\,712)
+DESCRIPTION:0.054% of max supply. Price used: $57.2183 per token at fetch t
+ ime.
+URL:https://digest.fu.observer/unlocks/solana/
+END:VEVENT
+BEGIN:VEVENT
+UID:solana-1807516182@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270412
+SUMMARY:Solana unlock: 380\,200 tokens ($21\,754\,396)
+DESCRIPTION:0.054% of max supply. Price used: $57.2183 per token at fetch t
+ ime.
+URL:https://digest.fu.observer/unlocks/solana/
+END:VEVENT
+BEGIN:VEVENT
+UID:solana-1810145925@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270512
+SUMMARY:Solana unlock: 376\,000 tokens ($21\,514\,079)
+DESCRIPTION:0.053% of max supply. Price used: $57.2183 per token at fetch t
+ ime.
+URL:https://digest.fu.observer/unlocks/solana/
+END:VEVENT
+BEGIN:VEVENT
+UID:solana-1812775668@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270612
+SUMMARY:Solana unlock: 371\,900 tokens ($21\,279\,484)
+DESCRIPTION:0.053% of max supply. Price used: $57.2183 per token at fetch t
+ ime.
+URL:https://digest.fu.observer/unlocks/solana/
+END:VEVENT
+BEGIN:VEVENT
+UID:solana-1815405411@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270712
+SUMMARY:Solana unlock: 367\,800 tokens ($21\,044\,889)
+DESCRIPTION:0.052% of max supply. Price used: $57.2183 per token at fetch t
+ ime.
+URL:https://digest.fu.observer/unlocks/solana/
+END:VEVENT
+BEGIN:VEVENT
+UID:solana-1818035154@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270812
+SUMMARY:Solana unlock: 363\,700 tokens ($20\,810\,294)
+DESCRIPTION:0.051% of max supply. Price used: $57.2183 per token at fetch t
+ ime.
+URL:https://digest.fu.observer/unlocks/solana/
+END:VEVENT
+BEGIN:VEVENT
+UID:solana-1820664897@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270911
+SUMMARY:Solana unlock: 359\,600 tokens ($20\,575\,699)
+DESCRIPTION:0.051% of max supply. Price used: $57.2183 per token at fetch t
+ ime.
+URL:https://digest.fu.observer/unlocks/solana/
+END:VEVENT
+BEGIN:VEVENT
+UID:solana-1823294640@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271011
+SUMMARY:Solana unlock: 355\,600 tokens ($20\,346\,826)
+DESCRIPTION:0.050% of max supply. Price used: $57.2183 per token at fetch t
+ ime.
+URL:https://digest.fu.observer/unlocks/solana/
+END:VEVENT
+BEGIN:VEVENT
+UID:solana-1825924383@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271111
+SUMMARY:Solana unlock: 351\,600 tokens ($20\,117\,952)
+DESCRIPTION:0.050% of max supply. Price used: $57.2183 per token at fetch t
+ ime.
+URL:https://digest.fu.observer/unlocks/solana/
+END:VEVENT
+BEGIN:VEVENT
+UID:solana-1828554126@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271211
+SUMMARY:Solana unlock: 347\,700 tokens ($19\,894\,801)
+DESCRIPTION:0.049% of max supply. Price used: $57.2183 per token at fetch t
+ ime.
+URL:https://digest.fu.observer/unlocks/solana/
+END:VEVENT
+BEGIN:VEVENT
+UID:solana-1831183869@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20280111
+SUMMARY:Solana unlock: 343\,800 tokens ($19\,671\,650)
+DESCRIPTION:0.049% of max supply. Price used: $57.2183 per token at fetch t
+ ime.
+URL:https://digest.fu.observer/unlocks/solana/
+END:VEVENT
+END:VCALENDAR

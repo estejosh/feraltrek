@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Streamflow token unlocks
+BEGIN:VEVENT
+UID:streamflow-1829088000@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271218
+SUMMARY:Streamflow unlock: 4\,000\,000 tokens ($35\,976)
+DESCRIPTION:0.400% of max supply. Price used: $0.0090 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/streamflow/
+END:VEVENT
+END:VCALENDAR

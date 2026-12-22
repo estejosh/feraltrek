@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:deBridge token unlocks
+BEGIN:VEVENT
+UID:debridge-1800126261@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270116
+SUMMARY:deBridge unlock: 618\,333\,333 tokens ($8\,205\,173)
+DESCRIPTION:6.183% of max supply. Price used: $0.0133 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/debridge/
+END:VEVENT
+BEGIN:VEVENT
+UID:debridge-1808015490@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270418
+SUMMARY:deBridge unlock: 618\,333\,333 tokens ($8\,205\,173)
+DESCRIPTION:6.183% of max supply. Price used: $0.0133 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/debridge/
+END:VEVENT
+BEGIN:VEVENT
+UID:debridge-1815904719@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270718
+SUMMARY:deBridge unlock: 618\,333\,333 tokens ($8\,205\,173)
+DESCRIPTION:6.183% of max supply. Price used: $0.0133 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/debridge/
+END:VEVENT
+BEGIN:VEVENT
+UID:debridge-1823793948@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271017
+SUMMARY:deBridge unlock: 618\,333\,333 tokens ($8\,205\,173)
+DESCRIPTION:6.183% of max supply. Price used: $0.0133 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/debridge/
+END:VEVENT
+END:VCALENDAR

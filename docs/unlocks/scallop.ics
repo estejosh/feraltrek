@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Scallop token unlocks
+BEGIN:VEVENT
+UID:scallop-1798268205@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20261226
+SUMMARY:Scallop unlock: 389\,400 tokens ($1\,080)
+DESCRIPTION:0.156% of max supply. Price used: $0.0028 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/scallop/
+END:VEVENT
+BEGIN:VEVENT
+UID:scallop-1800897948@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270125
+SUMMARY:Scallop unlock: 383\,600 tokens ($1\,064)
+DESCRIPTION:0.153% of max supply. Price used: $0.0028 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/scallop/
+END:VEVENT
+BEGIN:VEVENT
+UID:scallop-1803527691@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270225
+SUMMARY:Scallop unlock: 377\,800 tokens ($1\,048)
+DESCRIPTION:0.151% of max supply. Price used: $0.0028 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/scallop/
+END:VEVENT
+BEGIN:VEVENT
+UID:scallop-1806157434@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270327
+SUMMARY:Scallop unlock: 372\,100 tokens ($1\,032)
+DESCRIPTION:0.149% of max supply. Price used: $0.0028 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/scallop/
+END:VEVENT
+BEGIN:VEVENT
+UID:scallop-1808787177@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270427
+SUMMARY:Scallop unlock: 366\,500 tokens ($1\,017)
+DESCRIPTION:0.147% of max supply. Price used: $0.0028 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/scallop/
+END:VEVENT
+BEGIN:VEVENT
+UID:scallop-1811416920@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270527
+SUMMARY:Scallop unlock: 361\,100 tokens ($1\,002)
+DESCRIPTION:0.144% of max supply. Price used: $0.0028 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/scallop/
+END:VEVENT
+BEGIN:VEVENT
+UID:scallop-1814046663@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270626
+SUMMARY:Scallop unlock: 355\,600 tokens ($987)
+DESCRIPTION:0.142% of max supply. Price used: $0.0028 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/scallop/
+END:VEVENT
+BEGIN:VEVENT
+UID:scallop-1816676406@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270727
+SUMMARY:Scallop unlock: 350\,300 tokens ($972)
+DESCRIPTION:0.140% of max supply. Price used: $0.0028 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/scallop/
+END:VEVENT
+BEGIN:VEVENT
+UID:scallop-1819306149@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270826
+SUMMARY:Scallop unlock: 345\,000 tokens ($957)
+DESCRIPTION:0.138% of max supply. Price used: $0.0028 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/scallop/
+END:VEVENT
+BEGIN:VEVENT
+UID:scallop-1821935892@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270926
+SUMMARY:Scallop unlock: 339\,900 tokens ($943)
+DESCRIPTION:0.136% of max supply. Price used: $0.0028 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/scallop/
+END:VEVENT
+BEGIN:VEVENT
+UID:scallop-1824565635@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271026
+SUMMARY:Scallop unlock: 334\,800 tokens ($929)
+DESCRIPTION:0.134% of max supply. Price used: $0.0028 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/scallop/
+END:VEVENT
+BEGIN:VEVENT
+UID:scallop-1827195378@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271126
+SUMMARY:Scallop unlock: 329\,800 tokens ($915)
+DESCRIPTION:0.132% of max supply. Price used: $0.0028 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/scallop/
+END:VEVENT
+BEGIN:VEVENT
+UID:scallop-1829825121@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271226
+SUMMARY:Scallop unlock: 324\,800 tokens ($901)
+DESCRIPTION:0.130% of max supply. Price used: $0.0028 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/scallop/
+END:VEVENT
+END:VCALENDAR

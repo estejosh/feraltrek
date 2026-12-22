@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:fx Protocol token unlocks
+BEGIN:VEVENT
+UID:fx-protocol-1821222904@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270917
+SUMMARY:fx Protocol unlock: 1\,377 tokens ($17\,294)
+DESCRIPTION:0.069% of max supply. Price used: $12.5595 per token at fetch t
+ ime.
+URL:https://digest.fu.observer/unlocks/fx-protocol/
+END:VEVENT
+END:VCALENDAR

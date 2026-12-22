@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Optimism Foundation token unlocks
+BEGIN:VEVENT
+UID:optimism-foundation-1804041090@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270303
+SUMMARY:Optimism Foundation unlock: 4\,473\,924 tokens ($275\,289)
+DESCRIPTION:0.104% of max supply. Price used: $0.0615 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/optimism-foundation/
+END:VEVENT
+BEGIN:VEVENT
+UID:optimism-foundation-1811930319@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270602
+SUMMARY:Optimism Foundation unlock: 4\,473\,924 tokens ($275\,289)
+DESCRIPTION:0.104% of max supply. Price used: $0.0615 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/optimism-foundation/
+END:VEVENT
+BEGIN:VEVENT
+UID:optimism-foundation-1819819548@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270901
+SUMMARY:Optimism Foundation unlock: 4\,473\,924 tokens ($275\,289)
+DESCRIPTION:0.104% of max supply. Price used: $0.0615 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/optimism-foundation/
+END:VEVENT
+BEGIN:VEVENT
+UID:optimism-foundation-1827708777@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271202
+SUMMARY:Optimism Foundation unlock: 4\,473\,924 tokens ($275\,289)
+DESCRIPTION:0.104% of max supply. Price used: $0.0615 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/optimism-foundation/
+END:VEVENT
+END:VCALENDAR

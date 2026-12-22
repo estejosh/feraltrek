@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:SpaceFi token unlocks
+BEGIN:VEVENT
+UID:spacefi-1802560504@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270213
+SUMMARY:SpaceFi unlock: 1\,166\,000 tokens (n/a)
+DESCRIPTION:0.194% of max supply. No price available\, so USD values are no
+ t shown.
+URL:https://digest.fu.observer/unlocks/spacefi/
+END:VEVENT
+END:VCALENDAR

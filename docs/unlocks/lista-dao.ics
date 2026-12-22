@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Lista DAO token unlocks
+BEGIN:VEVENT
+UID:lista-dao-1805623119@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270321
+SUMMARY:Lista DAO unlock: 3\,125\,000 tokens ($239\,910)
+DESCRIPTION:0.391% of max supply. Price used: $0.0768 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/lista-dao/
+END:VEVENT
+BEGIN:VEVENT
+UID:lista-dao-1805629032@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270321
+SUMMARY:Lista DAO unlock: 25\,312\,500 tokens ($1\,943\,272)
+DESCRIPTION:3.164% of max supply. Price used: $0.0768 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/lista-dao/
+END:VEVENT
+BEGIN:VEVENT
+UID:lista-dao-1813512348@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270620
+SUMMARY:Lista DAO unlock: 3\,125\,000 tokens ($239\,910)
+DESCRIPTION:0.391% of max supply. Price used: $0.0768 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/lista-dao/
+END:VEVENT
+BEGIN:VEVENT
+UID:lista-dao-1813518261@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270620
+SUMMARY:Lista DAO unlock: 5\,312\,500 tokens ($407\,847)
+DESCRIPTION:0.664% of max supply. Price used: $0.0768 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/lista-dao/
+END:VEVENT
+BEGIN:VEVENT
+UID:lista-dao-1821401577@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270920
+SUMMARY:Lista DAO unlock: 3\,125\,000 tokens ($239\,910)
+DESCRIPTION:0.391% of max supply. Price used: $0.0768 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/lista-dao/
+END:VEVENT
+BEGIN:VEVENT
+UID:lista-dao-1821407490@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270920
+SUMMARY:Lista DAO unlock: 5\,312\,500 tokens ($407\,847)
+DESCRIPTION:0.664% of max supply. Price used: $0.0768 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/lista-dao/
+END:VEVENT
+BEGIN:VEVENT
+UID:lista-dao-1829290806@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271220
+SUMMARY:Lista DAO unlock: 3\,125\,000 tokens ($239\,910)
+DESCRIPTION:0.391% of max supply. Price used: $0.0768 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/lista-dao/
+END:VEVENT
+BEGIN:VEVENT
+UID:lista-dao-1829296719@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271220
+SUMMARY:Lista DAO unlock: 5\,312\,500 tokens ($407\,847)
+DESCRIPTION:0.664% of max supply. Price used: $0.0768 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/lista-dao/
+END:VEVENT
+END:VCALENDAR

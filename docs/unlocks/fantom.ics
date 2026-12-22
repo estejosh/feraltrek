@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Fantom token unlocks
+BEGIN:VEVENT
+UID:fantom-1813115934@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270616
+SUMMARY:Fantom unlock: 4\,461\,700 tokens ($99\,107)
+DESCRIPTION:0.079% of max supply. Price used: $0.0222 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/fantom/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:XDC Network token unlocks
+BEGIN:VEVENT
+UID:xdc-network-1798798060@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:XDC Network unlock: 841\,176\,470 tokens ($20\,374\,213)
+DESCRIPTION:3.043% of max supply. Price used: $0.0242 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/xdc-network/
+END:VEVENT
+BEGIN:VEVENT
+UID:xdc-network-1830354986@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20280101
+SUMMARY:XDC Network unlock: 841\,176\,470 tokens ($20\,374\,213)
+DESCRIPTION:3.043% of max supply. Price used: $0.0242 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/xdc-network/
+END:VEVENT
+END:VCALENDAR

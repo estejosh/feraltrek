@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Hybra token unlocks
+BEGIN:VEVENT
+UID:hybra-1826409600@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271117
+SUMMARY:Hybra unlock: 180\,000\,000 tokens ($30\,711)
+DESCRIPTION:7.856% of max supply. Price used: $0.0002 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/hybra/
+END:VEVENT
+END:VCALENDAR

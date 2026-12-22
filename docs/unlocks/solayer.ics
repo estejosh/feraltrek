@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Solayer token unlocks
+BEGIN:VEVENT
+UID:solayer-1802259432@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270210
+SUMMARY:Solayer unlock: 27\,018\,750 tokens ($930\,752)
+DESCRIPTION:2.702% of max supply. Price used: $0.0344 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/solayer/
+END:VEVENT
+BEGIN:VEVENT
+UID:solayer-1810148661@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270512
+SUMMARY:Solayer unlock: 27\,018\,750 tokens ($930\,752)
+DESCRIPTION:2.702% of max supply. Price used: $0.0344 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/solayer/
+END:VEVENT
+BEGIN:VEVENT
+UID:solayer-1818037890@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270812
+SUMMARY:Solayer unlock: 27\,018\,750 tokens ($930\,752)
+DESCRIPTION:2.702% of max supply. Price used: $0.0344 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/solayer/
+END:VEVENT
+BEGIN:VEVENT
+UID:solayer-1825927119@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271111
+SUMMARY:Solayer unlock: 27\,018\,750 tokens ($930\,752)
+DESCRIPTION:2.702% of max supply. Price used: $0.0344 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/solayer/
+END:VEVENT
+END:VCALENDAR

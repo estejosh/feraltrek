@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:aPriori token unlocks
+BEGIN:VEVENT
+UID:apriori-1800623745@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270122
+SUMMARY:aPriori unlock: 56\,333\,333 tokens ($1\,172\,526)
+DESCRIPTION:5.633% of max supply. Price used: $0.0208 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/apriori/
+END:VEVENT
+BEGIN:VEVENT
+UID:apriori-1808512974@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270423
+SUMMARY:aPriori unlock: 56\,333\,333 tokens ($1\,172\,526)
+DESCRIPTION:5.633% of max supply. Price used: $0.0208 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/apriori/
+END:VEVENT
+BEGIN:VEVENT
+UID:apriori-1816402203@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270724
+SUMMARY:aPriori unlock: 56\,333\,333 tokens ($1\,172\,526)
+DESCRIPTION:5.633% of max supply. Price used: $0.0208 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/apriori/
+END:VEVENT
+BEGIN:VEVENT
+UID:apriori-1824291432@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271023
+SUMMARY:aPriori unlock: 56\,333\,333 tokens ($1\,172\,526)
+DESCRIPTION:5.633% of max supply. Price used: $0.0208 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/apriori/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Helium Network token unlocks
+BEGIN:VEVENT
+UID:helium-network-1817073008@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270731
+SUMMARY:Helium Network unlock: 143\,744 tokens ($25\,538)
+DESCRIPTION:0.064% of max supply. Price used: $0.1777 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/helium-network/
+END:VEVENT
+END:VCALENDAR

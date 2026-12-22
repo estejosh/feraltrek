@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Pearl token unlocks
+BEGIN:VEVENT
+UID:pearl-1828590526@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271212
+SUMMARY:Pearl unlock: 5\,632\,000 tokens ($8\,344\,888)
+DESCRIPTION:0.268% of max supply. Price used: $1.4817 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/pearl/
+END:VEVENT
+END:VCALENDAR

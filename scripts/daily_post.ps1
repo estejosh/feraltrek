@@ -11,7 +11,9 @@ $out += python scripts\build_site.py 2>&1
 $out += python scripts\ping_feeds.py 2>&1
 $out += python scripts\nostr_post.py 2>&1
 $out += python scripts\check_payments.py 2>&1
+$out += python scripts\subscribe.py 2>&1
 $out += python scripts\send_digest.py 2>&1
+$out += python scripts\send_unlock_email.py 2>&1
 $out += python scripts\metrics_history.py 2>&1
 $out += python scripts\metrics.py 2>&1
 $out | ForEach-Object { "$_" }

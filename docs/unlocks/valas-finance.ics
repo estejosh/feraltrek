@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Valas Finance token unlocks
+BEGIN:VEVENT
+UID:valas-finance-1798580151@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20261229
+SUMMARY:Valas Finance unlock: 1\,374\,773 tokens (n/a)
+DESCRIPTION:0.046% of max supply. No price available\, so USD values are no
+ t shown.
+URL:https://digest.fu.observer/unlocks/valas-finance/
+END:VEVENT
+BEGIN:VEVENT
+UID:valas-finance-1801209894@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270129
+SUMMARY:Valas Finance unlock: 1\,260\,797 tokens (n/a)
+DESCRIPTION:0.042% of max supply. No price available\, so USD values are no
+ t shown.
+URL:https://digest.fu.observer/unlocks/valas-finance/
+END:VEVENT
+BEGIN:VEVENT
+UID:valas-finance-1803839637@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270228
+SUMMARY:Valas Finance unlock: 1\,156\,270 tokens (n/a)
+DESCRIPTION:0.039% of max supply. No price available\, so USD values are no
+ t shown.
+URL:https://digest.fu.observer/unlocks/valas-finance/
+END:VEVENT
+BEGIN:VEVENT
+UID:valas-finance-1806469380@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270331
+SUMMARY:Valas Finance unlock: 1\,060\,409 tokens (n/a)
+DESCRIPTION:0.035% of max supply. No price available\, so USD values are no
+ t shown.
+URL:https://digest.fu.observer/unlocks/valas-finance/
+END:VEVENT
+END:VCALENDAR

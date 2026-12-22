@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:EigenCloud token unlocks
+BEGIN:VEVENT
+UID:eigencloud-1798712031@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:EigenCloud unlock: 36\,820\,227 tokens ($2\,424\,560)
+DESCRIPTION:2.314% of max supply. Price used: $0.0658 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/eigencloud/
+END:VEVENT
+BEGIN:VEVENT
+UID:eigencloud-1801341774@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270130
+SUMMARY:EigenCloud unlock: 36\,820\,227 tokens ($2\,424\,560)
+DESCRIPTION:2.314% of max supply. Price used: $0.0658 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/eigencloud/
+END:VEVENT
+BEGIN:VEVENT
+UID:eigencloud-1803971517@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270302
+SUMMARY:EigenCloud unlock: 36\,820\,227 tokens ($2\,424\,560)
+DESCRIPTION:2.314% of max supply. Price used: $0.0658 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/eigencloud/
+END:VEVENT
+BEGIN:VEVENT
+UID:eigencloud-1806601260@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270401
+SUMMARY:EigenCloud unlock: 36\,820\,227 tokens ($2\,424\,560)
+DESCRIPTION:2.314% of max supply. Price used: $0.0658 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/eigencloud/
+END:VEVENT
+BEGIN:VEVENT
+UID:eigencloud-1809231003@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270502
+SUMMARY:EigenCloud unlock: 36\,820\,227 tokens ($2\,424\,560)
+DESCRIPTION:2.314% of max supply. Price used: $0.0658 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/eigencloud/
+END:VEVENT
+BEGIN:VEVENT
+UID:eigencloud-1811860746@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270601
+SUMMARY:EigenCloud unlock: 36\,820\,227 tokens ($2\,424\,560)
+DESCRIPTION:2.314% of max supply. Price used: $0.0658 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/eigencloud/
+END:VEVENT
+BEGIN:VEVENT
+UID:eigencloud-1814490489@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270702
+SUMMARY:EigenCloud unlock: 36\,820\,227 tokens ($2\,424\,560)
+DESCRIPTION:2.314% of max supply. Price used: $0.0658 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/eigencloud/
+END:VEVENT
+BEGIN:VEVENT
+UID:eigencloud-1817120232@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270801
+SUMMARY:EigenCloud unlock: 36\,820\,227 tokens ($2\,424\,560)
+DESCRIPTION:2.314% of max supply. Price used: $0.0658 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/eigencloud/
+END:VEVENT
+END:VCALENDAR

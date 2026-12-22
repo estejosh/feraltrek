@@ -116,9 +116,15 @@ def ends_ts(s):
 SOON_FOR_SAMPLE = sorted([x for x in sums if ends_ts(x) and now.timestamp() <= ends_ts(x) <= now.timestamp() + 7 * 86400], key=ends_ts)
 
 
+def freebox(rel=""):
+    return f"""<div class="box"><b>Free weekly email: unlocks above $1M, every Monday</b>
+<p>No payment, no governance analysis &mdash; just token unlocks above $1M in the next 7 days, facts only. Email <a href="mailto:{CFG['inbox']}">{CFG['inbox']}</a> with "subscribe" in the subject or body. Send "unsubscribe" any time to stop.
+Prefer a calendar? <a href="{rel}unlocks/largest.ics">Add the largest unlocks to your calendar (.ics)</a>, or add any token's own feed from its page.</p></div>"""
+
+
 def paybox():
     return f"""<div class="box"><b>Paid weekly email: unlocks and deadlines pushed to your inbox</b>
-<p>Free: this site, which you have to remember to check. Paid: every Monday an email lists the token unlocks above $1M in the next 7 days and the governance votes closing, sorted by date, then the week's governance items in full.</p>
+<p>Free: this site, which you have to remember to check, or the free weekly unlock-only email above. Paid: every Monday an email lists the token unlocks above $1M in the next 7 days and the governance votes closing, sorted by date, then the week's governance items in full.</p>
 <details><summary>Sample of the weekly email (built from today's data)</summary><pre style="white-space:pre-wrap">{E(sample_email())}</pre></details>
 <p><b>{CFG['price_usdc']} USDC on Base = {CFG['days_per_price']} days.</b></p>
 <ol>
@@ -159,6 +165,7 @@ for s in sums:
     body = f"""<p class="meta"><a href="../">Governance Digest</a> &middot; <a href="../dao/{E(s['space'])}/">{E(s['space'])} proposals</a> &middot; <a href="../closing-soon/">Closing soon</a> &middot; {day(s['_created'])}</p>
 <h1>{E(s['title'])}</h1><p><b>{E(s['headline'])}</b></p><p>{E(s['summary'])}</p>
 <p class="meta">Flags: {E(flags)}<br>Status: {E(status(s))}. {E(tally(s))}<br>Reference: {E(ref(s))}<br>Source: <a href="{E(s['url'])}">{E(s['url'])}</a></p>
+{freebox("../")}
 {paybox()}"""
     (DOCS / "p" / f"{s['_slug']}.html").write_text(
         shell(f"{s['title']} ({s['space']}) explained", s["headline"], body, f"{SITE}p/{s['_slug']}.html", "../", noindex=lowinfo(s)), encoding="utf-8")
@@ -193,6 +200,7 @@ front = f"""<h1>Token unlocks and DAO governance</h1>
 &middot; <a href="rss.xml">RSS (all)</a> &middot; by DAO: {feeds}</div>
 {unlock_block()}
 {soon_html}
+{freebox()}
 {paybox()}
 <h2>Governance Digest: latest DAO items</h2>
 {''.join(card(s, '') for s in sums[:60]) or '<p>First items coming soon.</p>'}"""

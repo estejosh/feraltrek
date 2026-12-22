@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Level Finance token unlocks
+BEGIN:VEVENT
+UID:level-finance-1798219578@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20261225
+SUMMARY:Level Finance unlock: 3\,333\,333 tokens ($11\,876)
+DESCRIPTION:6.667% of max supply. Price used: $0.0036 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/level-finance/
+END:VEVENT
+END:VCALENDAR

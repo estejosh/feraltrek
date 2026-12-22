@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Sonic token unlocks
+BEGIN:VEVENT
+UID:sonic-1814841110@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270706
+SUMMARY:Sonic unlock: 47\,625\,000 tokens ($1\,169\,194)
+DESCRIPTION:1.035% of max supply. Price used: $0.0245 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/sonic/
+END:VEVENT
+END:VCALENDAR

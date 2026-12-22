@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Ondo Finance token unlocks
+BEGIN:VEVENT
+UID:ondo-finance-1800206748@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270117
+SUMMARY:Ondo Finance unlock: 1\,710\,101\,380 tokens ($371\,486\,055)
+DESCRIPTION:17.101% of max supply. Price used: $0.2172 per token at fetch t
+ ime.
+URL:https://digest.fu.observer/unlocks/ondo-finance/
+END:VEVENT
+END:VCALENDAR

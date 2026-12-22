@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Moonbeam token unlocks
+BEGIN:VEVENT
+UID:moonbeam-1798015830@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20261223
+SUMMARY:Moonbeam unlock: 1\,017\,415 tokens ($3\,197)
+DESCRIPTION:0.081% of max supply. Price used: $0.0031 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/moonbeam/
+END:VEVENT
+BEGIN:VEVENT
+UID:moonbeam-1800435030@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270120
+SUMMARY:Moonbeam unlock: 4\,554\,528 tokens ($14\,312)
+DESCRIPTION:0.365% of max supply. Price used: $0.0031 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/moonbeam/
+END:VEVENT
+BEGIN:VEVENT
+UID:moonbeam-1800645573@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270122
+SUMMARY:Moonbeam unlock: 1\,017\,415 tokens ($3\,197)
+DESCRIPTION:0.081% of max supply. Price used: $0.0031 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/moonbeam/
+END:VEVENT
+BEGIN:VEVENT
+UID:moonbeam-1803064773@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270219
+SUMMARY:Moonbeam unlock: 4\,554\,528 tokens ($14\,312)
+DESCRIPTION:0.365% of max supply. Price used: $0.0031 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/moonbeam/
+END:VEVENT
+BEGIN:VEVENT
+UID:moonbeam-1803275316@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270222
+SUMMARY:Moonbeam unlock: 1\,017\,415 tokens ($3\,197)
+DESCRIPTION:0.081% of max supply. Price used: $0.0031 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/moonbeam/
+END:VEVENT
+END:VCALENDAR

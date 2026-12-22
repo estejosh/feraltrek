@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:SMARDEX Ecosystem token unlocks
+BEGIN:VEVENT
+UID:smardex-ecosystem-1804632699@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270309
+SUMMARY:SMARDEX Ecosystem unlock: 4\,492\,000 tokens ($2\,592)
+DESCRIPTION:0.045% of max supply. Price used: $0.0006 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/smardex-ecosystem/
+END:VEVENT
+END:VCALENDAR

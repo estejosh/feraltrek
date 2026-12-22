@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:LayerZero token unlocks
+BEGIN:VEVENT
+UID:layerzero-1800363643@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270119
+SUMMARY:LayerZero unlock: 23\,625\,000 tokens ($15\,103\,712)
+DESCRIPTION:2.362% of max supply. Price used: $0.6393 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/layerzero/
+END:VEVENT
+BEGIN:VEVENT
+UID:layerzero-1802993386@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270218
+SUMMARY:LayerZero unlock: 23\,625\,000 tokens ($15\,103\,712)
+DESCRIPTION:2.362% of max supply. Price used: $0.6393 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/layerzero/
+END:VEVENT
+BEGIN:VEVENT
+UID:layerzero-1805623129@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270321
+SUMMARY:LayerZero unlock: 23\,625\,000 tokens ($15\,103\,712)
+DESCRIPTION:2.362% of max supply. Price used: $0.6393 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/layerzero/
+END:VEVENT
+BEGIN:VEVENT
+UID:layerzero-1808252872@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270420
+SUMMARY:LayerZero unlock: 23\,625\,000 tokens ($15\,103\,712)
+DESCRIPTION:2.362% of max supply. Price used: $0.6393 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/layerzero/
+END:VEVENT
+BEGIN:VEVENT
+UID:layerzero-1810882615@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270521
+SUMMARY:LayerZero unlock: 23\,625\,000 tokens ($15\,103\,712)
+DESCRIPTION:2.362% of max supply. Price used: $0.6393 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/layerzero/
+END:VEVENT
+BEGIN:VEVENT
+UID:layerzero-1813512358@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270620
+SUMMARY:LayerZero unlock: 23\,625\,000 tokens ($15\,103\,712)
+DESCRIPTION:2.362% of max supply. Price used: $0.6393 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/layerzero/
+END:VEVENT
+END:VCALENDAR

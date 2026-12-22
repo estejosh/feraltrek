@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Osmosis DEX token unlocks
+BEGIN:VEVENT
+UID:osmosis-dex-1813274104@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270617
+SUMMARY:Osmosis DEX unlock: 213\,000 tokens ($5\,176)
+DESCRIPTION:0.021% of max supply. Price used: $0.0243 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/osmosis-dex/
+END:VEVENT
+BEGIN:VEVENT
+UID:osmosis-dex-1813315956@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270618
+SUMMARY:Osmosis DEX unlock: 717\,140 tokens ($17\,426)
+DESCRIPTION:0.072% of max supply. Price used: $0.0243 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/osmosis-dex/
+END:VEVENT
+END:VCALENDAR

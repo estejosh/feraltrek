@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:FlowX Finance token unlocks
+BEGIN:VEVENT
+UID:flowx-finance-1798602891@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20261230
+SUMMARY:FlowX Finance unlock: 77\,500 tokens ($3\,457)
+DESCRIPTION:0.775% of max supply. Price used: $0.0446 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/flowx-finance/
+END:VEVENT
+END:VCALENDAR

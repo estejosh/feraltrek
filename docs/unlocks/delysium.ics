@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Delysium token unlocks
+BEGIN:VEVENT
+UID:delysium-1799509635@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270109
+SUMMARY:Delysium unlock: 34\,375\,000 tokens ($82\,025)
+DESCRIPTION:1.146% of max supply. Price used: $0.0024 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/delysium/
+END:VEVENT
+BEGIN:VEVENT
+UID:delysium-1799509655@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270109
+SUMMARY:Delysium unlock: 25\,000\,000 tokens ($59\,655)
+DESCRIPTION:0.833% of max supply. Price used: $0.0024 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/delysium/
+END:VEVENT
+BEGIN:VEVENT
+UID:delysium-1802139378@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270209
+SUMMARY:Delysium unlock: 34\,375\,000 tokens ($82\,025)
+DESCRIPTION:1.146% of max supply. Price used: $0.0024 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/delysium/
+END:VEVENT
+BEGIN:VEVENT
+UID:delysium-1802139398@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270209
+SUMMARY:Delysium unlock: 25\,000\,000 tokens ($59\,655)
+DESCRIPTION:0.833% of max supply. Price used: $0.0024 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/delysium/
+END:VEVENT
+BEGIN:VEVENT
+UID:delysium-1804769121@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270311
+SUMMARY:Delysium unlock: 34\,375\,000 tokens ($82\,025)
+DESCRIPTION:1.146% of max supply. Price used: $0.0024 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/delysium/
+END:VEVENT
+BEGIN:VEVENT
+UID:delysium-1804769141@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270311
+SUMMARY:Delysium unlock: 25\,000\,000 tokens ($59\,655)
+DESCRIPTION:0.833% of max supply. Price used: $0.0024 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/delysium/
+END:VEVENT
+BEGIN:VEVENT
+UID:delysium-1807398864@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270410
+SUMMARY:Delysium unlock: 34\,375\,000 tokens ($82\,025)
+DESCRIPTION:1.146% of max supply. Price used: $0.0024 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/delysium/
+END:VEVENT
+BEGIN:VEVENT
+UID:delysium-1807398884@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270410
+SUMMARY:Delysium unlock: 25\,000\,000 tokens ($59\,655)
+DESCRIPTION:0.833% of max supply. Price used: $0.0024 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/delysium/
+END:VEVENT
+END:VCALENDAR

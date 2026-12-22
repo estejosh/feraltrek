@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Starknet Bridge token unlocks
+BEGIN:VEVENT
+UID:starknet-bridge-1799872062@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270113
+SUMMARY:Starknet Bridge unlock: 226\,356\,431 tokens ($9\,182\,903)
+DESCRIPTION:2.265% of max supply. Price used: $0.0406 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/starknet-bridge/
+END:VEVENT
+BEGIN:VEVENT
+UID:starknet-bridge-1802501805@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270213
+SUMMARY:Starknet Bridge unlock: 190\,523\,098 tokens ($7\,729\,204)
+DESCRIPTION:1.906% of max supply. Price used: $0.0406 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/starknet-bridge/
+END:VEVENT
+BEGIN:VEVENT
+UID:starknet-bridge-1805131548@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270315
+SUMMARY:Starknet Bridge unlock: 190\,523\,098 tokens ($7\,729\,204)
+DESCRIPTION:1.906% of max supply. Price used: $0.0406 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/starknet-bridge/
+END:VEVENT
+BEGIN:VEVENT
+UID:starknet-bridge-1807761291@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270415
+SUMMARY:Starknet Bridge unlock: 63\,523\,098 tokens ($2\,577\,026)
+DESCRIPTION:0.636% of max supply. Price used: $0.0406 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/starknet-bridge/
+END:VEVENT
+BEGIN:VEVENT
+UID:starknet-bridge-1810391034@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270515
+SUMMARY:Starknet Bridge unlock: 63\,523\,098 tokens ($2\,577\,026)
+DESCRIPTION:0.636% of max supply. Price used: $0.0406 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/starknet-bridge/
+END:VEVENT
+BEGIN:VEVENT
+UID:starknet-bridge-1813020777@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270615
+SUMMARY:Starknet Bridge unlock: 63\,523\,098 tokens ($2\,577\,026)
+DESCRIPTION:0.636% of max supply. Price used: $0.0406 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/starknet-bridge/
+END:VEVENT
+BEGIN:VEVENT
+UID:starknet-bridge-1815650520@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270715
+SUMMARY:Starknet Bridge unlock: 63\,523\,098 tokens ($2\,577\,026)
+DESCRIPTION:0.636% of max supply. Price used: $0.0406 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/starknet-bridge/
+END:VEVENT
+BEGIN:VEVENT
+UID:starknet-bridge-1818280263@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270814
+SUMMARY:Starknet Bridge unlock: 63\,523\,098 tokens ($2\,577\,026)
+DESCRIPTION:0.636% of max supply. Price used: $0.0406 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/starknet-bridge/
+END:VEVENT
+BEGIN:VEVENT
+UID:starknet-bridge-1820910006@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270914
+SUMMARY:Starknet Bridge unlock: 63\,523\,098 tokens ($2\,577\,026)
+DESCRIPTION:0.636% of max supply. Price used: $0.0406 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/starknet-bridge/
+END:VEVENT
+BEGIN:VEVENT
+UID:starknet-bridge-1823539749@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271014
+SUMMARY:Starknet Bridge unlock: 63\,523\,098 tokens ($2\,577\,026)
+DESCRIPTION:0.636% of max supply. Price used: $0.0406 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/starknet-bridge/
+END:VEVENT
+BEGIN:VEVENT
+UID:starknet-bridge-1826169492@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271114
+SUMMARY:Starknet Bridge unlock: 63\,523\,098 tokens ($2\,577\,026)
+DESCRIPTION:0.636% of max supply. Price used: $0.0406 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/starknet-bridge/
+END:VEVENT
+BEGIN:VEVENT
+UID:starknet-bridge-1828799235@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271214
+SUMMARY:Starknet Bridge unlock: 63\,523\,098 tokens ($2\,577\,026)
+DESCRIPTION:0.636% of max supply. Price used: $0.0406 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/starknet-bridge/
+END:VEVENT
+BEGIN:VEVENT
+UID:starknet-bridge-1831428978@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20280114
+SUMMARY:Starknet Bridge unlock: 63\,523\,098 tokens ($2\,577\,026)
+DESCRIPTION:0.636% of max supply. Price used: $0.0406 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/starknet-bridge/
+END:VEVENT
+END:VCALENDAR

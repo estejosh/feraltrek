@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Arbitrum Foundation token unlocks
+BEGIN:VEVENT
+UID:arbitrum-foundation-1799962062@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270114
+SUMMARY:Arbitrum Foundation unlock: 92\,645\,833 tokens ($8\,993\,857)
+DESCRIPTION:0.926% of max supply. Price used: $0.0971 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/arbitrum-foundation/
+END:VEVENT
+BEGIN:VEVENT
+UID:arbitrum-foundation-1802591805@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270214
+SUMMARY:Arbitrum Foundation unlock: 92\,645\,833 tokens ($8\,993\,857)
+DESCRIPTION:0.926% of max supply. Price used: $0.0971 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/arbitrum-foundation/
+END:VEVENT
+BEGIN:VEVENT
+UID:arbitrum-foundation-1805221548@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270316
+SUMMARY:Arbitrum Foundation unlock: 92\,645\,833 tokens ($8\,993\,857)
+DESCRIPTION:0.926% of max supply. Price used: $0.0971 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/arbitrum-foundation/
+END:VEVENT
+END:VCALENDAR

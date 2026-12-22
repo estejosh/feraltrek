@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Meridian token unlocks
+BEGIN:VEVENT
+UID:meridian-1817162104@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270801
+SUMMARY:Meridian unlock: 3\,603 tokens (n/a)
+DESCRIPTION:0.036% of max supply. No price available\, so USD values are no
+ t shown.
+URL:https://digest.fu.observer/unlocks/meridian/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,105 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Initia token unlocks
+BEGIN:VEVENT
+UID:initia-1808566632@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270424
+SUMMARY:Initia unlock: 7\,343\,750 tokens ($983\,803)
+DESCRIPTION:0.734% of max supply. Price used: $0.1340 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/initia/
+END:VEVENT
+BEGIN:VEVENT
+UID:initia-1808566652@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270424
+SUMMARY:Initia unlock: 75\,625\,000 tokens ($10\,131\,080)
+DESCRIPTION:7.562% of max supply. Price used: $0.1340 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/initia/
+END:VEVENT
+BEGIN:VEVENT
+UID:initia-1811196395@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270524
+SUMMARY:Initia unlock: 6\,302\,083 tokens ($844\,257)
+DESCRIPTION:0.630% of max supply. Price used: $0.1340 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/initia/
+END:VEVENT
+BEGIN:VEVENT
+UID:initia-1813826138@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270624
+SUMMARY:Initia unlock: 6\,302\,083 tokens ($844\,257)
+DESCRIPTION:0.630% of max supply. Price used: $0.1340 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/initia/
+END:VEVENT
+BEGIN:VEVENT
+UID:initia-1816455881@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270724
+SUMMARY:Initia unlock: 6\,302\,083 tokens ($844\,257)
+DESCRIPTION:0.630% of max supply. Price used: $0.1340 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/initia/
+END:VEVENT
+BEGIN:VEVENT
+UID:initia-1819085624@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270824
+SUMMARY:Initia unlock: 6\,302\,083 tokens ($844\,257)
+DESCRIPTION:0.630% of max supply. Price used: $0.1340 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/initia/
+END:VEVENT
+BEGIN:VEVENT
+UID:initia-1821715367@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270923
+SUMMARY:Initia unlock: 6\,302\,083 tokens ($844\,257)
+DESCRIPTION:0.630% of max supply. Price used: $0.1340 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/initia/
+END:VEVENT
+BEGIN:VEVENT
+UID:initia-1824345090@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271024
+SUMMARY:Initia unlock: 4\,843\,750 tokens ($648\,891)
+DESCRIPTION:0.484% of max supply. Price used: $0.1340 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/initia/
+END:VEVENT
+BEGIN:VEVENT
+UID:initia-1824345110@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271024
+SUMMARY:Initia unlock: 6\,302\,083 tokens ($844\,257)
+DESCRIPTION:0.630% of max supply. Price used: $0.1340 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/initia/
+END:VEVENT
+BEGIN:VEVENT
+UID:initia-1826974853@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271123
+SUMMARY:Initia unlock: 6\,302\,083 tokens ($844\,257)
+DESCRIPTION:0.630% of max supply. Price used: $0.1340 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/initia/
+END:VEVENT
+BEGIN:VEVENT
+UID:initia-1829604596@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271223
+SUMMARY:Initia unlock: 6\,302\,083 tokens ($844\,257)
+DESCRIPTION:0.630% of max supply. Price used: $0.1340 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/initia/
+END:VEVENT
+END:VCALENDAR

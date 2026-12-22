@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Billions Network token unlocks
+BEGIN:VEVENT
+UID:billions-network-1809388800@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270504
+SUMMARY:Billions Network unlock: 650\,000\,000 tokens ($2\,539\,556)
+DESCRIPTION:6.500% of max supply. Price used: $0.0039 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/billions-network/
+END:VEVENT
+END:VCALENDAR

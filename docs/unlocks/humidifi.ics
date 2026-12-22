@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:HumidiFi token unlocks
+BEGIN:VEVENT
+UID:humidifi-1812055374@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270603
+SUMMARY:HumidiFi unlock: 192\,500\,000 tokens ($6\,045\,647)
+DESCRIPTION:19.250% of max supply. Price used: $0.0314 per token at fetch t
+ ime.
+URL:https://digest.fu.observer/unlocks/humidifi/
+END:VEVENT
+BEGIN:VEVENT
+UID:humidifi-1827833832@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271203
+SUMMARY:HumidiFi unlock: 192\,500\,000 tokens ($6\,045\,647)
+DESCRIPTION:19.250% of max supply. Price used: $0.0314 per token at fetch t
+ ime.
+URL:https://digest.fu.observer/unlocks/humidifi/
+END:VEVENT
+END:VCALENDAR

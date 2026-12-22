@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:SPCX token unlocks
+BEGIN:VEVENT
+UID:spcx-1802217600@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270210
+SUMMARY:SPCX unlock: 351\,900\,000 tokens (n/a)
+DESCRIPTION:2.621% of max supply. No price available\, so USD values are no
+ t shown.
+URL:https://digest.fu.observer/unlocks/spcx/
+END:VEVENT
+BEGIN:VEVENT
+UID:spcx-1805328000@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270318
+SUMMARY:SPCX unlock: 176\,000\,000 tokens (n/a)
+DESCRIPTION:1.311% of max supply. No price available\, so USD values are no
+ t shown.
+URL:https://digest.fu.observer/unlocks/spcx/
+END:VEVENT
+BEGIN:VEVENT
+UID:spcx-1809907200@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270510
+SUMMARY:SPCX unlock: 351\,900\,000 tokens (n/a)
+DESCRIPTION:2.621% of max supply. No price available\, so USD values are no
+ t shown.
+URL:https://digest.fu.observer/unlocks/spcx/
+END:VEVENT
+BEGIN:VEVENT
+UID:spcx-1810512000@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270517
+SUMMARY:SPCX unlock: 176\,000\,000 tokens (n/a)
+DESCRIPTION:1.311% of max supply. No price available\, so USD values are no
+ t shown.
+URL:https://digest.fu.observer/unlocks/spcx/
+END:VEVENT
+BEGIN:VEVENT
+UID:spcx-1812758400@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270612
+SUMMARY:SPCX unlock: 6\,751\,900\,000 tokens (n/a)
+DESCRIPTION:50.290% of max supply. No price available\, so USD values are n
+ ot shown.
+URL:https://digest.fu.observer/unlocks/spcx/
+END:VEVENT
+BEGIN:VEVENT
+UID:spcx-1817856000@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270810
+SUMMARY:SPCX unlock: 351\,900\,000 tokens (n/a)
+DESCRIPTION:2.621% of max supply. No price available\, so USD values are no
+ t shown.
+URL:https://digest.fu.observer/unlocks/spcx/
+END:VEVENT
+END:VCALENDAR

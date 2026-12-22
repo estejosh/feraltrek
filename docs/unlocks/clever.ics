@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:CLever token unlocks
+BEGIN:VEVENT
+UID:clever-1823313830@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271012
+SUMMARY:CLever unlock: 607 tokens ($580)
+DESCRIPTION:0.046% of max supply. Price used: $0.9568 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/clever/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Based token unlocks
+BEGIN:VEVENT
+UID:based-1806364800@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270330
+SUMMARY:Based unlock: 56\,000\,000 tokens ($2\,212\,546)
+DESCRIPTION:5.600% of max supply. Price used: $0.0395 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/based/
+END:VEVENT
+BEGIN:VEVENT
+UID:based-1808994543@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270429
+SUMMARY:Based unlock: 16\,816\,667 tokens ($664\,422)
+DESCRIPTION:1.682% of max supply. Price used: $0.0395 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/based/
+END:VEVENT
+BEGIN:VEVENT
+UID:based-1811624286@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270529
+SUMMARY:Based unlock: 16\,816\,667 tokens ($664\,422)
+DESCRIPTION:1.682% of max supply. Price used: $0.0395 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/based/
+END:VEVENT
+BEGIN:VEVENT
+UID:based-1814254029@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270629
+SUMMARY:Based unlock: 16\,816\,667 tokens ($664\,422)
+DESCRIPTION:1.682% of max supply. Price used: $0.0395 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/based/
+END:VEVENT
+BEGIN:VEVENT
+UID:based-1816883772@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270729
+SUMMARY:Based unlock: 16\,816\,667 tokens ($664\,422)
+DESCRIPTION:1.682% of max supply. Price used: $0.0395 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/based/
+END:VEVENT
+BEGIN:VEVENT
+UID:based-1819513515@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270829
+SUMMARY:Based unlock: 16\,816\,667 tokens ($664\,422)
+DESCRIPTION:1.682% of max supply. Price used: $0.0395 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/based/
+END:VEVENT
+BEGIN:VEVENT
+UID:based-1822143258@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270928
+SUMMARY:Based unlock: 16\,816\,667 tokens ($664\,422)
+DESCRIPTION:1.682% of max supply. Price used: $0.0395 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/based/
+END:VEVENT
+BEGIN:VEVENT
+UID:based-1824773001@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271029
+SUMMARY:Based unlock: 16\,816\,667 tokens ($664\,422)
+DESCRIPTION:1.682% of max supply. Price used: $0.0395 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/based/
+END:VEVENT
+BEGIN:VEVENT
+UID:based-1827402744@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271128
+SUMMARY:Based unlock: 16\,816\,667 tokens ($664\,422)
+DESCRIPTION:1.682% of max supply. Price used: $0.0395 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/based/
+END:VEVENT
+BEGIN:VEVENT
+UID:based-1830032487@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271228
+SUMMARY:Based unlock: 16\,816\,667 tokens ($664\,422)
+DESCRIPTION:1.682% of max supply. Price used: $0.0395 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/based/
+END:VEVENT
+END:VCALENDAR

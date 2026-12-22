@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Renzo token unlocks
+BEGIN:VEVENT
+UID:renzo-1798586976@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20261229
+SUMMARY:Renzo unlock: 83\,333\,333 tokens ($206\,256)
+DESCRIPTION:0.849% of max supply. Price used: $0.0025 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/renzo/
+END:VEVENT
+BEGIN:VEVENT
+UID:renzo-1801216719@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270129
+SUMMARY:Renzo unlock: 83\,333\,333 tokens ($206\,256)
+DESCRIPTION:0.849% of max supply. Price used: $0.0025 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/renzo/
+END:VEVENT
+BEGIN:VEVENT
+UID:renzo-1803846462@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270228
+SUMMARY:Renzo unlock: 83\,333\,333 tokens ($206\,256)
+DESCRIPTION:0.849% of max supply. Price used: $0.0025 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/renzo/
+END:VEVENT
+BEGIN:VEVENT
+UID:renzo-1806476205@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270331
+SUMMARY:Renzo unlock: 83\,333\,333 tokens ($206\,256)
+DESCRIPTION:0.849% of max supply. Price used: $0.0025 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/renzo/
+END:VEVENT
+END:VCALENDAR

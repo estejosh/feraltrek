@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:UXLINK token unlocks
+BEGIN:VEVENT
+UID:uxlink-1800153090@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270117
+SUMMARY:UXLINK unlock: 10\,937\,500 tokens (n/a)
+DESCRIPTION:1.094% of max supply. No price available\, so USD values are no
+ t shown.
+URL:https://digest.fu.observer/unlocks/uxlink/
+END:VEVENT
+END:VCALENDAR

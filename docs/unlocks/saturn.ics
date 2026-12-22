@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Saturn token unlocks
+BEGIN:VEVENT
+UID:saturn-1799366400@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270108
+SUMMARY:Saturn unlock: 30\,000\,000 tokens ($2\,566\,819)
+DESCRIPTION:3.000% of max supply. Price used: $0.0856 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/saturn/
+END:VEVENT
+BEGIN:VEVENT
+UID:saturn-1804636800@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270310
+SUMMARY:Saturn unlock: 49\,000\,000 tokens ($4\,192\,470)
+DESCRIPTION:4.900% of max supply. Price used: $0.0856 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/saturn/
+END:VEVENT
+BEGIN:VEVENT
+UID:saturn-1812585600@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270610
+SUMMARY:Saturn unlock: 33\,000\,000 tokens ($2\,823\,500)
+DESCRIPTION:3.300% of max supply. Price used: $0.0856 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/saturn/
+END:VEVENT
+BEGIN:VEVENT
+UID:saturn-1820448000@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270909
+SUMMARY:Saturn unlock: 23\,000\,000 tokens ($1\,967\,894)
+DESCRIPTION:2.300% of max supply. Price used: $0.0856 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/saturn/
+END:VEVENT
+BEGIN:VEVENT
+UID:saturn-1828310400@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271209
+SUMMARY:Saturn unlock: 89\,000\,000 tokens ($7\,614\,895)
+DESCRIPTION:8.900% of max supply. Price used: $0.0856 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/saturn/
+END:VEVENT
+BEGIN:VEVENT
+UID:saturn-1830940143@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20280108
+SUMMARY:Saturn unlock: 27\,000\,000 tokens ($2\,310\,137)
+DESCRIPTION:2.700% of max supply. Price used: $0.0856 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/saturn/
+END:VEVENT
+END:VCALENDAR

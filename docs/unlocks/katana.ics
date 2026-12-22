@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Katana token unlocks
+BEGIN:VEVENT
+UID:katana-1805328000@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270318
+SUMMARY:Katana unlock: 1\,668\,250\,000 tokens ($3\,889\,050)
+DESCRIPTION:16.683% of max supply. Price used: $0.0023 per token at fetch t
+ ime.
+URL:https://digest.fu.observer/unlocks/katana/
+END:VEVENT
+END:VCALENDAR

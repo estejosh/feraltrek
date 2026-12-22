@@ -1,0 +1,114 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Vana token unlocks
+BEGIN:VEVENT
+UID:vana-1800050775@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270115
+SUMMARY:Vana unlock: 969\,170 tokens ($585\,406)
+DESCRIPTION:0.808% of max supply. Price used: $0.6040 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/vana/
+END:VEVENT
+BEGIN:VEVENT
+UID:vana-1802680518@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270215
+SUMMARY:Vana unlock: 1\,241\,212 tokens ($749\,727)
+DESCRIPTION:1.034% of max supply. Price used: $0.6040 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/vana/
+END:VEVENT
+BEGIN:VEVENT
+UID:vana-1805310261@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270317
+SUMMARY:Vana unlock: 1\,241\,212 tokens ($749\,727)
+DESCRIPTION:1.034% of max supply. Price used: $0.6040 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/vana/
+END:VEVENT
+BEGIN:VEVENT
+UID:vana-1807940004@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270417
+SUMMARY:Vana unlock: 1\,241\,212 tokens ($749\,727)
+DESCRIPTION:1.034% of max supply. Price used: $0.6040 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/vana/
+END:VEVENT
+BEGIN:VEVENT
+UID:vana-1810569747@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270517
+SUMMARY:Vana unlock: 1\,241\,212 tokens ($749\,727)
+DESCRIPTION:1.034% of max supply. Price used: $0.6040 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/vana/
+END:VEVENT
+BEGIN:VEVENT
+UID:vana-1813199490@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270617
+SUMMARY:Vana unlock: 4\,810\,403 tokens ($2\,905\,620)
+DESCRIPTION:4.009% of max supply. Price used: $0.6040 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/vana/
+END:VEVENT
+BEGIN:VEVENT
+UID:vana-1815829233@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270717
+SUMMARY:Vana unlock: 969\,170 tokens ($585\,406)
+DESCRIPTION:0.808% of max supply. Price used: $0.6040 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/vana/
+END:VEVENT
+BEGIN:VEVENT
+UID:vana-1818458976@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270816
+SUMMARY:Vana unlock: 1\,241\,212 tokens ($749\,727)
+DESCRIPTION:1.034% of max supply. Price used: $0.6040 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/vana/
+END:VEVENT
+BEGIN:VEVENT
+UID:vana-1821088719@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270916
+SUMMARY:Vana unlock: 1\,241\,212 tokens ($749\,727)
+DESCRIPTION:1.034% of max supply. Price used: $0.6040 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/vana/
+END:VEVENT
+BEGIN:VEVENT
+UID:vana-1823718462@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271016
+SUMMARY:Vana unlock: 1\,241\,212 tokens ($749\,727)
+DESCRIPTION:1.034% of max supply. Price used: $0.6040 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/vana/
+END:VEVENT
+BEGIN:VEVENT
+UID:vana-1826348205@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271116
+SUMMARY:Vana unlock: 1\,241\,212 tokens ($749\,727)
+DESCRIPTION:1.034% of max supply. Price used: $0.6040 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/vana/
+END:VEVENT
+BEGIN:VEVENT
+UID:vana-1828977948@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271216
+SUMMARY:Vana unlock: 1\,790\,741 tokens ($1\,081\,658)
+DESCRIPTION:1.492% of max supply. Price used: $0.6040 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/vana/
+END:VEVENT
+END:VCALENDAR

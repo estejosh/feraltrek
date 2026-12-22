@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:MegaETH Bridge token unlocks
+BEGIN:VEVENT
+UID:megaeth-bridge-1809043200@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270430
+SUMMARY:MegaETH Bridge unlock: 125\,000\,000 tokens ($4\,895\,001)
+DESCRIPTION:1.250% of max supply. Price used: $0.0392 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/megaeth-bridge/
+END:VEVENT
+BEGIN:VEVENT
+UID:megaeth-bridge-1811672943@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270530
+SUMMARY:MegaETH Bridge unlock: 7\,638\,889 tokens ($299\,139)
+DESCRIPTION:0.076% of max supply. Price used: $0.0392 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/megaeth-bridge/
+END:VEVENT
+BEGIN:VEVENT
+UID:megaeth-bridge-1814302686@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270629
+SUMMARY:MegaETH Bridge unlock: 7\,638\,889 tokens ($299\,139)
+DESCRIPTION:0.076% of max supply. Price used: $0.0392 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/megaeth-bridge/
+END:VEVENT
+BEGIN:VEVENT
+UID:megaeth-bridge-1816932429@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270730
+SUMMARY:MegaETH Bridge unlock: 7\,638\,889 tokens ($299\,139)
+DESCRIPTION:0.076% of max supply. Price used: $0.0392 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/megaeth-bridge/
+END:VEVENT
+BEGIN:VEVENT
+UID:megaeth-bridge-1819562172@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270829
+SUMMARY:MegaETH Bridge unlock: 7\,638\,889 tokens ($299\,139)
+DESCRIPTION:0.076% of max supply. Price used: $0.0392 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/megaeth-bridge/
+END:VEVENT
+BEGIN:VEVENT
+UID:megaeth-bridge-1822191915@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270929
+SUMMARY:MegaETH Bridge unlock: 7\,638\,889 tokens ($299\,139)
+DESCRIPTION:0.076% of max supply. Price used: $0.0392 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/megaeth-bridge/
+END:VEVENT
+BEGIN:VEVENT
+UID:megaeth-bridge-1824821658@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271029
+SUMMARY:MegaETH Bridge unlock: 7\,638\,889 tokens ($299\,139)
+DESCRIPTION:0.076% of max supply. Price used: $0.0392 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/megaeth-bridge/
+END:VEVENT
+BEGIN:VEVENT
+UID:megaeth-bridge-1827451401@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271129
+SUMMARY:MegaETH Bridge unlock: 7\,638\,889 tokens ($299\,139)
+DESCRIPTION:0.076% of max supply. Price used: $0.0392 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/megaeth-bridge/
+END:VEVENT
+BEGIN:VEVENT
+UID:megaeth-bridge-1830081144@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271229
+SUMMARY:MegaETH Bridge unlock: 7\,638\,889 tokens ($299\,139)
+DESCRIPTION:0.076% of max supply. Price used: $0.0392 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/megaeth-bridge/
+END:VEVENT
+END:VCALENDAR

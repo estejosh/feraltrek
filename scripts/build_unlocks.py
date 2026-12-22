@@ -23,6 +23,42 @@ def pct(x):
     return (n(x, 3) + "%") if isinstance(x, (int, float)) and x != "" else "n/a"
 
 
+def ics_escape(s):
+    return str(s).replace("\\", "\\\\").replace(",", "\\,").replace(";", "\\;").replace("\n", "\\n")
+
+
+def ics_fold(line):
+    """RFC 5545 line folding: split octets (not chars) at 75 per physical line, continuations lead with a space.
+    Never cut inside a UTF-8 multi-byte sequence (continuation bytes are 0x80-0xBF)."""
+    raw = line.encode("utf-8")
+    if len(raw) <= 75:
+        return line
+    out, chunk, budget = [], raw, 75
+    while len(chunk) > budget:
+        cut = budget
+        while 0x80 <= chunk[cut] <= 0xBF:
+            cut -= 1
+        out.append(chunk[:cut])
+        chunk = chunk[cut:]
+        budget = 74  # continuation lines give up 1 octet to the leading space
+    out.append(chunk)
+    return "\r\n ".join(o.decode("utf-8") for o in out)
+
+
+def ics_calendar(name, events, now, uid_ns):
+    """events: list of (name, ts, summary, description, url). All-day events (source dates are UTC, no time)."""
+    stamp = now.strftime("%Y%m%dT%H%M%SZ")
+    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//FeralTrek//Token Unlocks//EN", "CALSCALE:GREGORIAN",
+              f"X-WR-CALNAME:{ics_escape(name)}"]
+    for slug, ts, summary, desc, url in events:
+        day = dt.datetime.fromtimestamp(ts, dt.timezone.utc).strftime("%Y%m%d")
+        lines += ["BEGIN:VEVENT", f"UID:{slug}-{int(ts)}@{uid_ns}", f"DTSTAMP:{stamp}",
+                   f"DTSTART;VALUE=DATE:{day}", f"SUMMARY:{ics_escape(summary)}",
+                   f"DESCRIPTION:{ics_escape(desc)}", f"URL:{url}", "END:VEVENT"]
+    lines.append("END:VCALENDAR")
+    return "\r\n".join(ics_fold(l) for l in lines) + "\r\n"
+
+
 def load_tokens():
     toks = []
     for f in sorted((ROOT / "data" / "unlocks").glob("*.json")):
@@ -52,6 +88,7 @@ def build(shell, site, docs, now):
     toks = load_tokens()
     t0 = now.timestamp()
     day0 = t0 - (t0 % 86400)
+    uid_ns = site.split("//", 1)[-1].strip("/")
     out = docs / "unlocks"
     out.mkdir(parents=True, exist_ok=True)
     today = now.strftime("%Y-%m-%d")
@@ -104,9 +141,16 @@ def build(shell, site, docs, now):
         rows = "".join(f"<tr><td>{E(e['date'])}</td><td style=\"text-align:right\">{n(e['tokens'])}</td><td style=\"text-align:right\">{usd(e.get('usd', ''))}</td>"
                        f"<td style=\"text-align:right\">{pct(e.get('pct_of_max', ''))}</td><td>{E(e.get('groups') or '')}</td><td>{E(e.get('type') or '')}</td></tr>" for e in evs)
         price = f"Price used: ${n(t['price_usd'], 4)} per token at fetch time." if isinstance(t.get("price_usd"), (int, float)) else "No price available, so USD values are not shown."
+        future_evs = [e for e in evs if e["ts"] >= day0]
+        if future_evs:
+            cal = ics_calendar(f"{t['name']} token unlocks", [(t["slug"], e["ts"],
+                 f"{t['name']} unlock: {n(e['tokens'])} tokens ({usd(e.get('usd', ''))})",
+                 f"{pct(e.get('pct_of_max', ''))} of max supply. {price}", site + f"unlocks/{t['slug']}/") for e in future_evs], now, uid_ns)
+            (out / f"{t['slug']}.ics").write_text(cal, encoding="utf-8", newline="")
         body = (nav.format(r="../../") + f"<h1>{E(t['name'])} token unlock schedule</h1>{expl}"
                 f"<div class='box'><b>Next scheduled event: {E(nx['date'])}</b><br>{n(nx['tokens'])} tokens &middot; {usd(nx.get('usd', ''))} &middot; {pct(nx.get('pct_of_max', ''))} of max supply"
-                f"{(' &middot; ' + E(nx['groups'])) if nx.get('groups') else ''}</div>"
+                f"{(' &middot; ' + E(nx['groups'])) if nx.get('groups') else ''}"
+                + (f" &middot; <a href=\"../{E(t['slug'])}.ics\">Add to calendar (.ics)</a>" if future_evs else "") + "</div>"
                 '<table style="width:100%;border-collapse:collapse;font:14px/1.4 system-ui,sans-serif" border="0" cellpadding="4">'
                 '<tr style="text-align:left"><th>Date (UTC)</th><th>Tokens</th><th>USD value</th><th>% of max supply</th><th>Group</th><th>Type</th></tr>'
                 f"{rows}</table><p class='meta'>{E(price)} Source: <a href=\"{E(t['source'])}\">{E(t['source'])}</a> (summary page: <a href=\"{E(t['link'])}\">{E(t['link'])}</a>).</p>" + note)
@@ -133,10 +177,16 @@ def build(shell, site, docs, now):
               + table(rows, "../../") + note, "../../", u)
         urls.append(u)
     big = sorted([r for r in fut if isinstance(r[2].get("pct_of_max"), (int, float))], key=lambda r: -r[2]["pct_of_max"])[:50]
+    if big:
+        cal = ics_calendar("Largest token unlocks", [(t["slug"], e["ts"],
+             f"{t['name']} unlock: {n(e['tokens'])} tokens ({pct(e.get('pct_of_max', ''))} of max supply)",
+             f"{usd(e.get('usd', ''))}. Ranked by share of max supply.", site + f"unlocks/{t['slug']}/") for _, t, e in big], now, uid_ns)
+        (out / "largest.ics").write_text(cal, encoding="utf-8", newline="")
     u = site + "unlocks/largest/"
     write(out / "largest" / "index.html", "Largest token unlocks by share of max supply",
           "The 50 largest upcoming token unlock events ranked by share of the token's maximum supply, with dates and amounts.",
-          mnav("../../") + f"<h1>Largest upcoming token unlocks by share of max supply</h1>{expl}<p class='meta'>Ranked by % of the token's maximum supply (not circulating supply). Top {len(big)} scheduled events from today. Month pages: "
+          mnav("../../") + f"<h1>Largest upcoming token unlocks by share of max supply</h1>{expl}<p class='meta'>Ranked by % of the token's maximum supply (not circulating supply). Top {len(big)} scheduled events from today."
+          + (' <a href="../largest.ics">Add to calendar (.ics)</a>.' if big else '') + " Month pages: "
           + " &middot; ".join(f'<a href="../{ym}/">{ym}</a>' for ym in sorted(months)) + "</p>" + table(big, "../../") + note, "../../", u)
     urls.append(u)
 

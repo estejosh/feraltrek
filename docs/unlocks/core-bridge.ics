@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:CORE Bridge token unlocks
+BEGIN:VEVENT
+UID:core-bridge-1799450104@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270108
+SUMMARY:CORE Bridge unlock: 548\,300 tokens ($3\,126)
+DESCRIPTION:0.026% of max supply. Price used: $0.0057 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/core-bridge/
+END:VEVENT
+BEGIN:VEVENT
+UID:core-bridge-1831007030@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20280109
+SUMMARY:CORE Bridge unlock: 528\,600 tokens ($3\,014)
+DESCRIPTION:0.025% of max supply. Price used: $0.0057 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/core-bridge/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,409 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Largest token unlocks
+BEGIN:VEVENT
+UID:spcx-1812758400@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270612
+SUMMARY:SPCX unlock: 6\,751\,900\,000 tokens (50.290% of max supply)
+DESCRIPTION:n/a. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/spcx/
+END:VEVENT
+BEGIN:VEVENT
+UID:usd-ai-1807833600@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270416
+SUMMARY:USD AI unlock: 2\,764\,996\,223 tokens (27.650% of max supply)
+DESCRIPTION:$53\,326\,366. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/usd-ai/
+END:VEVENT
+BEGIN:VEVENT
+UID:ton-1803254400@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270222
+SUMMARY:TON unlock: 1\,081\,000\,000 tokens (21.336% of max supply)
+DESCRIPTION:$818\,758\,870. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/ton/
+END:VEVENT
+BEGIN:VEVENT
+UID:pyth-1810684800@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270519
+SUMMARY:Pyth unlock: 2\,125\,000\,000 tokens (21.250% of max supply)
+DESCRIPTION:$87\,229\,727. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/pyth/
+END:VEVENT
+BEGIN:VEVENT
+UID:humidifi-1812055374@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270603
+SUMMARY:HumidiFi unlock: 192\,500\,000 tokens (19.250% of max supply)
+DESCRIPTION:$6\,045\,647. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/humidifi/
+END:VEVENT
+BEGIN:VEVENT
+UID:humidifi-1827833832@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271203
+SUMMARY:HumidiFi unlock: 192\,500\,000 tokens (19.250% of max supply)
+DESCRIPTION:$6\,045\,647. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/humidifi/
+END:VEVENT
+BEGIN:VEVENT
+UID:ant-1810512000@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270517
+SUMMARY:ANT unlock: 3\,000\,000\,000 tokens (18.223% of max supply)
+DESCRIPTION:n/a. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/ant/
+END:VEVENT
+BEGIN:VEVENT
+UID:ondo-finance-1800206748@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270117
+SUMMARY:Ondo Finance unlock: 1\,710\,101\,380 tokens (17.101% of max supply
+ )
+DESCRIPTION:$371\,486\,055. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/ondo-finance/
+END:VEVENT
+BEGIN:VEVENT
+UID:katana-1805328000@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270318
+SUMMARY:Katana unlock: 1\,668\,250\,000 tokens (16.683% of max supply)
+DESCRIPTION:$3\,889\,050. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/katana/
+END:VEVENT
+BEGIN:VEVENT
+UID:ant-1826236800@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271115
+SUMMARY:ANT unlock: 1\,900\,000\,000 tokens (11.541% of max supply)
+DESCRIPTION:n/a. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/ant/
+END:VEVENT
+BEGIN:VEVENT
+UID:cap-1813881600@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270625
+SUMMARY:cap unlock: 1\,082\,000\,000 tokens (10.820% of max supply)
+DESCRIPTION:$115\,949\,271. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/cap/
+END:VEVENT
+BEGIN:VEVENT
+UID:ant-1803859200@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270301
+SUMMARY:ANT unlock: 1\,700\,000\,000 tokens (10.326% of max supply)
+DESCRIPTION:n/a. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/ant/
+END:VEVENT
+BEGIN:VEVENT
+UID:citrea-staking-1811203200@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270525
+SUMMARY:Citrea Staking unlock: 1\,000\,250\,000 tokens (10.002% of max supp
+ ly)
+DESCRIPTION:$15\,273\,818. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/citrea-staking/
+END:VEVENT
+BEGIN:VEVENT
+UID:saturn-1828310400@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271209
+SUMMARY:Saturn unlock: 89\,000\,000 tokens (8.900% of max supply)
+DESCRIPTION:$7\,614\,895. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/saturn/
+END:VEVENT
+BEGIN:VEVENT
+UID:omni-network-1807982758@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270417
+SUMMARY:Omni Network unlock: 638\,640\,625 tokens (8.515% of max supply)
+DESCRIPTION:$663\,095. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/omni-network/
+END:VEVENT
+BEGIN:VEVENT
+UID:hybra-1826409600@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271117
+SUMMARY:Hybra unlock: 180\,000\,000 tokens (7.856% of max supply)
+DESCRIPTION:$30\,711. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/hybra/
+END:VEVENT
+BEGIN:VEVENT
+UID:initia-1808566652@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270424
+SUMMARY:Initia unlock: 75\,625\,000 tokens (7.562% of max supply)
+DESCRIPTION:$10\,131\,080. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/initia/
+END:VEVENT
+BEGIN:VEVENT
+UID:rainbow-1801785600@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270205
+SUMMARY:Rainbow unlock: 69\,500\,000 tokens (6.950% of max supply)
+DESCRIPTION:$645\,129. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/rainbow/
+END:VEVENT
+BEGIN:VEVENT
+UID:level-finance-1798219578@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20261225
+SUMMARY:Level Finance unlock: 3\,333\,333 tokens (6.667% of max supply)
+DESCRIPTION:$11\,876. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/level-finance/
+END:VEVENT
+BEGIN:VEVENT
+UID:sign-1799971200@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270115
+SUMMARY:Sign unlock: 666\,666\,667 tokens (6.667% of max supply)
+DESCRIPTION:$6\,211\,245. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/sign/
+END:VEVENT
+BEGIN:VEVENT
+UID:sign-1815609600@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270715
+SUMMARY:Sign unlock: 666\,666\,667 tokens (6.667% of max supply)
+DESCRIPTION:$6\,211\,245. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/sign/
+END:VEVENT
+BEGIN:VEVENT
+UID:sign-1831507200@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20280115
+SUMMARY:Sign unlock: 666\,666\,667 tokens (6.667% of max supply)
+DESCRIPTION:$6\,211\,245. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/sign/
+END:VEVENT
+BEGIN:VEVENT
+UID:grvt-1806364800@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270330
+SUMMARY:Grvt unlock: 66\,490\,561 tokens (6.649% of max supply)
+DESCRIPTION:$8\,550\,789. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/grvt/
+END:VEVENT
+BEGIN:VEVENT
+UID:billions-network-1809388800@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270504
+SUMMARY:Billions Network unlock: 650\,000\,000 tokens (6.500% of max supply
+ )
+DESCRIPTION:$2\,539\,556. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/billions-network/
+END:VEVENT
+BEGIN:VEVENT
+UID:debridge-1800126261@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270116
+SUMMARY:deBridge unlock: 618\,333\,333 tokens (6.183% of max supply)
+DESCRIPTION:$8\,205\,173. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/debridge/
+END:VEVENT
+BEGIN:VEVENT
+UID:debridge-1808015490@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270418
+SUMMARY:deBridge unlock: 618\,333\,333 tokens (6.183% of max supply)
+DESCRIPTION:$8\,205\,173. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/debridge/
+END:VEVENT
+BEGIN:VEVENT
+UID:debridge-1815904719@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270718
+SUMMARY:deBridge unlock: 618\,333\,333 tokens (6.183% of max supply)
+DESCRIPTION:$8\,205\,173. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/debridge/
+END:VEVENT
+BEGIN:VEVENT
+UID:debridge-1823793948@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271017
+SUMMARY:deBridge unlock: 618\,333\,333 tokens (6.183% of max supply)
+DESCRIPTION:$8\,205\,173. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/debridge/
+END:VEVENT
+BEGIN:VEVENT
+UID:grvt-1816905600@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270730
+SUMMARY:Grvt unlock: 61\,315\,432 tokens (6.132% of max supply)
+DESCRIPTION:$7\,885\,259. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/grvt/
+END:VEVENT
+BEGIN:VEVENT
+UID:apriori-1800623745@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270122
+SUMMARY:aPriori unlock: 56\,333\,333 tokens (5.633% of max supply)
+DESCRIPTION:$1\,172\,526. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/apriori/
+END:VEVENT
+BEGIN:VEVENT
+UID:apriori-1808512974@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270423
+SUMMARY:aPriori unlock: 56\,333\,333 tokens (5.633% of max supply)
+DESCRIPTION:$1\,172\,526. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/apriori/
+END:VEVENT
+BEGIN:VEVENT
+UID:apriori-1816402203@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270724
+SUMMARY:aPriori unlock: 56\,333\,333 tokens (5.633% of max supply)
+DESCRIPTION:$1\,172\,526. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/apriori/
+END:VEVENT
+BEGIN:VEVENT
+UID:apriori-1824291432@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271023
+SUMMARY:aPriori unlock: 56\,333\,333 tokens (5.633% of max supply)
+DESCRIPTION:$1\,172\,526. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/apriori/
+END:VEVENT
+BEGIN:VEVENT
+UID:based-1806364800@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270330
+SUMMARY:Based unlock: 56\,000\,000 tokens (5.600% of max supply)
+DESCRIPTION:$2\,212\,546. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/based/
+END:VEVENT
+BEGIN:VEVENT
+UID:saturn-1804636800@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270310
+SUMMARY:Saturn unlock: 49\,000\,000 tokens (4.900% of max supply)
+DESCRIPTION:$4\,192\,470. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/saturn/
+END:VEVENT
+BEGIN:VEVENT
+UID:pheasant-network-1822737600@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271005
+SUMMARY:Pheasant Network unlock: 41\,286\,347 tokens (4.129% of max supply)
+DESCRIPTION:$594\,187. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/pheasant-network/
+END:VEVENT
+BEGIN:VEVENT
+UID:vana-1813199490@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270617
+SUMMARY:Vana unlock: 4\,810\,403 tokens (4.009% of max supply)
+DESCRIPTION:$2\,905\,620. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/vana/
+END:VEVENT
+BEGIN:VEVENT
+UID:carv-1799554203@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270110
+SUMMARY:CARV unlock: 38\,777\,778 tokens (3.878% of max supply)
+DESCRIPTION:$819\,336. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/carv/
+END:VEVENT
+BEGIN:VEVENT
+UID:carv-1807443432@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270411
+SUMMARY:CARV unlock: 38\,777\,778 tokens (3.878% of max supply)
+DESCRIPTION:$819\,336. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/carv/
+END:VEVENT
+BEGIN:VEVENT
+UID:carv-1815332661@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270711
+SUMMARY:CARV unlock: 38\,777\,778 tokens (3.878% of max supply)
+DESCRIPTION:$819\,336. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/carv/
+END:VEVENT
+BEGIN:VEVENT
+UID:solv-protocol-1800185832@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270117
+SUMMARY:Solv Protocol unlock: 370\,459\,780 tokens (3.835% of max supply)
+DESCRIPTION:$1\,281\,551. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/solv-protocol/
+END:VEVENT
+BEGIN:VEVENT
+UID:solv-protocol-1815964290@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270719
+SUMMARY:Solv Protocol unlock: 370\,459\,780 tokens (3.835% of max supply)
+DESCRIPTION:$1\,281\,551. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/solv-protocol/
+END:VEVENT
+BEGIN:VEVENT
+UID:hypha-1801064835@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270127
+SUMMARY:Hypha unlock: 789\,966 tokens (3.511% of max supply)
+DESCRIPTION:n/a. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/hypha/
+END:VEVENT
+BEGIN:VEVENT
+UID:hypha-1808954064@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270428
+SUMMARY:Hypha unlock: 789\,966 tokens (3.511% of max supply)
+DESCRIPTION:n/a. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/hypha/
+END:VEVENT
+BEGIN:VEVENT
+UID:ant-1818374400@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270816
+SUMMARY:ANT unlock: 558\,000\,000 tokens (3.389% of max supply)
+DESCRIPTION:n/a. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/ant/
+END:VEVENT
+BEGIN:VEVENT
+UID:saturn-1812585600@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270610
+SUMMARY:Saturn unlock: 33\,000\,000 tokens (3.300% of max supply)
+DESCRIPTION:$2\,823\,500. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/saturn/
+END:VEVENT
+BEGIN:VEVENT
+UID:kaito-1802950632@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270218
+SUMMARY:Kaito unlock: 32\,597\,619 tokens (3.260% of max supply)
+DESCRIPTION:$3\,810\,662. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/kaito/
+END:VEVENT
+BEGIN:VEVENT
+UID:kaito-1818729090@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270820
+SUMMARY:Kaito unlock: 32\,597\,619 tokens (3.260% of max supply)
+DESCRIPTION:$3\,810\,662. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/kaito/
+END:VEVENT
+BEGIN:VEVENT
+UID:lista-dao-1805629032@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270321
+SUMMARY:Lista DAO unlock: 25\,312\,500 tokens (3.164% of max supply)
+DESCRIPTION:$1\,943\,272. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/lista-dao/
+END:VEVENT
+BEGIN:VEVENT
+UID:ant-1820361600@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270908
+SUMMARY:ANT unlock: 502\,000\,000 tokens (3.049% of max supply)
+DESCRIPTION:n/a. Ranked by share of max supply.
+URL:https://digest.fu.observer/unlocks/ant/
+END:VEVENT
+END:VCALENDAR

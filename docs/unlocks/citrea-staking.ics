@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Citrea Staking token unlocks
+BEGIN:VEVENT
+UID:citrea-staking-1811203200@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270525
+SUMMARY:Citrea Staking unlock: 1\,000\,250\,000 tokens ($15\,273\,818)
+DESCRIPTION:10.002% of max supply. Price used: $0.0153 per token at fetch t
+ ime.
+URL:https://digest.fu.observer/unlocks/citrea-staking/
+END:VEVENT
+END:VCALENDAR

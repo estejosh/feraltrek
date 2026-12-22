@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Myria token unlocks
+BEGIN:VEVENT
+UID:myria-1805886904@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270324
+SUMMARY:Myria unlock: 42\,000\,000 tokens ($749)
+DESCRIPTION:0.085% of max supply. Price used: $0.0000 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/myria/
+END:VEVENT
+END:VCALENDAR

@@ -6,7 +6,7 @@
     "pay_chain":  "base",
     "usdc_contract":  "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
     "rpc":  "https://mainnet.base.org",
-    "price_usdc":  10,
+    "price_usdc":  5,
     "days_per_price":  31,
     "inbox":  "saleforce@agentmail.to",
     "spaces":  [

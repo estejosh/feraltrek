@@ -1,5 +1,5 @@
 """Append one row per day to data/metrics_history.csv (plan step 2026-12-04: no channel without a counter).
-Columns: date, tokens, sitemap_pages, events_7d, events_30d, nostr_posts_total, nostr_reactions_replies, payments, indexed_results, signups, signal, inbound_email, cost_30d.
+Columns: date, tokens, sitemap_pages, events_7d, events_30d, nostr_posts_total, nostr_reactions_replies, payments, indexed_results, signups, signal, inbound_email, cost_30d, free_subscribers.
 signal = yes if any of impressions, inbound email, signups, replies or payments is above 0; no data if any of them is unmeasured and none is above 0; otherwise no.
 Values we cannot measure are written as 'no data', never guessed. Re-running on the same day replaces that day's row.
 cost_30d is the running-cost baseline from PATH.md ("USD per 30 days", roadmap step 6, 2026-12-08); it is
@@ -55,6 +55,8 @@ pay = load(PRIVATE / "payments.json", None)  # a missing file is "no data", not 
 npay = len(pay.get("transfers", {})) if isinstance(pay, dict) else "no data"
 subs = load(PRIVATE / "subscribers.json", None)  # same rule: missing file is "no data"
 nsubs = len(subs) if isinstance(subs, dict) else "no data"
+free_subs = load(PRIVATE / "free_subscribers.json", None)
+nfree = len(free_subs) if isinstance(free_subs, dict) else "no data"
 
 # Unmeasured today: impressions (Search Console not wired in).
 def signal(vals):
@@ -86,17 +88,18 @@ def count_inbound():
 
 replies, inbound = count_replies(), count_inbound()
 signal_v = signal([None, inbound, nsubs, replies, npay])  # impressions, email, signups, replies, payments
-row = [today.isoformat(), tokens, pages, e7, e30, nposts, replies, npay, "no data", nsubs, signal_v, inbound, COST_30D]
+row = [today.isoformat(), tokens, pages, e7, e30, nposts, replies, npay, "no data", nsubs, signal_v, inbound, COST_30D, nfree]
 
 path = ROOT / "data" / "metrics_history.csv"
-header = ["date", "tokens", "sitemap_pages", "events_7d", "events_30d", "nostr_posts_total", "nostr_reactions_replies", "payments", "indexed_results", "signups", "signal", "inbound_email", "cost_30d"]
+header = ["date", "tokens", "sitemap_pages", "events_7d", "events_30d", "nostr_posts_total", "nostr_reactions_replies", "payments", "indexed_results", "signups", "signal", "inbound_email", "cost_30d", "free_subscribers"]
 rows = []
 if path.exists():
     with open(path, newline="", encoding="utf-8") as fh:
         rows = [r for r in csv.reader(fh) if r and r[0] != "date" and r[0] != row[0]]
-for r in rows:  # rows from before the signups and signal columns: nothing was measured there
-    r += ["no data"] * (len(header) - 1 - len(r))
-    r += [COST_30D] * (len(header) - len(r))
+for r in rows:  # rows from before a column existed: pad by name, cost_30d backfills to the baseline, everything else is unmeasured
+    while len(r) < len(header):
+        col = header[len(r)]
+        r.append(COST_30D if col == "cost_30d" else "no data")
 with open(path, "w", newline="", encoding="utf-8") as fh:
     w = csv.writer(fh)
     w.writerow(header)

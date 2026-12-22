@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Sign token unlocks
+BEGIN:VEVENT
+UID:sign-1799971200@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270115
+SUMMARY:Sign unlock: 666\,666\,667 tokens ($6\,211\,245)
+DESCRIPTION:6.667% of max supply. Price used: $0.0093 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/sign/
+END:VEVENT
+BEGIN:VEVENT
+UID:sign-1802670516@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270215
+SUMMARY:Sign unlock: 298\,235\,294 tokens ($2\,778\,619)
+DESCRIPTION:2.982% of max supply. Price used: $0.0093 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/sign/
+END:VEVENT
+BEGIN:VEVENT
+UID:sign-1810559745@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270517
+SUMMARY:Sign unlock: 298\,235\,294 tokens ($2\,778\,619)
+DESCRIPTION:2.982% of max supply. Price used: $0.0093 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/sign/
+END:VEVENT
+BEGIN:VEVENT
+UID:sign-1815609600@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270715
+SUMMARY:Sign unlock: 666\,666\,667 tokens ($6\,211\,245)
+DESCRIPTION:6.667% of max supply. Price used: $0.0093 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/sign/
+END:VEVENT
+BEGIN:VEVENT
+UID:sign-1818448974@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270816
+SUMMARY:Sign unlock: 298\,235\,294 tokens ($2\,778\,619)
+DESCRIPTION:2.982% of max supply. Price used: $0.0093 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/sign/
+END:VEVENT
+BEGIN:VEVENT
+UID:sign-1826338203@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271116
+SUMMARY:Sign unlock: 298\,235\,294 tokens ($2\,778\,619)
+DESCRIPTION:2.982% of max supply. Price used: $0.0093 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/sign/
+END:VEVENT
+BEGIN:VEVENT
+UID:sign-1831507200@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20280115
+SUMMARY:Sign unlock: 666\,666\,667 tokens ($6\,211\,245)
+DESCRIPTION:6.667% of max supply. Price used: $0.0093 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/sign/
+END:VEVENT
+END:VCALENDAR

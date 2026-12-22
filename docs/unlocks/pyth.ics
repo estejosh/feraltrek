@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Pyth token unlocks
+BEGIN:VEVENT
+UID:pyth-1810684800@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270519
+SUMMARY:Pyth unlock: 2\,125\,000\,000 tokens ($87\,229\,727)
+DESCRIPTION:21.250% of max supply. Price used: $0.0410 per token at fetch t
+ ime.
+URL:https://digest.fu.observer/unlocks/pyth/
+END:VEVENT
+END:VCALENDAR

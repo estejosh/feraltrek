@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:MorpheusAI token unlocks
+BEGIN:VEVENT
+UID:morpheusai-1802001600@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270207
+SUMMARY:MorpheusAI unlock: 85\,042 tokens ($48\,253)
+DESCRIPTION:0.202% of max supply. Price used: $0.5674 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/morpheusai/
+END:VEVENT
+END:VCALENDAR

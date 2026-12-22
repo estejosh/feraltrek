@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:USD AI token unlocks
+BEGIN:VEVENT
+UID:usd-ai-1807833600@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270416
+SUMMARY:USD AI unlock: 2\,764\,996\,223 tokens ($53\,326\,366)
+DESCRIPTION:27.650% of max supply. Price used: $0.0193 per token at fetch t
+ ime.
+URL:https://digest.fu.observer/unlocks/usd-ai/
+END:VEVENT
+END:VCALENDAR

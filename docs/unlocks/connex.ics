@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Connex token unlocks
+BEGIN:VEVENT
+UID:connex-1799925720@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270114
+SUMMARY:Connex unlock: 1\,322\,500 tokens ($5\,038\,813)
+DESCRIPTION:1.323% of max supply. Price used: $3.8101 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/connex/
+END:VEVENT
+END:VCALENDAR

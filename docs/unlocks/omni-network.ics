@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Omni Network token unlocks
+BEGIN:VEVENT
+UID:omni-network-1807982758@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270417
+SUMMARY:Omni Network unlock: 638\,640\,625 tokens ($663\,095)
+DESCRIPTION:8.515% of max supply. Price used: $0.0010 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/omni-network/
+END:VEVENT
+END:VCALENDAR

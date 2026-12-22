@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FeralTrek//Token Unlocks//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Avalanche token unlocks
+BEGIN:VEVENT
+UID:avalanche-1800762468@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270124
+SUMMARY:Avalanche unlock: 1\,667\,000 tokens ($9\,388\,025)
+DESCRIPTION:0.232% of max supply. Price used: $5.6317 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/avalanche/
+END:VEVENT
+BEGIN:VEVENT
+UID:avalanche-1808651697@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270425
+SUMMARY:Avalanche unlock: 1\,667\,000 tokens ($9\,388\,025)
+DESCRIPTION:0.232% of max supply. Price used: $5.6317 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/avalanche/
+END:VEVENT
+BEGIN:VEVENT
+UID:avalanche-1816540926@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20270725
+SUMMARY:Avalanche unlock: 1\,667\,000 tokens ($9\,388\,025)
+DESCRIPTION:0.232% of max supply. Price used: $5.6317 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/avalanche/
+END:VEVENT
+BEGIN:VEVENT
+UID:avalanche-1824430155@digest.fu.observer
+DTSTAMP:20261222T182411Z
+DTSTART;VALUE=DATE:20271025
+SUMMARY:Avalanche unlock: 1\,667\,000 tokens ($9\,388\,025)
+DESCRIPTION:0.232% of max supply. Price used: $5.6317 per token at fetch ti
+ me.
+URL:https://digest.fu.observer/unlocks/avalanche/
+END:VEVENT
+END:VCALENDAR
